@@ -292,6 +292,7 @@
   <!-- Adicione novos arquivos de matéria aqui conforme avançar (ex.: tributario.js, contabilidade.js) -->
   <script src="materias/portugues.js"></script>
   <script src="materias/ingles.js"></script>
+  <script src="materias/raciocinio-logico.js"></script>
 
   <script>
     const STORAGE_KEY = "rfb_casos_praticos_v1";
@@ -300,6 +301,8 @@
       const fontes = [];
       if (Array.isArray(window.CASOS_PORTUGUES)) fontes.push(...window.CASOS_PORTUGUES);
       if (Array.isArray(window.CASOS_INGLES)) fontes.push(...window.CASOS_INGLES);
+      if (Array.isArray(window.CASOS_RACIOCINIO_LOGICO)) fontes.push(...window.CASOS_RACIOCINIO_LOGICO);
+      if (Array.isArray(window.CASOS_ESTATISTICA)) fontes.push(...window.CASOS_ESTATISTICA);
       if (Array.isArray(window.CASOS_TRIBUTARIO)) fontes.push(...window.CASOS_TRIBUTARIO);
       if (Array.isArray(window.CASOS_CONTABILIDADE)) fontes.push(...window.CASOS_CONTABILIDADE);
       return fontes;
