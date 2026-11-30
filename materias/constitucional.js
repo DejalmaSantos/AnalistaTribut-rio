@@ -539,3 +539,4 @@ window.CASOS_CONSTITUCIONAL = [
     resolucao: "A decisão de mérito em ADPF também tem eficácia contra todos (erga omnes) e efeito vinculante relativamente aos demais órgãos do Poder Público.",
     regra: "ADPF: lei municipal, norma pré-constitucional e subsidiariedade (quando não houver outro meio objetivo eficaz)."
   }
+];
