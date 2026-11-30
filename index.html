@@ -294,6 +294,8 @@
   <script src="materias/ingles.js"></script>
   <script src="materias/raciocinio-logico.js"></script>
   <script src="materias/estatistica.js"></script>
+  <script src="materias/constitucional.js"></script>
+  <script src="materias/administrativo.js"></script>
 
   <script>
     const STORAGE_KEY = "rfb_casos_praticos_v1";
@@ -304,6 +306,8 @@
       if (Array.isArray(window.CASOS_INGLES)) fontes.push(...window.CASOS_INGLES);
       if (Array.isArray(window.CASOS_RACIOCINIO_LOGICO)) fontes.push(...window.CASOS_RACIOCINIO_LOGICO);
       if (Array.isArray(window.CASOS_ESTATISTICA)) fontes.push(...window.CASOS_ESTATISTICA);
+      if (Array.isArray(window.CASOS_CONSTITUCIONAL)) fontes.push(...window.CASOS_CONSTITUCIONAL);
+      if (Array.isArray(window.CASOS_ADMINISTRATIVO)) fontes.push(...window.CASOS_ADMINISTRATIVO);
       if (Array.isArray(window.CASOS_TRIBUTARIO)) fontes.push(...window.CASOS_TRIBUTARIO);
       if (Array.isArray(window.CASOS_CONTABILIDADE)) fontes.push(...window.CASOS_CONTABILIDADE);
       return fontes;
