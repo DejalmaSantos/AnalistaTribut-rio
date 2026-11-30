@@ -1,449 +1,452 @@
 window.CASOS_INGLES = [
-  // =========================================================================
-  // 1.1 VOCABULÁRIO E ESTRUTURAS GRAMATICAIS RELEVANTES AO SENTIDO
-  // =========================================================================
   {
-    id: "en-vocab-1",
+    id: "ing-01",
     materia: "Língua Inglesa",
-    topico: "1.1 Vocabulário e estruturas gramaticais no contexto",
-    regraTipo: "Falsos Cognatos (False Friends: Eventually, Actually, Pretend)",
-    caso: "Excerpt from a customs report: 'The importer initially pretended to cooperate with the audit, but investigators eventually discovered that the declared value had actually been understated by 40%.'",
-    pergunta: "Considering the false cognates in the excerpt, which translation accurately conveys the meaning of the bolded words ('pretended', 'eventually', 'actually')?",
+    topico: "1. Compreensão de texto escrito em língua inglesa",
+    regraTipo: "Reading Comprehension: Main Idea, Inference & Contrast Connectors",
+    caso: "Excerpt: 'Whereas traditional customs inspections relied heavily on manual document verification, modern risk-based targeting leverages predictive analytics to flag high-risk consignments prior to arrival.'",
+    pergunta: "What can be accurately inferred from the passage?",
     opcoes: [
-      "Fingiu / finalmente (por fim) / na verdade (de fato).",
-      "Pretendeu / eventualmente (às vezes) / atualmente.",
-      "Exigiu / casualmente / hoje em dia.",
-      "Recusou / provavelmente / supostamente."
+      "Current customs screening uses predictive data analysis to identify suspicious shipments before they reach the port, contrasting with past manual checks.",
+      "Manual document verification has been completely banned worldwide.",
+      "Predictive analytics is only applied after goods are cleared through customs.",
+      "All consignments are automatically classified as high-risk."
     ],
     correta: 0,
-    gatilho: "Três falsos cognatos clássicos reunidos: 'pretend' (= fingir, não pretender), 'eventually' (= por fim/finalmente, não eventualmente) e 'actually' (= na verdade/de fato, não atualmente).",
-    resolucao: "O importador primeiro 'fingiu' (pretended) cooperar, mas os investigadores 'finalmente/por fim' (eventually) descobriram que o valor havia sido 'na verdade' (actually) subfaturado.",
-    regra: "Pretend = fingir (intend = pretender); Eventually = finalmente/por fim (occasionally = eventualmente); Actually = na verdade (currently/nowadays = atualmente)."
+    gatilho: "'Whereas' = enquanto / ao passo que (contraste); 'relied on' = dependia de; 'leverages' = aproveita/utiliza estrategicamente; 'prior to arrival' = antes da chegada.",
+    resolucao: "O trecho contrasta o método tradicional (manual) com o atual (análise preditiva baseada em risco antes da chegada da carga).",
+    regra: "Whereas = contraste; Prior to = before (antes de); Consignments = remessas/cargas."
   },
   {
-    id: "en-vocab-2",
+    id: "ing-02",
     materia: "Língua Inglesa",
-    topico: "1.1 Vocabulário e estruturas gramaticais no contexto",
-    regraTipo: "Falsos Cognatos (Comprehensive, Policy, Compromise, Enforce)",
-    caso: "Excerpt: 'The tax authority adopted a comprehensive compliance policy to enforce reporting rules without compromising taxpayer confidentiality.'",
-    pergunta: "In this regulatory context, the terms 'comprehensive', 'policy', 'enforce', and 'compromising' mean, respectively:",
+    topico: "1. Compreensão de texto escrito em língua inglesa",
+    regraTipo: "Reading Comprehension: Explicit Information vs. Extrapolation",
+    caso: "Excerpt: 'Automated exchange of tax information has enabled revenue administrations to detect undeclared offshore accounts more efficiently, though enforcement still depends on legal cooperation across jurisdictions.'",
+    pergunta: "Which statement aligns with the text without extrapolating beyond what is written?",
     opcoes: [
-      "Abrangente / política (diretriz) / fazer cumprir (aplicar) / comprometer (colocar em risco).",
-      "Compreensiva / polícia / reforçar / fazer acordo.",
-      "Resumida / apólice / forçar / prometer.",
-      "Complexa / burocracia / flexibilizar / divulgar."
+      "Efficiency in identifying undisclosed foreign accounts has improved through automatic information sharing, yet legal cross-border cooperation remains necessary to enforce rules.",
+      "Automatic information exchange has completely ended offshore tax evasion in all countries.",
+      "Legal cooperation between jurisdictions is no longer needed once data is exchanged.",
+      "The passage states that offshore accounts are illegal in every jurisdiction."
     ],
     correta: 0,
-    gatilho: "Vocabulário institucional obrigatório em provas fiscais/aduaneiras: 'comprehensive' (= abrangente/amplo, não compreensivo) e 'enforce' (= aplicar a lei/fazer cumprir).",
-    resolucao: "A autoridade adotou uma política ('policy') abrangente ('comprehensive') para fazer cumprir ('enforce') as regras sem comprometer ('compromising') o sigilo fiscal.",
-    regra: "Comprehensive = abrangente (understanding = compreensivo); Policy = política/diretriz; Enforce = fazer cumprir a lei; Compromise = comprometer/colocar em risco ou ceder."
+    gatilho: "'Though' = embora / ainda que; 'undeclared' = não declarados; 'enforcement' = aplicação/execução da lei; 'across jurisdictions' = entre jurisdições.",
+    resolucao: "O texto aponta ganho de eficiência na detecção, mas ressalva que a execução/aplicação ainda exige cooperação jurídica entre jurisdições.",
+    regra: "Em compreensão de leitura, ressalvas com 'though/although/however' limitam o alcance da afirmação anterior."
   },
   {
-    id: "en-vocab-3",
+    id: "ing-03",
     materia: "Língua Inglesa",
-    topico: "1.1 Vocabulário e estruturas gramaticais no contexto",
-    regraTipo: "Vocabulário Fiscal e Aduaneiro (Tax Evasion vs. Tax Avoidance / Duties)",
-    caso: "Excerpt: 'While tax avoidance relies on legal loopholes to minimize liabilities, tax evasion involves unlawful concealment of revenue and unpaid customs duties.'",
-    pergunta: "According to the excerpt, what is the distinction between 'tax avoidance' and 'tax evasion'?",
+    topico: "1. Compreensão de texto escrito em língua inglesa",
+    regraTipo: "Reference Words (Pronouns & Demonstratives in Cohesive Texts)",
+    caso: "Excerpt: 'Small enterprises often face higher compliance costs per unit of revenue than large corporations. This burden can discourage formalization unless governments simplify filing procedures.'",
+    pergunta: "What does 'This burden' refer to in the second sentence?",
     opcoes: [
-      "'Tax avoidance' é elisão fiscal (planejamento lícito usando brechas legais), enquanto 'tax evasion' é evasão fiscal/sonegação (ocultação ilícita).",
-      "Ambas são crimes idênticos de sonegação aduaneira.",
-      "'Tax avoidance' significa isenção total concedida por lei, e 'tax evasion' significa parcelamento.",
-      "'Customs duties' refere-se exclusivamente a deveres morais dos servidores."
+      "The higher compliance costs per unit of revenue faced by small enterprises.",
+      "The simplification of filing procedures by governments.",
+      "The larger market share of big corporations.",
+      "The process of business formalization itself."
     ],
     correta: 0,
-    gatilho: "Distinção técnica central na área tributária em inglês: 'avoidance' (elisão/planejamento lícito) vs. 'evasion' (evasão/sonegação ilícita); 'customs duties' = direitos/tributos aduaneiros.",
-    resolucao: "O texto contrapõe o uso de brechas legais ('legal loopholes' -> elisão) à ocultação ilegal de receitas ('unlawful concealment' -> evasão).",
-    regra: "Tax avoidance = elisão fiscal (lícita); Tax evasion = evasão/sonegação fiscal (ilícita); Customs duties = tributos/tarifas aduaneiras."
+    gatilho: "Substantivo demonstrativo anafórico ('This burden' = esse ônus/encargo) retoma o problema imediatamente anterior: custos de conformidade proporcionalmente maiores nas pequenas empresas.",
+    resolucao: "Identificar corretamente o referente de 'this/these/it/they/such' é essencial para evitar interpretações distorcidas em textos técnicos.",
+    regra: "This + substantivo ('This burden / This trend / This measure') sintetiza e retoma a ideia anterior."
   },
   {
-    id: "en-vocab-4",
+    id: "ing-04",
     materia: "Língua Inglesa",
-    topico: "1.1 Vocabulário e estruturas gramaticais no contexto",
-    regraTipo: "Conectores de Contraste e Concessão (Whereas, Albeit, Nonetheless)",
-    caso: "Excerpt: 'Corporate tax receipts rose by 12%, whereas customs revenues declined slightly; nonetheless, overall fiscal targets were met, albeit with narrower margins.'",
-    pergunta: "Which sequence of logical relations is expressed by 'whereas', 'nonetheless', and 'albeit'?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "False Friends (Falsos Cognatos) em Textos Jurídicos, Fiscais e Econômicos",
+    caso: "Sentence: 'The tax authority eventually issued a comprehensive assessment after realizing that the company had fabricated supporting receipts.'",
+    pergunta: "What is the exact meaning of 'eventually', 'comprehensive', 'realizing' and 'fabricated' in this context?",
     opcoes: [
-      "Contraste comparativo / oposição (apesar disso) / concessão (embora).",
-      "Causa / finalidade / condição.",
-      "Adição / consequência / tempo.",
-      "Conclusão / exemplificação / proporção."
+      "Finalmente/por fim (eventually), abrangente/completo (comprehensive), perceber/dar-se conta (realizing) e falsificar/inventar (fabricated).",
+      "Eventualmente/por acaso, compreensivo/empático, realizar/executar e fabricar industrialmente.",
+      "Imediatamente, resumido, ignorar e arquivar.",
+      "Provisoriamente, superficial, aprovar e auditar."
     ],
     correta: 0,
-    gatilho: "'Whereas' (= ao passo que / enquanto), 'nonetheless' (= não obstante / ainda assim) e 'albeit' (= embora / ainda que).",
-    resolucao: "'Whereas' contrasta dois comportamentos de receita; 'nonetheless' introduz o fato contrário à queda aduaneira; 'albeit' faz uma ressalva concessiva sobre as margens.",
-    regra: "Whereas = ao passo que (contraste); Nonetheless/Nevertheless = não obstante (adversativa/concessiva); Albeit = embora/ainda que."
+    gatilho: "Falsos cognatos clássicos: eventually ≠ eventualmente ('finalmente'); comprehensive ≠ compreensivo ('abrangente'); realize ≠ realizar ('perceber'); fabricate ≠ fabricar ('falsificar').",
+    resolucao: "Traduzir por semelhança gráfica com o português gera erros graves em provas de leitura técnica.",
+    regra: "Eventually = finalmente; Comprehensive = abrangente; Realize = perceber; Fabricate = falsificar."
   },
   {
-    id: "en-vocab-5",
+    id: "ing-05",
     materia: "Língua Inglesa",
-    topico: "1.1 Vocabulário e estruturas gramaticais no contexto",
-    regraTipo: "Conectores de Condição (Provided that, Unless, As long as)",
-    caso: "Excerpt: 'Goods admitted under the temporary regime are exempt from import taxes, provided that they are re-exported within the statutory deadline; unless an extension is granted, full duties apply.'",
-    pergunta: "Based on the conditional structures 'provided that' and 'unless', under what circumstance will full duties apply?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "False Friends: Tax Evasion vs. Tax Avoidance, Policy, Pretend e Lecture",
+    caso: "Excerpt: 'While tax evasion is an unlawful concealment of income, tax avoidance seeks to reduce liability within legal boundaries; meanwhile, public policy aims to close loopholes.'",
+    pergunta: "What is the distinction between 'tax evasion' and 'tax avoidance', and what does 'policy' mean here?",
     opcoes: [
-      "If the goods are not re-exported on time and no extension is granted.",
-      "Whenever an extension is formally granted by customs.",
-      "Automatically upon entry into the customs territory, regardless of re-export.",
-      "Only if the importer requests permanent exemption."
+      "'Tax evasion' = sonegação fiscal (ilegal); 'tax avoidance' = elisão/planejamento tributário dentro da lei; 'policy' = política pública / diretriz (não 'polícia', que é 'police').",
+      "'Tax evasion' = planejamento legal; 'tax avoidance' = fraude penal; 'policy' = polícia.",
+      "Ambos significam exatamente crime de sonegação sem distinção.",
+      "'Policy' significa 'apólice' exclusivamente."
     ],
     correta: 0,
-    gatilho: "'Provided that' (= desde que / contanto que) e 'unless' (= a menos que / salvo se = if not).",
-    resolucao: "A isenção depende da reexportação no prazo ('provided that'). Se não houver prorrogação ('unless an extension is granted'), cobram-se os tributos integrais.",
-    regra: "Provided that / As long as = desde que; Unless = a menos que (= se não)."
+    gatilho: "Evasion = ilegal (sonegação); Avoidance = dentro da lei (elisão); Policy = diretriz/política; Police = polícia.",
+    resolucao: "Outros falsos cognatos importantes: 'pretend' (fingir), 'lecture' (palestra/aula), 'push' (empurrar), 'parents' (pais — mãe e pai; parentes = relatives).",
+    regra: "Evasion = ilegal; Avoidance = legal; Policy = política/diretriz; Police = polícia."
   },
   {
-    id: "en-vocab-6",
+    id: "ing-06",
     materia: "Língua Inglesa",
-    topico: "1.1 Vocabulário e estruturas gramaticais no contexto",
-    regraTipo: "Conectores de Causa e Consequência (Owing to, Hence, Thereby)",
-    caso: "Excerpt: 'Owing to automated risk-scoring algorithms, physical inspections were targeted more accurately, thereby reducing clearance times at major ports.'",
-    pergunta: "What is the semantic function of 'Owing to' and 'thereby' in the sentence?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Linking Words / Discourse Markers (Concessão, Causa, Consequência e Condição)",
+    caso: "Sentence: '______ the taxpayers submitted the amended return within the statutory deadline, they were still subject to late-payment interest, ______ the principal tax had already fallen due.'",
+    pergunta: "Which pair of connectors logically completes the sentence?",
     opcoes: [
-      "'Owing to' introduces the cause; 'thereby' introduces the resulting effect/consequence.",
-      "'Owing to' introduces a concession; 'thereby' introduces an alternative.",
-      "'Owing to' means 'owing money'; 'thereby' indicates physical location.",
-      "Both express temporal simultaneity without causal link."
+      "Although (concessão) / since (causa/razão)",
+      "Therefore (consequência) / unless (condição negativa)",
+      "Provided that (condição) / however (oposição)",
+      "Despite (exige substantivo/gerúndio) / nevertheless"
     ],
     correta: 0,
-    gatilho: "'Owing to' (= due to / devido a -> causa) e 'thereby' (= desse modo / com isso -> consequência).",
-    resolucao: "Graças aos algoritmos ('Owing to'), as inspeções ficaram mais precisas e, como resultado ('thereby'), reduziram o tempo de desembaraço.",
-    regra: "Owing to / Due to = devido a (causa); Thereby / Hence / Thus = assim / com isso / portanto (consequência)."
+    gatilho: "1ª lacuna introduz oração com verbo ('submitted') em contraste ('still subject') -> 'Although / Even though'; 2ª lacuna introduz causa -> 'since / because / as'.",
+    resolucao: "Lembre que 'Although/Even though' vêm seguidos de sujeito + verbo, enquanto 'Despite/In spite of' vêm seguidos de substantivo, pronome ou verbo em -ing.",
+    regra: "Although/Even though + oração; Despite/In spite of + substantivo/-ing. Since/As = já que / visto que."
   },
   {
-    id: "en-vocab-7",
+    id: "ing-07",
     materia: "Língua Inglesa",
-    topico: "1.1 Vocabulário e estruturas gramaticais no contexto",
-    regraTipo: "Verbos Modais (Must not vs. Need not / Don't have to)",
-    caso: "Excerpt: 'Authorized Economic Operators need not undergo routine physical checks for every shipment, though they must not alter sealed cargo containers without prior customs approval.'",
-    pergunta: "What is the exact difference in meaning between 'need not undergo' and 'must not alter'?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Contrast & Concession Connectors: However, Nevertheless, Nonetheless, Whereas e Yet",
+    caso: "Sentence: 'Digital invoices reduce paper waste; ______, cybersecurity risks increase when systems are interconnected.'",
+    pergunta: "Which connector fits between punctuation marks ('...waste; ______, cybersecurity...') to express contrast?",
     opcoes: [
-      "'Need not' indicates absence of obligation (dispensa); 'must not' indicates strict prohibition.",
-      "'Need not' indicates strict prohibition; 'must not' indicates optionality.",
-      "Both express mere probability or future guess.",
-      "Both express mandatory obligations to act."
+      "however (ou 'nevertheless' / 'nonetheless')",
+      "therefore",
+      "moreover",
+      "accordingly"
     ],
     correta: 0,
-    gatilho: "Armadilha clássica de modais: 'need not / don't have to' = não precisa (faculdade/dispensa); 'must not' = não deve / é proibido.",
-    resolucao: "Operadores autorizados estão dispensados ('need not') de inspeção rotineira em cada embarque, mas são proibidos ('must not') de violar/alterar contêineres lacrados.",
-    regra: "Need not / Don't have to = sem obrigação (dispensado); Must not = proibição expressa."
+    gatilho: "'However', 'nevertheless' e 'nonetheless' marcam oposição/contraste (equivalentes a 'porém/todavia/no entanto'); 'therefore' e 'accordingly' indicam consequência; 'moreover' indica adição.",
+    resolucao: "Em inglês, 'however' isolado entre vírgulas ou após ponto e vírgula/ponto final equivale a 'no entanto/porém'.",
+    regra: "However / Nevertheless / Nonetheless = contraste; Moreover / Furthermore = adição; Therefore / Consequently = conclusão."
   },
   {
-    id: "en-vocab-8",
+    id: "ing-08",
     materia: "Língua Inglesa",
-    topico: "1.1 Vocabulário e estruturas gramaticais no contexto",
-    regraTipo: "Graus de Certeza e Hipótese (May / Might vs. Must)",
-    caso: "Excerpt: 'The discrepancy in inventory records may stem from clerical errors, but the repeated use of shell suppliers strongly suggests that intentional fraud must have occurred.'",
-    pergunta: "How do the modal constructions 'may stem' and 'must have occurred' contrast in certainty?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Condition & Exception Connectors: Unless, Provided that, As long as, In case",
+    caso: "Sentence: 'Auditors cannot access restricted bank records ______ a court order is issued, ______ an explicit statutory exception applies.'",
+    pergunta: "Which connectors express 'a menos que / salvo se' in these legal-style clauses?",
     opcoes: [
-      "'May stem' expresses mere possibility; 'must have occurred' expresses strong logical deduction/near certainty.",
-      "'May stem' expresses legal permission; 'must have occurred' expresses future obligation.",
-      "Both express complete uncertainty on the part of the auditors.",
-      "'Must have occurred' denies the existence of fraud."
+      "unless / unless (ambos significam 'a menos que / se não', já trazendo sentido negativo sem exigir 'not' no mesmo verbo)",
+      "provided that / as long as",
+      "in case / so that",
+      "whereas / even if"
     ],
     correta: 0,
-    gatilho: "'May/might + infinitive' = possibilidade aberta; 'must have + participle' = dedução lógica forte sobre fato passado.",
-    resolucao: "A divergência no estoque 'pode decorrer' (possibilidade) de erro formal, mas o uso repetido de fornecedores de fachada leva à dedução lógica ('must have occurred') de fraude intencional.",
-    regra: "May/Might = possibilidade; Must have + particípio = conclusão lógica quase certa sobre o passado."
+    gatilho: "'Unless' = 'if... not' ('a menos que / salvo se'); 'provided that / as long as' = 'contanto que / desde que'; 'in case' = 'caso / por precaução'.",
+    resolucao: "Evite duplicar negação junto a 'unless' em interpretações: 'unless a court order is issued' já significa 'a menos que uma ordem judicial seja emitida'.",
+    regra: "Unless = a menos que; Provided that / As long as = contanto que / desde que; In case = caso ocorra."
   },
   {
-    id: "en-vocab-9",
+    id: "ing-09",
     materia: "Língua Inglesa",
-    topico: "1.1 Vocabulário e estruturas gramaticais no contexto",
-    regraTipo: "Referenciação Pronominal (The former / The latter / Which)",
-    caso: "Excerpt: 'Tax administrations rely on both ex-ante controls and ex-post audits. While the former prevent non-compliant goods from entering the market, the latter detect complex accounting schemes, which often require forensic analysis.'",
-    pergunta: "In the excerpt, what do 'the former', 'the latter', and 'which' refer to, respectively?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Verb Tenses: Present Perfect vs. Simple Past & Passive Voice",
+    caso: "Sentence: 'Over the past decade, cross-border tax transparency ______ significantly, and dozens of bilateral treaties ______ since 2018.'",
+    pergunta: "Which verb forms correctly complete the sentence?",
     opcoes: [
-      "'ex-ante controls' / 'ex-post audits' / 'complex accounting schemes'.",
-      "'ex-post audits' / 'ex-ante controls' / 'tax administrations'.",
-      "'tax administrations' / 'non-compliant goods' / 'ex-ante controls'.",
-      "'non-compliant goods' / 'forensic analysis' / 'the market'."
+      "has improved (Present Perfect: período inacabado 'Over the past decade') / have been signed (Present Perfect Passive: 'since 2018')",
+      "improved / were signed",
+      "has improved / signed",
+      "had improved / are signed"
     ],
     correta: 0,
-    gatilho: "'The former' = o primeiro mencionado; 'the latter' = o último mencionado; 'which' (após vírgula) retoma o sintagma nominal imediatamente anterior ('complex accounting schemes').",
-    resolucao: "'The former' retoma 'ex-ante controls' (primeiro item); 'the latter' retoma 'ex-post audits' (segundo item); 'which' retoma 'complex accounting schemes'.",
-    regra: "The former = o primeiro citado; The latter = o segundo/último citado."
+    gatilho: "Marcadores de tempo que conectam passado e presente ('over the past decade', 'since 2018', 'so far', 'recently') exigem Present Perfect (have/has + particípio).",
+    resolucao: "Na segunda oração, tratados não assinam a si mesmos — são assinados (voz passiva: 'have been signed').",
+    regra: "Since / For / Over the past decade -> Present Perfect; ação sofrida pelo sujeito -> Passive Voice (be + past participle)."
   },
   {
-    id: "en-vocab-10",
+    id: "ing-10",
     materia: "Língua Inglesa",
-    topico: "1.1 Vocabulário e estruturas gramaticais no contexto",
-    regraTipo: "Tempos Verbais (Present Perfect vs. Simple Past)",
-    caso: "Excerpt: 'Since the implementation of electronic invoicing in 2008, cross-border data sharing has expanded steadily, whereas paper-based declarations became obsolete.'",
-    pergunta: "Why does the author shift from 'has expanded' (Present Perfect) to 'became' (Simple Past)?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Past Perfect vs. Simple Past (Sequência Cronológica no Passado)",
+    caso: "Sentence: 'By the time the audit began, the company ______ already ______ its accounting records, although inspectors later recovered backup files.'",
+    pergunta: "Which verb tense expresses the action that occurred earlier than another past event ('the audit began')?",
     opcoes: [
-      "'Has expanded' describes an ongoing process starting in 2008 up to the present; 'became' refers to a completed transition in the past.",
-      "Both verbs indicate actions that will only happen in the future.",
-      "'Has expanded' indicates an action that stopped in 2008.",
-      "There is no temporal difference; the switch is purely random."
+      "had ... deleted (Past Perfect: 'o passado do passado' — ocorreu antes de a auditoria começar).",
+      "has ... deleted (Present Perfect).",
+      "was ... deleting (Past Continuous).",
+      "would ... delete (Conditional)."
     ],
     correta: 0,
-    gatilho: "Marcador 'Since + ponto no passado' exige Present Perfect ('has expanded') para ação contínua até hoje; 'became' marca fato concluído.",
-    resolucao: "O compartilhamento de dados começou em 2008 e continua se expandindo hoje ('has expanded'); já o abandono do papel consolidou-se como fato acabado ('became').",
-    regra: "Since + data passada -> Present Perfect (ação que continua até o presente); Simple Past -> ação encerrada no passado."
-  },
-
-  // =========================================================================
-  // 1.2 IDENTIFICAÇÃO DE IDEIAS PRINCIPAIS E SECUNDÁRIAS
-  // =========================================================================
-  {
-    id: "en-main-1",
-    materia: "Língua Inglesa",
-    topico: "1.2 Ideias principais e secundárias",
-    regraTipo: "Tópico Frasal vs. Evidência/Exemplificação",
-    caso: "Paragraph: 'Modern customs enforcement increasingly depends on data analytics rather than random physical inspections. For instance, port authorities now cross-reference shipping manifests, financial flows, and satellite vessel tracking to flag high-risk containers prior to arrival.'",
-    pergunta: "What is the main idea of the paragraph, and what role does the second sentence play?",
-    opcoes: [
-      "Main idea: customs enforcement relies more on data analytics than random checks; Second sentence: illustrates this shift with specific operational examples.",
-      "Main idea: satellite tracking has completely replaced all customs officers; Second sentence: criticizes port authorities.",
-      "Main idea: random physical inspections are the most accurate method; Second sentence: contradicts the first sentence.",
-      "Main idea: shipping manifests are no longer used; Second sentence: proposes a new tax."
-    ],
-    correta: 0,
-    gatilho: "A expressão 'For instance' (= por exemplo) sinaliza que o segundo período é subordinado e ilustrativo em relação à tese do primeiro período.",
-    resolucao: "A ideia central está na primeira frase (transição de inspeções aleatórias para análise de dados); a segunda frase apenas exemplifica como isso ocorre nos portos.",
-    regra: "Frase iniciada por 'For instance / For example / Such as' = ideia secundária de exemplificação, nunca a ideia principal."
+    gatilho: "'By the time + Simple Past' frequentemente sinaliza o Past Perfect ('had + V3') na oração principal para mostrar o evento anterior no passado.",
+    resolucao: "Entre dois eventos passados, o mais antigo usa Past Perfect ('had deleted') e o posterior usa Simple Past ('began').",
+    regra: "Past Perfect (had + particípio) = ação passada anterior a outro marco no passado."
   },
   {
-    id: "en-main-2",
+    id: "ing-11",
     materia: "Língua Inglesa",
-    topico: "1.2 Ideias principais e secundárias",
-    regraTipo: "Virada Argumentativa após Concessão Inicial",
-    caso: "Paragraph: 'Critics often claim that strict transfer-pricing documentation burdens multinational enterprises with excessive compliance costs. Yet empirical studies across OECD jurisdictions show that standardized reporting significantly reduces double-taxation disputes and audit durations.'",
-    pergunta: "Which statement best captures the author's primary thesis in this paragraph?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Passive Voice Across Tenses & Impersonal Passive ('It is believed / estimated')",
+    caso: "Excerpt: 'The reform ______ expected to simplify indirect taxation, and significant compliance savings ______ projected for next year.'",
+    pergunta: "Which passive verb forms complete the sentence accurately?",
     opcoes: [
-      "Standardized transfer-pricing documentation yields substantial benefits by reducing tax disputes and audit times, outweighing compliance-cost criticisms.",
-      "Transfer-pricing rules should be abolished due to excessive costs for multinationals.",
-      "OECD studies prove that compliance costs are zero.",
-      "Double taxation only occurs in non-OECD countries."
+      "is / are (voz passiva no presente simples: 'é esperada / são projetadas')",
+      "has / have",
+      "was / were (voz passiva apenas se o contexto fosse passado concluído)",
+      "being / been"
     ],
     correta: 0,
-    gatilho: "Quando um parágrafo começa citando críticos ('Critics often claim...') e vira com 'Yet / However', a tese real do autor está DEPOIS do conector adversativo.",
-    resolucao: "A primeira frase apresenta o contra-argumento dos críticos; o 'Yet' introduz o núcleo da tese sustentada pelo autor com base em estudos da OCDE.",
-    regra: "Estrutura 'Críticos dizem X. Yet/However, evidências mostram Y' -> a ideia principal do autor é sempre Y."
+    gatilho: "Expressões impessoais/passivas formais em textos econômicos e fiscais usam frequentemente 'is/are + expected / estimated / projected / required'.",
+    resolucao: "A concordância de 'is/are' segue o sujeito gramatical ('The reform' -> is; 'significant compliance savings' -> are).",
+    regra: "Passiva = be + past participle; concordância com o sujeito gramatical."
   },
   {
-    id: "en-main-3",
+    id: "ing-12",
     materia: "Língua Inglesa",
-    topico: "1.2 Ideias principais e secundárias",
-    regraTipo: "Síntese Global vs. Detalhe Restrito",
-    caso: "Paragraph: 'While digital payment platforms have boosted financial inclusion among small vendors, they have also created blind spots for tax collection. Informal merchants frequently split transactions across multiple personal accounts to stay below reporting thresholds, prompting regulators to require aggregated reporting from payment processors.'",
-    pergunta: "What is the central focus of the paragraph?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Modal Verbs (Deduction, Obligation, Prohibition, Advice)",
+    caso: "Compare: (I) 'Auditors must not disclose confidential taxpayer data.' (II) 'Taxpayers do not have to attach paper receipts when filing electronically.' (III) 'The discrepancy must have been caused by a currency conversion error.'",
+    pergunta: "What is the exact semantic function of the modal constructions in I, II and III?",
     opcoes: [
-      "How tax evasion tactics on digital payment platforms led regulators to demand aggregated reporting.",
-      "The history of banking regulations in the twentieth century.",
-      "Why small vendors refuse to use digital payment platforms.",
-      "The elimination of all reporting thresholds for personal accounts."
+      "(I) Prohibition (proibição estrita); (II) Absence of obligation (desnecessidade, não proibição); (III) High-certainty deduction about a past event (dedução lógica no passado).",
+      "(I) Absence of obligation; (II) Strict prohibition; (III) Future permission.",
+      "(I) Mild suggestion; (II) Prohibition; (III) Past obligation.",
+      "All three express mere possibility."
     ],
     correta: 0,
-    gatilho: "Cadeia temática completa do parágrafo: lacuna de arrecadação em pagamentos digitais -> fracionamento de contas -> resposta regulatória.",
-    resolucao: "A opção correta engloba tanto o problema identificado (evasão via fracionamento em plataformas digitais) quanto a medida regulatória resultante.",
-    regra: "A ideia principal deve cobrir o arco completo do parágrafo, sem ser ampla demais (fora do texto) nem restrita a um único detalhe."
+    gatilho: "'Must not' = proibido; 'Do not have to / Need not' = não precisa; 'Must have + particípio' = dedução quase certa sobre o passado.",
+    resolucao: "Confundir 'must not' (proibição) com 'don't have to' (falta de obrigação) é uma armadilha clássica de interpretação.",
+    regra: "Must not = proibição; Don't have to = sem obrigação; Must have + V3 = dedução lógica no passado."
   },
   {
-    id: "en-main-4",
+    id: "ing-13",
     materia: "Língua Inglesa",
-    topico: "1.2 Ideias principais e secundárias",
-    regraTipo: "Definição Conceitual vs. Detalhe Histórico",
-    caso: "Paragraph: 'Value-Added Tax (VAT) systems are designed to tax consumption neutrally across production stages by allowing businesses to credit tax paid on inputs against tax collected on outputs. First introduced in France in 1954, VAT has since been adopted by over 170 countries.'",
-    pergunta: "In this paragraph, the mention of France in 1954 serves as:",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Modal Verbs: Might / May / Could vs. Can't (Possibilidade vs. Impossibilidade Lógica)",
+    caso: "Sentence: 'The filing ______ be valid because the digital signature was revoked prior to submission, though it ______ qualify for a grace period.'",
+    pergunta: "Which modal pair expresses logical impossibility in the first clause and mere possibility in the second?",
     opcoes: [
-      "Secondary historical background supporting the explanation of VAT's core mechanism and global reach.",
-      "The main argument proving that VAT only works in European economies.",
-      "Evidence that input tax credits were abolished after 1954.",
-      "A criticism of consumption-based taxation."
+      "can't / might (ou 'may' / 'could')",
+      "must / must not",
+      "should / had to",
+      "will / would"
     ],
     correta: 0,
-    gatilho: "A primeira frase define o funcionamento central do IVA/VAT; o dado histórico ('First introduced in France in 1954') complementa como informação secundária.",
-    resolucao: "O núcleo conceitual está na neutralidade e no sistema de débito/crédito do VAT; o dado histórico contextualiza sua origem e difusão.",
-    regra: "Datas e locais de origem após uma definição conceitual funcionam como informação secundária de apoio."
-  },
-
-  // =========================================================================
-  // 1.3 INFORMAÇÕES EXPLÍCITAS, IMPLÍCITAS E INFERÊNCIAS
-  // =========================================================================
-  {
-    id: "en-inf-1",
+    gatilho: "Em dedução lógica: 'must' = alta certeza positiva; 'can't / couldn't' = impossibilidade lógica ('não pode ser que...'); 'may / might / could' = possibilidade.",
+    resolucao: "'Can't be valid' aqui não indica incapacidade física, mas conclusão lógica de que a declaração não pode ser válida diante da assinatura revogada.",
+    regra: "Can't (dedução) = não pode ser / impossível; May/Might/Could = pode ser que (possibilidade)."
+  }
+  ,{
+    id: "ing-14",
     materia: "Língua Inglesa",
-    topico: "1.3 Informações explícitas, implícitas e inferências",
-    regraTipo: "Paráfrase Fiel (Mesmo sentido com vocabulário distinto)",
-    caso: "Original sentence: 'Seldom do tax amnesties achieve sustained revenue gains, as they tend to erode voluntary compliance among punctual taxpayers.'",
-    pergunta: "Which option accurately paraphrases the original sentence?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Conditionals (Zero, First, Second, Third & Mixed Conditionals / Inversion)",
+    caso: "Sentence: 'Had the importer declared the actual transaction value, the customs authority ______ the goods without imposing a penalty.'",
+    pergunta: "Which form completes this inverted Third Conditional (unreal past condition), and what does 'Had the importer declared' mean?",
     opcoes: [
-      "Tax amnesties rarely generate lasting revenue increases because they weaken voluntary compliance by taxpayers who pay on time.",
-      "Tax amnesties always boost permanent revenue by encouraging punctual taxpayers.",
-      "Punctual taxpayers are the primary beneficiaries of frequent tax amnesties.",
-      "Voluntary compliance improves whenever tax amnesties are announced."
+      "would have released — 'Had the importer declared' is the formal inversion of 'If the importer had declared' (condição irreal no passado).",
+      "will release — expresses a real future condition.",
+      "would release — expresses a present hypothetical condition.",
+      "had released — expresses a habitual past fact."
     ],
     correta: 0,
-    gatilho: "'Seldom' (= rarely / raramente), 'sustained' (= lasting / duradouro), 'erode' (= weaken / corroer) e 'punctual' (= on time / pontuais).",
-    resolucao: "A paráfrase substitui cada expressão-chave por sinônimos exatos sem alterar a relação de causa ('as' = 'because').",
-    regra: "Seldom / Hardly ever = raramente (inversão verbo-sujeito no início da frase com sentido negativo)."
+    gatilho: "Inversão condicional formal (sem 'if'): 'Had + sujeito + particípio' = 'If + sujeito + had + particípio' -> exige 'would have + particípio' na oração principal.",
+    resolucao: "Outras inversões condicionais formais: 'Were I in your position...' (= If I were...) e 'Should you need assistance...' (= If you should need...).",
+    regra: "Had + S + V3 = If + S + had + V3 (3rd Conditional -> would have + V3)."
   },
   {
-    id: "en-inf-2",
+    id: "ing-15",
     materia: "Língua Inglesa",
-    topico: "1.3 Informações explícitas, implícitas e inferências",
-    regraTipo: "Armadilha de Extrapolação (Always, Never, All, Exclusively)",
-    caso: "Excerpt: 'Artificial intelligence tools can substantially accelerate anomaly detection in large customs datasets, though human oversight remains indispensable for final legal assessments.'",
-    pergunta: "What can be validly inferred from the excerpt?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "First vs. Second Conditional & Formal Inversion with 'Should' / 'Were'",
+    caso: "Sentence: '______ any taxpayer fail to submit the annual return on time, automatic penalties ______ apply under the new statute.'",
+    pergunta: "Which pair forms a valid formal conditional structure expressing a future possibility?",
     opcoes: [
-      "AI speeds up the identification of irregularities, but cannot replace human judgment in final legal decisions.",
-      "AI tools have eliminated all human involvement in customs clearance.",
-      "Human auditors never use software to analyze large datasets.",
-      "Anomaly detection is only possible through artificial intelligence."
+      "Should / will (inversão formal de 'If any taxpayer should fail..., automatic penalties will apply')",
+      "Had / will",
+      "Were / had",
+      "Unless / won't"
     ],
     correta: 0,
-    gatilho: "'Accelerate' (= speeds up) + 'human oversight remains indispensable' (= cannot replace human judgment). Distratores usam absolutos falsos ('all', 'never', 'only').",
-    resolucao: "O texto equilibra o ganho de velocidade da IA com a necessidade indispensável de supervisão humana na decisão jurídica final.",
-    regra: "Desconfie de alternativas com 'all', 'never', 'always', 'only' ou 'eliminated' quando o texto original usa termos ponderados ('can', 'substantially', 'remains')."
+    gatilho: "Em textos jurídicos e normativos em inglês, 'Should + sujeito + infinitivo sem to' substitui formalmente 'If + sujeito + present simple / should...'.",
+    resolucao: "A oração principal mantém o futuro ('will apply') ou o modal adequado ('may/must apply') característico da First Conditional.",
+    regra: "Should + S + V1 = If + S + V1 (formal First Conditional)."
   },
   {
-    id: "en-inf-3",
+    id: "ing-16",
     materia: "Língua Inglesa",
-    topico: "1.3 Informações explícitas, implícitas e inferências",
-    regraTipo: "Informação Implícita por Marcadores Temporais (No longer / Still / Yet)",
-    caso: "Excerpt: 'Small importers are no longer required to submit paper copies of certificates of origin when digital validation is available through the single-window portal.'",
-    pergunta: "What implicit information is conveyed by the expression 'are no longer required'?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Relative Clauses (Who, Whom, Whose, Which, That, Where)",
+    caso: "Sentence: 'The multinational corporation, ______ subsidiaries operate in tax havens, failed to submit the country-by-country report.'",
+    pergunta: "Which relative pronoun correctly expresses possession and completes the non-defining relative clause?",
     opcoes: [
-      "In the past, small importers were required to submit paper copies of certificates of origin.",
-      "Certificates of origin have been completely abolished for all imports.",
-      "The single-window portal does not accept digital validation.",
-      "Large importers must still submit paper copies in all cases."
+      "whose (pronome relativo possessivo: 'cujas subsidiárias')",
+      "which",
+      "that (não pode ser usado em oração explicativa entre vírgulas)",
+      "whom"
     ],
     correta: 0,
-    gatilho: "'No longer' (= não mais) pressupõe necessariamente que a obrigação existia anteriormente.",
-    resolucao: "Se pequenos importadores 'não são mais obrigados' a entregar cópias em papel quando há validação digital, infere-se que antes essa entrega em papel era exigida.",
-    regra: "No longer = não mais (pressupõe que acontecia antes); Still = ainda (pressupõe continuidade)."
+    gatilho: "Relação de posse ('as subsidiárias da corporação' = 'whose subsidiaries') exige 'whose' tanto para pessoas quanto para empresas/coisas.",
+    resolucao: "Além disso, em non-defining relative clauses (entre vírgulas), o pronome 'that' é gramaticalmente proibido.",
+    regra: "Whose = posse (cujo/cuja); entre vírgulas nunca se usa 'that' (usa-se which/who/whose)."
   },
   {
-    id: "en-inf-4",
+    id: "ing-17",
     materia: "Língua Inglesa",
-    topico: "1.3 Informações explícitas, implÍCITAS e inferências",
-    regraTipo: "Tom e Postura do Autor (Cautious / Skeptical / Critical)",
-    caso: "Excerpt: 'While proponents hail blockchain as a silver bullet against cross-border VAT fraud, real-world pilots reveal persistent interoperability bottlenecks and high implementation costs that temper initial optimism.'",
-    pergunta: "What is the author's tone regarding the immediate use of blockchain against VAT fraud?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Reduced Relative Clauses (Participle Clauses: -ing vs. -ed)",
+    caso: "Excerpt: 'Goods ______ in violation of customs regulations and vessels ______ prohibited cargo are subject to immediate seizure.'",
+    pergunta: "Which participle forms correctly reduce the relative clauses ('Goods that were imported...' and 'vessels that carry...')?",
     opcoes: [
-      "Cautious and realistic, acknowledging practical obstacles that limit overly optimistic expectations.",
-      "Unconditionally enthusiastic, describing blockchain as a flawless solution.",
-      "Indifferent and uninterested in cross-border taxation.",
-      "Hostile to any form of technological innovation in tax administration."
+      "imported (sentido passivo: mercadorias que foram importadas) / carrying (sentido ativo: embarcações que transportam)",
+      "importing / carried",
+      "import / carry",
+      "having import / to carried"
     ],
     correta: 0,
-    gatilho: "Expressões como 'silver bullet' (solução mágica, usada com distanciamento) e 'bottlenecks... that temper initial optimism' revelam cautela analítica.",
-    resolucao: "O autor não rejeita a tecnologia em absoluto, mas aponta gargalos reais que moderam ('temper') o otimismo inicial.",
-    regra: "Palavras como 'temper optimism', 'bottlenecks', 'caveats' indicam tom cauteloso/ponderado ('cautious / measured')."
+    gatilho: "Oração relativa reduzida: voz PASSIVA -> particípio passado (-ed / V3: 'imported'); voz ATIVA -> particípio presente (-ing: 'carrying').",
+    resolucao: "Reconhecer participles reduzidos evita confundir o verbo principal da frase com modificadores de substantivos.",
+    regra: "Reduced relative clause: Passiva = V3 (-ed); Ativa = V-ing."
   },
   {
-    id: "en-inf-5",
+    id: "ing-18",
     materia: "Língua Inglesa",
-    topico: "1.3 Informações explícitas, implícitas e inferências",
-    regraTipo: "Dedução Lógica em Normas e Exceções",
-    caso: "Excerpt: 'All passenger baggage arriving from abroad is subject to customs declaration, except for personal effects within the statutory duty-free allowance.'",
-    pergunta: "Based on the rule stated in the excerpt, if a traveler brings goods exceeding the statutory duty-free allowance, what follows?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Phrasal Verbs & Word Formation (Prefixes/Suffixes) in Formal Texts",
+    caso: "Excerpt: 'The committee decided to call off the hearing and look into the alleged underreporting of customs duties.'",
+    pergunta: "What do the phrasal verbs 'call off' and 'look into' mean, and what does the prefix 'under-' in 'underreporting' indicate?",
     opcoes: [
-      "The excess goods are not covered by the exception and must be declared to customs.",
-      "The entire baggage becomes exempt from any customs inspection.",
-      "Personal effects are prohibited from entering the country.",
-      "Only commercial cargo requires customs declaration."
+      "'Call off' = cancelar; 'look into' = investigar/examinar; 'under-' = insuficiência / abaixo do devido (subdeclaração).",
+      "'Call off' = adiar para amanhã; 'look into' = ignorar; 'under-' = excesso.",
+      "'Call off' = convocar; 'look into' = aprovar; 'under-' = repetição.",
+      "'Call off' = encerrar com sucesso; 'look into' = arquivar."
     ],
     correta: 0,
-    gatilho: "Regra geral ('All passenger baggage... is subject') + exceção delimitada ('except for... within the statutory allowance').",
-    resolucao: "O que ultrapassa o limite legal de isenção sai da exceção e cai na regra geral de obrigatoriedade de declaração aduaneira.",
-    regra: "Em textos normativos em inglês, tudo que excede o limite da cláusula 'except for / unless' retorna à regra geral."
+    gatilho: "Phrasal verbs essenciais: call off = cancel; put off = postpone (adiar); look into = investigate; carry out = execute/conduct; rule out = exclude/eliminate.",
+    resolucao: "Prefixos produtivos: under- (abaixo/insuficiente: undervalue, underreport); over- (excesso: overcharge, overestimate); mis- (erro/má conduta: misconduct, misclassify).",
+    regra: "Call off = cancelar; Put off = adiar; Look into = investigar; Carry out = realizar."
   },
   {
-    id: "en-inf-6",
+    id: "ing-19",
     materia: "Língua Inglesa",
-    topico: "1.3 Informações explícitas, implícitas e inferências",
-    regraTipo: "Vocabulário Figurado e Idiomático em Economia/Finanças",
-    caso: "Excerpt: 'Tightening tax enforcement without simplifying compliance rules may backfire, driving micro-entrepreneurs deeper into the shadow economy.'",
-    pergunta: "In this context, what do the expressions 'backfire' and 'shadow economy' mean?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Additional High-Frequency Phrasal Verbs in Legal & Economic Texts",
+    caso: "Excerpt: 'The ministry phased out the temporary tax exemption after carrying out an impact assessment that ruled out any risk of recession.'",
+    pergunta: "What is the exact meaning of 'phased out', 'carrying out', and 'ruled out' in this context?",
     opcoes: [
-      "Produzir o efeito contrário ao desejado (sair pela culatra) / economia informal (subterrânea).",
-      "Aumentar imediatamente a arrecadação / mercado financeiro regulado.",
-      "Eliminar a informalidade / comércio exterior legal.",
-      "Reduzir a carga tributária / setor público."
+      "'Phased out' = eliminou gradualmente; 'carrying out' = realizar/executar; 'ruled out' = descartou/excluiu.",
+      "'Phased out' = ampliou permanentemente; 'carrying out' = cancelou; 'ruled out' = aprovou por decreto.",
+      "'Phased out' = adiou indefinidamente; 'carrying out' = transportou fisicamente; 'ruled out' = legislou.",
+      "'Phased out' = ocultou; 'carrying out' = ignorou; 'ruled out' = confirmou."
     ],
     correta: 0,
-    gatilho: "'Backfire' = ter efeito reverso/indesejado; 'shadow economy' (ou 'informal/underground economy') = economia informal/não declarada.",
-    resolucao: "Endurecer a fiscalização sem simplificar regras pode gerar o efeito oposto ('backfire'), empurrando microempreendedores para a informalidade ('shadow economy').",
-    regra: "Backfire = sair pela culatra / gerar efeito reverso; Shadow economy = economia informal."
-  },
-
-  // =========================================================================
-  // 1.4 RELAÇÕES ENTRE INFORMAÇÕES E IDEIAS NO TEXTO OU ENTRE TEXTOS DISTINTOS
-  // =========================================================================
-  {
-    id: "en-rel-1",
-    materia: "Língua Inglesa",
-    topico: "1.4 Relações entre ideias no texto ou entre textos distintos",
-    regraTipo: "Comparação entre Dois Textos (Convergência vs. Divergência)",
-    caso: "Text A: 'Lower corporate tax rates attract foreign direct investment and stimulate job creation.' Text B: 'Empirical evidence indicates that multinational investors prioritize legal certainty, infrastructure, and skilled labor over marginal cuts in statutory tax rates.'",
-    pergunta: "How does Text B relate to the claim made in Text A?",
-    opcoes: [
-      "Text B challenges Text A's emphasis by arguing that structural and institutional factors matter more to investors than tax rate cuts alone.",
-      "Text B fully endorses Text A, stating that tax cuts are the sole driver of foreign investment.",
-      "Both texts agree that infrastructure is irrelevant to multinational companies.",
-      "Text A and Text B address completely unrelated topics."
-    ],
-    correta: 0,
-    gatilho: "Text A atribui o investimento à redução de alíquota; Text B afirma que investidores priorizam segurança jurídica e infraestrutura em vez de cortes marginais de alíquota.",
-    resolucao: "Há uma relação de divergência/relativização: o Texto B contesta a centralidade da redução tributária defendida no Texto A.",
-    regra: "Ao comparar Text A e Text B, identifique o eixo comum (atração de investimento) e veja se B reforça ('corroborates'), complementa ('expands') ou contesta ('challenges/qualifies') A."
+    gatilho: "Phase out = retirar/encerrar em etapas (oposto de 'phase in'); Carry out = conduzir/executar (estudo, auditoria, pesquisa); Rule out = descartar hipótese.",
+    resolucao: "Esses três phrasal verbs aparecem constantemente em relatórios da OCDE, FMI e textos de comércio exterior.",
+    regra: "Phase out = extinguir gradualmente; Carry out = executar/conduzir; Rule out = descartar/excluir."
   },
   {
-    id: "en-rel-2",
+    id: "ing-20",
     materia: "Língua Inglesa",
-    topico: "1.4 Relações entre ideias no texto ou entre textos distintos",
-    regraTipo: "Complementaridade entre Dois Textos (Regra Geral + Aplicação Setorial)",
-    caso: "Text A: 'International exchange of financial account information under the Common Reporting Standard (CRS) has drastically curtailed offshore tax evasion.' Text B: 'To leverage CRS data effectively, domestic tax agencies must invest in interoperable databases and specialized data-science teams.'",
-    pergunta: "What is the relationship between Text A and Text B?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Comparatives, Superlatives & Double Comparatives ('The more..., the more...')",
+    caso: "Sentence: 'The more complex cross-border supply chains become, ______ difficult it is for tax authorities to trace transfer pricing abuses.'",
+    pergunta: "Which structure completes this proportional comparative ('quanto mais..., mais...')?",
     opcoes: [
-      "Text B complements Text A by specifying the internal institutional conditions needed to maximize the benefits described in Text A.",
-      "Text B refutes Text A by claiming that the Common Reporting Standard failed completely.",
-      "Text A contradicts Text B by arguing against data-science teams.",
-      "Text B proves that offshore tax evasion no longer exists anywhere."
+      "the more ('The more complex..., the more difficult...' — estrutura correlativa 'The + comparativo..., the + comparativo...')",
+      "the most",
+      "more than",
+      "as much as"
     ],
     correta: 0,
-    gatilho: "Text A mostra o impacto positivo do intercâmbio internacional (CRS); Text B aponta o que as agências internas precisam fazer para aproveitar esses dados ('To leverage CRS data effectively...').",
-    resolucao: "Os textos são complementares: o segundo detalha o requisito operacional interno para concretizar o potencial apontado no primeiro.",
-    regra: "Quando o Texto B começa com 'To leverage / To implement / Building on...', ele complementa o Texto A com condições práticas."
+    gatilho: "Proporção crescente em inglês usa o artigo definido 'the' antes de ambos os comparativos: 'The + comparative..., the + comparative...'.",
+    resolucao: "Cuidado para não trocar o segundo comparativo por superlativo ('the most difficult' estaria incorreto nessa correlação).",
+    regra: "Quanto mais X, mais Y = The + comparative..., the + comparative..."
   },
   {
-    id: "en-rel-3",
+    id: "ing-21",
     materia: "Língua Inglesa",
-    topico: "1.4 Relações entre ideias no texto ou entre textos distintos",
-    regraTipo: "Articulação Interna: Problema -> Causa -> Solução",
-    caso: "Excerpt: '(1) Port congestion has delayed perishable imports by up to five days. (2) This bottleneck stems largely from fragmented inspections conducted sequentially by separate border agencies. (3) Integrating these checks into a single coordinated inspection window has cut clearance times by 60%.'",
-    pergunta: "How are sentences (1), (2), and (3) logically connected?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Quantifiers: Few vs. A few / Little vs. A little / Much vs. Many",
+    caso: "Compare: (I) 'Few taxpayers understood the new rule, so compliance dropped.' (II) 'A few taxpayers requested clarification before the deadline.'",
+    pergunta: "What is the semantic difference between 'few' and 'a few' (and between 'little' and 'a little')?",
     opcoes: [
-      "Sentence (1) states a problem, (2) identifies its underlying cause, and (3) presents an effective solution and its outcome.",
-      "Sentence (1) presents a solution, (2) rejects it, and (3) introduces an unrelated issue.",
-      "All three sentences describe distinct problems with no proposed remedy.",
-      "Sentence (3) contradicts the existence of port congestion mentioned in (1)."
+      "'Few' (contáveis) e 'little' (incontáveis) têm sentido negativo/escasso ('poucos / quase nenhum'); 'a few' e 'a little' têm sentido positivo ('alguns / um pouco, o suficiente').",
+      "'Few' indica grande quantidade e 'a few' indica zero.",
+      "'Few' é usado com substantivos incontáveis e 'little' com contáveis.",
+      "Não há nenhuma diferença de sentido entre eles."
     ],
     correta: 0,
-    gatilho: "'Delayed' (problema) -> 'stems largely from' (causa) -> 'Integrating these checks... has cut clearance times' (solução e resultado).",
-    resolucao: "O parágrafo segue a progressão clássica de textos técnicos: diagnóstico do problema, identificação da causa raiz e medida corretiva com resultado mensurado.",
-    regra: "Verbos como 'stem from / arise from' ligam o problema à causa; construções gerundivas/infinitivas de ação ('Integrating...') introduzem a solução."
+    gatilho: "Sem artigo ('few / little') = quase nada (tom negativo); Com artigo ('a few / a little') = alguns / um pouco (tom positivo). Contáveis = few/many; Incontáveis = little/much.",
+    resolucao: "Em textos econômicos ('little evidence', 'few exemptions'), a ausência do artigo 'a' muda a conclusão de 'existe alguma prova' para 'praticamente não há prova'.",
+    regra: "Few/Little = quase nenhum (negativo); A few/A little = alguns/um pouco (positivo)."
   },
   {
-    id: "en-rel-4",
+    id: "ing-22",
     materia: "Língua Inglesa",
-    topico: "1.4 Relações entre ideias no texto ou entre textos distintos",
-    regraTipo: "Divergência Conceitual entre Autores (Equidade vs. Eficiência)",
-    caso: "Author 1: 'Progressive income taxation is essential to reduce wealth inequality, even if higher top marginal rates slightly dampen entrepreneurial risk-taking.' Author 2: 'Broad-based consumption taxes with low uniform rates are preferable because they minimize economic distortions and administrative complexity.'",
-    pergunta: "On what core principle do Author 1 and Author 2 differ?",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Negative Inversion at the Beginning of a Sentence (Not only, Seldom, Rarely, Under no circumstances)",
+    caso: "Sentence: 'Not only ______ the company fail to report foreign income, but it also falsified customs invoices.'",
+    pergunta: "Which auxiliary verb completes the mandatory subject-auxiliary inversion after 'Not only'?",
     opcoes: [
-      "Author 1 prioritizes redistributive equity via progressive income taxes, whereas Author 2 prioritizes economic efficiency and simplicity via uniform consumption taxes.",
-      "Author 1 opposes any form of income taxation, while Author 2 advocates high progressive wealth taxes.",
-      "Both authors argue that administrative complexity should be maximized.",
-      "Author 2 claims that consumption taxes are more progressive than income taxes."
+      "did ('Not only did the company fail...' — advérbio/expressão negativa no início da frase exige inversão de pergunta: auxiliar + sujeito + verbo principal no infinitivo)",
+      "was",
+      "has",
+      "had"
     ],
     correta: 0,
-    gatilho: "Author 1 foca em 'reduce wealth inequality' (equidade/progressividade); Author 2 foca em 'minimize economic distortions and administrative complexity' (eficiência/neutralidade).",
-    resolucao: "O contraste reflete o dilema clássico das finanças públicas entre progressividade distributiva (Autor 1) e neutralidade/eficiência administrativa (Autor 2).",
-    regra: "Em debates de política fiscal em inglês: 'equity / redistribution / progressive' vs. 'efficiency / neutrality / broad-based'."
+    gatilho: "Expressões negativas/restritivas no início da frase ('Not only', 'Never', 'Seldom', 'Rarely', 'Under no circumstances', 'Only then') exigem inversão auxiliar + sujeito.",
+    resolucao: "Como o verbo principal está no passado simples ('failed' -> infinitivo 'fail' + 'falsified' na segunda oração), o auxiliar exigido é 'did'.",
+    regra: "Negativa no início da frase (Not only, Never, Seldom, Under no circumstances) -> Auxiliar + Sujeito + Verbo."
+  },
+  {
+    id: "ing-23",
+    materia: "Língua Inglesa",
+    topico: "2. Itens gramaticais relevantes para a compreensão dos conteúdos semânticos",
+    regraTipo: "Gerund (-ing) vs. Infinitive (to + V) After Specific Verbs & Prepositions",
+    caso: "Sentence: 'The agency is committed to ______ (enhance) border security and avoids ______ (impose) unnecessary delays on compliant traders.'",
+    pergunta: "Which verb forms correctly follow 'committed to' and 'avoids'?",
+    opcoes: [
+      "enhancing / imposing ('to' em 'committed to / look forward to / object to / in addition to' é PREPOSIÇÃO, exigindo -ing; e 'avoid' rege gerúndio -ing)",
+      "enhance / to impose",
+      "enhancing / to impose",
+      "enhance / imposing"
+    ],
+    correta: 0,
+    gatilho: "Após qualquer preposição (inclusive quando 'to' funciona como preposição em 'committed to', 'dedicated to', 'used to'), o verbo vai para o gerúndio (-ing). Verbos como 'avoid, deny, suggest, consider, risk' também pedem -ing.",
+    resolucao: "Confundir 'to' preposição com 'to' marca de infinitivo é uma das pegadinhas gramaticais mais tradicionais.",
+    regra: "Preposição (inclusive 'committed to / look forward to') + V-ing; Avoid / Deny / Suggest + V-ing."
+  },
+  {
+    id: "ing-24",
+    materia: "Língua Inglesa",
+    topico: "1 e 2. Vocabulário Técnico: Comércio Exterior, Aduana e Tributação Internacional",
+    regraTipo: "Technical Terminology in Customs & Taxation",
+    caso: "Excerpt: 'Counterfeit goods seized at the border are subject to forfeiture, whereas legitimate imports pay ad valorem tariffs based on their customs valuation.'",
+    pergunta: "What do 'counterfeit goods', 'seized', 'forfeiture' and 'customs valuation' mean?",
+    opcoes: [
+      "Mercadorias falsificadas/contrafeitas (counterfeit goods), apreendidas (seized), perdimento/confisco (forfeiture) e valoração aduaneira (customs valuation).",
+      "Mercadorias perecíveis, exportadas, reembolso tributário e câmbio flutuante.",
+      "Bens de capital, isentas, arbitragem internacional e subsídio agrícola.",
+      "Amostras grátis, devolvidas, fiança bancária e zona franca."
+    ],
+    correta: 0,
+    gatilho: "Vocabulário nuclear de aduana: counterfeit = falsificado/contrafação; seize/seizure = apreender/apreensão; forfeiture = pena de perdimento; customs valuation = valoração aduaneira; smuggling = contrabando/descaminho.",
+    resolucao: "Dominar esse léxico técnico acelera diretamente a leitura de textos específicos da Receita Federal e comércio exterior.",
+    regra: "Counterfeit = falsificado; Seizure = apreensão; Forfeiture = perdimento; Customs valuation = valoração aduaneira."
+  },
+  {
+    id: "ing-25",
+    materia: "Língua Inglesa",
+    topico: "1. Compreensão de texto escrito em língua inglesa",
+    regraTipo: "Tone, Author's Attitude & Hedging Language (Epistemic Modality)",
+    caso: "Excerpt: 'While preliminary figures suggest that the new withholding mechanism may curb under-invoicing, further empirical evidence is needed before drawing definitive conclusions.'",
+    pergunta: "How would you describe the author's tone and stance in this excerpt?",
+    opcoes: [
+      "Cautious and analytical (cauteloso e analítico — usa 'preliminary', 'suggest', 'may' e pede mais evidência empírica antes de conclusões definitivas).",
+      "Dogmatic and celebratory (afirma que o problema foi definitivamente resolvido).",
+      "Hostile and dismissive (rejeita completamente o mecanismo de retenção).",
+      "Sarcastic and informal."
+    ],
+    correta: 0,
+    gatilho: "Marcadores de cautela acadêmica/técnica (hedging): 'suggest', 'may/might', 'preliminary', 'appear to', 'tend to' indicam postura prudente, nunca certeza absoluta.",
+    resolucao: "Questões de tom/atitude do autor cobram justamente se o candidato percebe a diferença entre afirmação categórica e hipótese cautelosa.",
+    regra: "Hedging ('suggest', 'may', 'preliminary') = tom cauteloso, objetivo e analítico (nunca dogmático)."
   }
 ];
