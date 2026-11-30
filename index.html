@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Treinador RFB — Casos Práticos</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-2: #0b1220;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #10b981;
+      --accent-2: #3b82f6;
+      --warn: #f59e0b;
+      --err: #ef4444;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 14px;
+    }
+    .app { max-width: 680px; margin: 0 auto; }
+
+    .mode-banner {
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin-bottom: 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .mode-novo {
+      background: rgba(59, 130, 246, 0.14);
+      border: 1px solid rgba(59, 130, 246, 0.4);
+      color: #bfdbfe;
+    }
+    .mode-revisao {
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid rgba(245, 158, 11, 0.55);
+      color: #fde68a;
+    }
+
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+    .top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    h1 { font-size: 1.08rem; font-weight: 700; }
+    .badge {
+      font-size: 0.74rem;
+      background: rgba(16, 185, 129, 0.15);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+    @media (max-width: 480px) {
+      .stats { grid-template-columns: repeat(2, 1fr); }
+    }
+    .stat {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 10px;
+      text-align: center;
+    }
+    .stat strong { display: block; font-size: 0.98rem; color: #fff; }
+    .stat span { font-size: 0.7rem; color: var(--muted); }
+
+    .controls {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 520px) {
+      .controls { grid-template-columns: 1fr; }
+    }
+    select {
+      width: 100%;
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.88rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 12px;
+    }
+    .tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .topic-tag {
+      font-size: 0.74rem;
+      color: #93c5fd;
+      background: rgba(59, 130, 246, 0.15);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      padding: 3px 8px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .rule-tag {
+      font-size: 0.74rem;
+      color: #6ee7b7;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 3px 8px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .case-box {
+      background: var(--card-2);
+      border-left: 3px solid var(--accent-2);
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      font-size: 0.94rem;
+    }
+    .question { font-weight: 600; margin-bottom: 12px; font-size: 0.96rem; }
+    .options { display: flex; flex-direction: column; gap: 8px; }
+    .opt {
+      text-align: left;
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 12px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .opt:hover:not(:disabled) { border-color: var(--accent-2); }
+    .opt:disabled { cursor: default; opacity: 0.96; }
+    .opt.correct {
+      border-color: var(--accent);
+      background: rgba(16, 185, 129, 0.16);
+    }
+    .opt.wrong {
+      border-color: var(--err);
+      background: rgba(239, 68, 68, 0.16);
+    }
+
+    .feedback {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: none;
+    }
+    .feedback.show { display: block; }
+    .fb-item {
+      background: var(--card-2);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      font-size: 0.88rem;
+    }
+    .fb-item strong { color: #fde68a; display: block; margin-bottom: 2px; }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btn {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: none;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-primary { background: var(--accent); color: #052e16; }
+    .btn-warn {
+      background: rgba(245, 158, 11, 0.16);
+      color: #fcd34d;
+      border: 1px solid rgba(245, 158, 11, 0.45);
+    }
+    .btn-secondary {
+      background: var(--card-2);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      padding: 8px 10px;
+      width: auto;
+    }
+    .footer-tools {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div id="mode-banner" class="mode-banner mode-novo">
+      <span id="mode-text">Estudo Novo • Ciclo 1</span>
+      <span id="mode-progress">0/0 no ciclo</span>
+    </div>
+
+    <header>
+      <div class="top-row">
+        <h1>RFB Analista • Casos Práticos</h1>
+        <span class="badge">Progresso salvo</span>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong id="st-feitos">0</strong><span>Resolvidos</span></div>
+        <div class="stat"><strong id="st-acertos">0%</strong><span>Precisão</span></div>
+        <div class="stat"><strong id="st-reforcos">0</strong><span>Reforços</span></div>
+        <div class="stat"><strong id="st-ciclo">1º</strong><span>Ciclo atual</span></div>
+      </div>
+    </header>
+
+    <div class="controls">
+      <select id="sel-materia"></select>
+      <select id="sel-topico"></select>
+    </div>
+
+    <main class="card">
+      <div class="tags">
+        <span class="topic-tag" id="lbl-topico">Carregando...</span>
+        <span class="rule-tag" id="lbl-regra-tipo"></span>
+      </div>
+      <div class="case-box" id="lbl-caso"></div>
+      <div class="question" id="lbl-pergunta"></div>
+      <div class="options" id="box-opcoes"></div>
+
+      <div class="feedback" id="box-feedback">
+        <div class="fb-item">
+          <strong>Gatilho do caso / Onde mora a armadilha</strong>
+          <span id="fb-gatilho"></span>
+        </div>
+        <div class="fb-item">
+          <strong>Resolução direta</strong>
+          <span id="fb-resolucao"></span>
+        </div>
+        <div class="fb-item">
+          <strong>Regra de bolso (revisão rápida)</strong>
+          <span id="fb-regra"></span>
+        </div>
+
+        <div class="actions">
+          <button class="btn btn-primary" id="btn-proximo">Avançar para novo caso</button>
+          <button class="btn btn-warn" id="btn-mesmo-assunto">
+            Tive dificuldade → Gerar outra deste mesmo assunto
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <div class="footer-tools">
+      <button class="btn btn-secondary" id="btn-reset-materia">Zerar progresso desta matéria</button>
+    </div>
+  </div>
+
+  <!-- Adicione novos arquivos de matéria aqui conforme avançar (ex.: tributario.js, contabilidade.js) -->
+  <script src="materias/portugues.js"></script>
+
+  <script>
+    const STORAGE_KEY = "rfb_casos_praticos_v1";
+
+    function getBancoCompleto() {
+      const fontes = [];
+      if (Array.isArray(window.CASOS_PORTUGUES)) fontes.push(...window.CASOS_PORTUGUES);
+      if (Array.isArray(window.CASOS_TRIBUTARIO)) fontes.push(...window.CASOS_TRIBUTARIO);
+      if (Array.isArray(window.CASOS_CONTABILIDADE)) fontes.push(...window.CASOS_CONTABILIDADE);
+      return fontes;
+    }
+
+    function carregarEstado() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : { materias: {}, ultimaMateria: null };
+      } catch {
+        return { materias: {}, ultimaMateria: null };
+      }
+    }
+
+    function salvarEstado() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(estado));
+    }
+
+    function estadoDaMateria(materia) {
+      if (!estado.materias[materia]) {
+        estado.materias[materia] = {
+          feitos: 0,
+          acertos: 0,
+          reforcos: 0,
+          ciclo: 1,
+          vistosNoCiclo: [],
+          errosIds: []
+        };
+      }
+      return estado.materias[materia];
+    }
+
+    const BANCO = getBancoCompleto();
+    let estado = carregarEstado();
+    let atual = null;
+    let isRevisaoAtual = false;
+
+    const selMateria = document.getElementById("sel-materia");
+    const selTopico = document.getElementById("sel-topico");
+    const modeBanner = document.getElementById("mode-banner");
+    const modeText = document.getElementById("mode-text");
+    const modeProgress = document.getElementById("mode-progress");
+    const lblTopico = document.getElementById("lbl-topico");
+    const lblRegraTipo = document.getElementById("lbl-regra-tipo");
+    const lblCaso = document.getElementById("lbl-caso");
+    const lblPergunta = document.getElementById("lbl-pergunta");
+    const boxOpcoes = document.getElementById("box-opcoes");
+    const boxFeedback = document.getElementById("box-feedback");
+
+    function initSelects() {
+      const materias = [...new Set(BANCO.map(q => q.materia))];
+      selMateria.innerHTML = materias.map(m => `<option value="${m}">${m}</option>`).join("");
+      if (estado.ultimaMateria && materias.includes(estado.ultimaMateria)) {
+        selMateria.value = estado.ultimaMateria;
+      }
+      atualizarTopicos();
+    }
+
+    function atualizarTopicos() {
+      const mat = selMateria.value;
+      const topicos = [...new Set(BANCO.filter(q => q.materia === mat).map(q => q.topico))];
+      selTopico.innerHTML =
+        `<option value="__TODOS__">Todos os tópicos (${mat})</option>` +
+        topicos.map(t => `<option value="${t}">${t}</option>`).join("");
+    }
+
+    function obterPoolAtual() {
+      const mat = selMateria.value;
+      const top = selTopico.value;
+      const filtrados = BANCO.filter(q => q.materia === mat && (top === "__TODOS__" || q.topico === top));
+      return filtrados.length ? filtrados : BANCO.filter(q => q.materia === mat);
+    }
+
+    function escolherCaso(mesmoAssunto = false) {
+      const mat = selMateria.value;
+      estado.ultimaMateria = mat;
+      const st = estadoDaMateria(mat);
+
+      let pool = obterPoolAtual();
+
+      if (mesmoAssunto && atual) {
+        const mesmoTopico = BANCO.filter(q => q.materia === mat && q.topico === atual.topico && q.id !== atual.id);
+        const mesmaMateria = BANCO.filter(q => q.materia === mat && q.id !== atual.id);
+        pool = mesmoTopico.length ? mesmoTopico : (mesmaMateria.length ? mesmaMateria : pool);
+      }
+
+      let naoVistos = pool.filter(q => !st.vistosNoCiclo.includes(q.id));
+
+      // Se rodou todo o pool do ciclo, inicia novo ciclo e entra em Modo Revisão
+      if (!naoVistos.length && !mesmoAssunto) {
+        const idsPool = pool.map(q => q.id);
+        st.vistosNoCiclo = st.vistosNoCiclo.filter(id => !idsPool.includes(id));
+        st.ciclo += 1;
+        naoVistos = [...pool];
+      }
+
+      isRevisaoAtual = st.ciclo > 1;
+
+      // Em ciclos de revisão, prioriza questões que o usuário errou antes
+      let candidatos = naoVistos.length ? naoVistos : pool;
+      if (isRevisaoAtual) {
+        const prioritarias = candidatos.filter(q => st.errosIds.includes(q.id));
+        if (prioritarias.length) candidatos = prioritarias;
+      }
+
+      atual = candidatos[Math.floor(Math.random() * candidatos.length)];
+      if (!st.vistosNoCiclo.includes(atual.id)) {
+        st.vistosNoCiclo.push(atual.id);
+      }
+
+      salvarEstado();
+      atualizarBannerEStats();
+      renderCaso();
+    }
+
+    function atualizarBannerEStats() {
+      const mat = selMateria.value;
+      const st = estadoDaMateria(mat);
+      const pool = obterPoolAtual();
+      const vistosNoPool = pool.filter(q => st.vistosNoCiclo.includes(q.id)).length;
+
+      document.getElementById("st-feitos").textContent = st.feitos;
+      const pct = st.feitos ? Math.round((st.acertos / st.feitos) * 100) : 0;
+      document.getElementById("st-acertos").textContent = `${pct}%`;
+      document.getElementById("st-reforcos").textContent = st.reforcos;
+      document.getElementById("st-ciclo").textContent = `${st.ciclo}º`;
+
+      modeProgress.textContent = `${vistosNoPool}/${pool.length} no ciclo`;
+
+      if (st.ciclo > 1) {
+        modeBanner.className = "mode-banner mode-revisao";
+        modeText.textContent = `🔄 MODO REVISÃO (Ciclo ${st.ciclo}) — Você já rodou os assuntos desta seleção.`;
+      } else {
+        modeBanner.className = "mode-banner mode-novo";
+        modeText.textContent = `📘 ESTUDO NOVO (Ciclo 1) — Casos inéditos deste ciclo.`;
+      }
+    }
+
+    function renderCaso() {
+      boxFeedback.classList.remove("show");
+      lblTopico.textContent = `${atual.materia} • ${atual.topico}`;
+      lblRegraTipo.textContent = atual.regraTipo ? `Hipótese/Regra: ${atual.regraTipo}` : "Caso Prático";
+      lblCaso.textContent = atual.caso;
+      lblPergunta.textContent = atual.pergunta;
+      boxOpcoes.innerHTML = "";
+
+      atual.opcoes.forEach((txt, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "opt";
+        btn.textContent = `${String.fromCharCode(65 + idx)}) ${txt}`;
+        btn.onclick = () => responder(idx, btn);
+        boxOpcoes.appendChild(btn);
+      });
+    }
+
+    function responder(idx, btnClicado) {
+      const mat = selMateria.value;
+      const st = estadoDaMateria(mat);
+      const botoes = [...boxOpcoes.querySelectorAll("button")];
+      botoes.forEach(b => (b.disabled = true));
+
+      st.feitos += 1;
+      const acertou = idx === atual.correta;
+
+      if (acertou) {
+        st.acertos += 1;
+        st.errosIds = st.errosIds.filter(id => id !== atual.id);
+        btnClicado.classList.add("correct");
+      } else {
+        if (!st.errosIds.includes(atual.id)) st.errosIds.push(atual.id);
+        btnClicado.classList.add("wrong");
+        botoes[atual.correta].classList.add("correct");
+      }
+
+      document.getElementById("fb-gatilho").textContent = atual.gatilho;
+      document.getElementById("fb-resolucao").textContent = atual.resolucao;
+      document.getElementById("fb-regra").textContent = atual.regra;
+      boxFeedback.classList.add("show");
+
+      salvarEstado();
+      atualizarBannerEStats();
+    }
+
+    selMateria.onchange = () => {
+      atualizarTopicos();
+      escolherCaso(false);
+    };
+    selTopico.onchange = () => escolherCaso(false);
+
+    document.getElementById("btn-proximo").onclick = () => escolherCaso(false);
+
+    document.getElementById("btn-mesmo-assunto").onclick = () => {
+      const mat = selMateria.value;
+      const st = estadoDaMateria(mat);
+      st.reforcos += 1;
+      salvarEstado();
+      escolherCaso(true);
+    };
+
+    document.getElementById("btn-reset-materia").onclick = () => {
+      const mat = selMateria.value;
+      if (confirm(`Zerar todo o progresso salvo de "${mat}"?`)) {
+        delete estado.materias[mat];
+        salvarEstado();
+        escolherCaso(false);
+      }
+    };
+
+    initSelects();
+    escolherCaso(false);
+  </script>
+</body>
+</html>
