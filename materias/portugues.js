@@ -359,7 +359,6 @@ window.CASOS_PORTUGUES = [
     resolucao: "Quando o sujeito pratica e sofre simultaneamente a ação (ou há reciprocidade entre sujeitos plurais: 'cumprimentaram-se'), caracteriza-se a voz reflexiva (ou recíproca).",
     regra: "VTD + 'se' com sujeito paciente = Passiva sintética; Sujeito agente e paciente ao mesmo tempo = Reflexiva."
   }
-];
 ,{
     id: "port-21",
     materia: "Língua Portuguesa",
@@ -720,3 +719,4 @@ window.CASOS_PORTUGUES = [
     resolucao: "A posição de 'pois' importa muito em provas: posposto ao verbo é conclusivo; anteposto ao verbo é explicativo/causal.",
     regra: "Conclusivos: logo, portanto, por conseguinte, assim, destarte. 'Pois' posposto = conclusivo; anteposto = explicativo/causal."
   }
+];
