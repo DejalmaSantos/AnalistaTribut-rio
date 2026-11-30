@@ -1,765 +1,722 @@
 window.CASOS_PORTUGUES = [
-  // =========================================================================
-  // 1. COMPREENSÃO E INTERPRETAÇÃO DE TEXTOS
-  // =========================================================================
   {
-    id: "pt-interp-1",
+    id: "port-01",
     materia: "Língua Portuguesa",
     topico: "1. Compreensão e interpretação de textos",
-    regraTipo: "Pressuposto vs. Subentendido",
-    caso: "Em comunicado institucional, consta: 'A Receita Federal voltou a autuar contribuintes que utilizam empresas de fachada para simular operações de exportação.'",
-    pergunta: "Qual informação está logicamente pressuposta pela construção verbal 'voltou a autuar'?",
+    regraTipo: "Compreensão (dado explícito) vs. Interpretação (inferência válida)",
+    caso: "Texto: 'Embora a fiscalização eletrônica tenha ampliado o cruzamento de dados em tempo real, a análise pericial aprofundada continua indispensável nos casos de fraude contábil sofisticada.'",
+    pergunta: "Qual conclusão constitui interpretação válida (inferência autorizada pelo texto) sem incorrer em extrapolação?",
     opcoes: [
-      "A Receita Federal já havia realizado autuações semelhantes em momento anterior.",
-      "Todos os exportadores brasileiros utilizam empresas de fachada.",
-      "As autuações anteriores foram anuladas administrativamente.",
-      "A fiscalização encerrou definitivamente as operações sobre exportações."
+      "A automação amplia a capacidade de detecção, mas não elimina a necessidade de exame técnico detalhado em fraudes complexas.",
+      "A fiscalização eletrônica substituirá totalmente a perícia contábil nos próximos dois anos.",
+      "Fraudes contábeis simples não são alcançadas pelo cruzamento eletrônico de dados.",
+      "A análise pericial tornou-se dispensável após a implantação de sistemas em tempo real."
     ],
     correta: 0,
-    gatilho: "O verbo auxiliar 'voltar a' funciona como marcador linguístico de pressuposição de anterioridade.",
-    resolucao: "Pressuposto é uma ideia implícita sustentada por uma marca formal no texto ('voltou a' = repetição de algo que já acontecia antes).",
-    regra: "Pressuposto = implícito preso a uma palavra/expressão do texto ('voltar a', 'deixar de', 'ainda'); Subentendido = dedução contextual sem marca gramatical direta."
+    gatilho: "Concessão ('Embora...') + permanência ('continua indispensável'): avanço tecnológico e exame pericial se complementam.",
+    resolucao: "Extrapolação ocorre quando se afirma futuro não mencionado ('substituirá') ou nega algo dito ('dispensável'). A primeira opção sintetiza exatamente o que o texto permite deduzir.",
+    regra: "Compreensão = o que está dito; Interpretação = o que o texto autoriza inferir; Extrapolação = o que vai além do texto."
   },
   {
-    id: "pt-interp-2",
+    id: "port-02",
     materia: "Língua Portuguesa",
     topico: "1. Compreensão e interpretação de textos",
-    regraTipo: "Ideia principal vs. Argumento secundário",
-    caso: "Leia o trecho: 'A digitalização dos processos fiscais elevou a eficiência da administração tributária. Com o cruzamento eletrônico de notas fiscais, declarações de imposto de renda e movimentações financeiras, o tempo médio de análise de restituições caiu pela metade nos últimos anos.'",
-    pergunta: "Na estrutura do parágrafo, qual é a relação entre o primeiro e o segundo período?",
+    regraTipo: "Identificação de Redução/Contrariedade e Armadilhas de Leitura",
+    caso: "Texto: 'A transparência fiscal fortalece a confiança institucional, desde que os dados divulgados respeitem o sigilo legal e a proteção de informações pessoais.'",
+    pergunta: "Se uma questão afirmar que 'a transparência fiscal exige a divulgação irrestrita de quaisquer dados, independentemente de sigilo', o que ela faz em relação ao texto?",
     opcoes: [
-      "O primeiro apresenta a tese/ideia central; o segundo traz evidência e detalhamento que a comprovam.",
-      "O segundo período contradiz a afirmação inicial ao mostrar lentidão na análise.",
-      "Ambos os períodos tratam de assuntos independentes sem vínculo lógico.",
-      "O primeiro período é apenas um exemplo histórico do segundo."
+      "Contradiz o texto, pois este condiciona o fortalecimento da confiança ao respeito ao sigilo legal e à proteção de dados pessoais.",
+      "Reproduz literalmente a tese central do texto.",
+      "Apresenta uma paráfrase fiel e equivalente.",
+      "Apenas resume a conclusão sem alterar o sentido."
     ],
     correta: 0,
-    gatilho: "Tópico frasal genérico no 1º período ('elevou a eficiência') seguido de dado concreto no 2º ('tempo médio caiu pela metade').",
-    resolucao: "O parágrafo padrão inicia com a afirmação nuclear (ideia principal) e a sustenta por meio de exemplificação e dado empírico.",
-    regra: "Tópico frasal = síntese da ideia central; períodos seguintes = provas, causas, exemplos ou consequências que validam o tópico."
+    gatilho: "Expressões restritivas/condicionais ('desde que...') estabelecem limite obrigatório; trocá-las por 'irrestrita' ou 'independentemente' gera contradição.",
+    resolucao: "O texto impõe condição expressa ('desde que...'). Afirmar divulgação irrestrita inverte o sentido original.",
+    regra: "Condição do texto ('desde que') não pode ser convertida em liberdade irrestrita ou incondicional."
   },
   {
-    id: "pt-interp-3",
+    id: "port-03",
     materia: "Língua Portuguesa",
-    topico: "1. Compreensão e interpretação de textos",
-    regraTipo: "Inferência válida vs. Extrapolação",
-    caso: "Texto: 'Embora a malha fina identifique divergências cadastrais automaticamente, a lavratura do auto de infração depende da análise técnica da autoridade competente.'",
-    pergunta: "Infere-se corretamente do texto que:",
+    topico: "1. Tipologia e gêneros textuais",
+    regraTipo: "Tipologia Textual (Dissertativo-Expositivo vs. Dissertativo-Argumentativo e Injuntivo)",
+    caso: "Trecho A: 'O regime aduaneiro especial de drawback suspende ou elimina tributos incidentes na aquisição de insumos empregados na industrialização de produto a ser exportado.' Trecho B: 'Portanto, ampliar esse mecanismo é medida urgente para sustentar a competitividade externa da indústria nacional.'",
+    pergunta: "Qual é a tipologia predominante em Trecho A e em Trecho B, respectivamente?",
     opcoes: [
-      "A detecção automática de divergência na malha fina não resulta, por si só e imediatamente, em autuação sem intervenção técnica.",
-      "Nenhum contribuinte retido em malha fina chega a ser autuado.",
-      "A malha fina substitui integralmente o trabalho do auditor e do analista.",
-      "Toda divergência cadastral decorre de fraude dolosa."
+      "Trecho A = dissertativo-expositivo (apresenta conceito/mecanismo informativo); Trecho B = dissertativo-argumentativo (defende posicionamento/tese com juízo de valor/urgência).",
+      "Trecho A = narrativo; Trecho B = injuntivo.",
+      "Ambos são puramente descritivos.",
+      "Trecho A = injuntivo; Trecho B = narrativo."
     ],
     correta: 0,
-    gatilho: "A expressão 'depende da análise técnica' estabelece condição necessária entre a triagem eletrônica e o auto de infração.",
-    resolucao: "Se a autuação depende de análise técnica posterior, a triagem automática sozinha não basta para formalizar o lançamento de ofício.",
-    regra: "Inferência válida = decorrência lógica estrita do que está dito; Extrapolação = afirmar 'sempre', 'nunca' ou 'todos' quando o texto não autoriza."
-  },
-
-  // =========================================================================
-  // 2. TIPOS OU MODOS DE ORGANIZAÇÃO TEXTUAL
-  // =========================================================================
-  {
-    id: "pt-tipos-1",
-    materia: "Língua Portuguesa",
-    topico: "2. Tipos ou modos de organização textual",
-    regraTipo: "Narração vs. Descrição vs. Argumentação",
-    caso: "Trecho de relatório: 'Às 8h15, a equipe ingressou no depósito alfandegado. Em seguida, lacrou os contêineres suspeitos e notificou o representante legal. Ao meio-dia, concluiu o termo de retenção.'",
-    pergunta: "Qual modo de organização textual predomina no trecho?",
-    opcoes: [
-      "Narração, marcada pela sucessão cronológica de ações e transformação de estado no tempo.",
-      "Descrição pura, pois apenas enumera características físicas dos contêineres.",
-      "Dissertação argumentativa, pois defende uma tese jurídica controversa.",
-      "Injuntivo/instrucional, pois dá ordens ao leitor."
-    ],
-    correta: 0,
-    gatilho: "Marcadores temporais ('Às 8h15', 'Em seguida', 'Ao meio-dia') + verbos de ação no pretérito perfeito ('ingressou', 'lacrou', 'notificou', 'concluiu').",
-    resolucao: "A sequência de fatos encadeados no eixo temporal caracteriza a tipologia narrativa (comum em relatórios de diligência e autos circunstanciados).",
-    regra: "Narração = progressão no tempo (ações sucessivas); Descrição = retrato simultâneo de atributos (sem avanço temporal); Argumentação = defesa de ponto de vista."
+    gatilho: "Expositivo informa/explica sem defender tese; Argumentativo busca convencer/defender ponto de vista ('é medida urgente', 'portanto').",
+    resolucao: "Tipologia refere-se à natureza estrutural do texto (narrar, descrever, dissertar, expor, injungir), enquanto gênero é a materialização social (ofício, parecer, notícia, edital).",
+    regra: "Tipologia = estrutura/sequência (expositivo, argumentativo, injuntivo, narrativo, descritivo); Gênero = forma concreta (parecer, edital, reportagem)."
   },
   {
-    id: "pt-tipos-2",
+    id: "port-04",
     materia: "Língua Portuguesa",
-    topico: "2. Tipos ou modos de organização textual",
-    regraTipo: "Organização Descritiva",
-    caso: "Trecho de laudo merceológico: 'O equipamento apreendido possui carcaça metálica blindada, painel digital de sete polegadas, duas portas seriais traseiras e etiqueta de fabricação sem número de série.'",
-    pergunta: "O fragmento exemplifica predominantemente o modo:",
+    topico: "1. Tipologia e gêneros textuais",
+    regraTipo: "Gêneros Textuais e Intencionalidade Discursiva",
+    caso: "Um órgão público edita portaria estabelecendo: 'Fica instituído grupo de trabalho técnico, com prazo de sessenta dias, para revisar rotinas de conformidade tributária.'",
+    pergunta: "Qual é a função sociocomunicativa desse gênero normativo e qual característica o distingue de um texto literário?",
     opcoes: [
-      "Descritivo, pois caracteriza um objeto por meio de seus atributos e componentes sem progressão temporal.",
-      "Narrativo, pois relata a história da fabricação do equipamento.",
-      "Argumentativo, pois convence o leitor sobre a ilegalidade da importação.",
-      "Dialogal, pois reproduz falas de interlocutores."
+      "Tem função reguladora/institucional objetiva e linguagem denotativa/precisa, voltada à produção de efeitos jurídicos e administrativos, ao contrário da função estética/conotativa predominante na literatura.",
+      "Tem finalidade meramente recreativa e linguagem figurada subjetiva.",
+      "É gênero narrativo ficcional com foco em personagens imaginários.",
+      "Dispensa clareza e objetividade por tratar de ato interno."
     ],
     correta: 0,
-    gatilho: "Predomínio de substantivos concretos, adjetivos/locuções adjetivas e verbo de estado ('possui') criando um retrato estático.",
-    resolucao: "Não há encadeamento de eventos no tempo; o foco está na caracterização detalhada das propriedades do objeto.",
-    regra: "Descrição = fotografia verbal (adjetivos, verbos de estado, enumeração de partes/qualidades)."
+    gatilho: "Atos administrativos e normativos buscam precisão terminológica, clareza e objetividade (denotação).",
+    resolucao: "O gênero textual adapta-se ao propósito comunicativo e ao contexto institucional em que circula.",
+    regra: "Texto oficial/normativo = denotativo, claro, objetivo e prescritivo/institucional."
   },
   {
-    id: "pt-tipos-3",
+    id: "port-05",
     materia: "Língua Portuguesa",
-    topico: "2. Tipos ou modos de organização textual",
-    regraTipo: "Organização Argumentativa (Tese + Contra-argumento)",
-    caso: "Trecho de parecer: 'Argumenta-se que a simplificação acessória reduziria a arrecadação no curto prazo. Contudo, a experiência comparada demonstra que a redução do custo de conformidade amplia a base de contribuintes regulares e eleva a receita líquida.'",
-    pergunta: "Qual estratégia argumentativa estrutura o trecho?",
+    topico: "2. Ortografia oficial",
+    regraTipo: "Emprego de Letras, Parônimos e Homônimos (Cessão/Sessão/Seção, Tráfico/Tráfego, Infligir/Infringir)",
+    caso: "Complete: 'Na ______ ordinária do conselho, aprovou-se a ______ de crédito tributário; já a multa foi aplicada a quem ______ a norma, e não a quem apenas sofreu dano.'",
+    pergunta: "Qual sequência preenche corretamente as lacunas com 'sessão/seção/cessão' e 'infringiu/infligiu'?",
     opcoes: [
-      "Concessão parcial seguida de refutação (contra-argumentação) apoiada em evidência empírica.",
-      "Relato cronológico de fatos passados sem tomada de posição.",
-      "Descrição técnica de um formulário tributário.",
-      "Apelo emocional desprovido de nexo lógico."
+      "sessão / cessão / infringiu (e 'infligiu' seria aplicar castigo/pena/dano)",
+      "seção / sessão / infligiu",
+      "cessão / seção / infringiu",
+      "sessão / seção / infligiu"
     ],
     correta: 0,
-    gatilho: "Apresentação de objeção ('Argumenta-se que...') seguida de conector adversativo ('Contudo') e prova ('a experiência comparada demonstra...').",
-    resolucao: "O autor antecipa a tese contrária para desmontá-la com base em resultado observado, consolidando seu posicionamento.",
-    regra: "Contra-argumentação = expor a objeção ('Embora/Argumenta-se') + rebater com conector adversativo ('Contudo/Entretanto') + fundamento."
-  },
-
-  // =========================================================================
-  // 3. COERÊNCIA E COESÃO TEXTUAL
-  // =========================================================================
-  {
-    id: "pt-coesao-1",
-    materia: "Língua Portuguesa",
-    topico: "3. Coerência e coesão textual",
-    regraTipo: "Conectores: Concessão vs. Condição",
-    caso: "Compare: (I) 'Conquanto o contribuinte tenha retificado a declaração, a multa moratória permaneceu devida.' (II) 'Contanto que o contribuinte retifique a declaração antes do início da fiscalização, afasta-se a multa de ofício.'",
-    pergunta: "Os conectores 'Conquanto' e 'Contanto que' expressam, respectivamente:",
-    opcoes: [
-      "Concessão (em I) e condição (em II).",
-      "Condição (em I) e concessão (em II).",
-      "Causa (em I) e consequência (em II).",
-      "Proporção (em I) e finalidade (em II)."
-    ],
-    correta: 0,
-    gatilho: "Parônimos gramaticais clássicos de prova: 'conquanto' (= embora) vs. 'contanto que' (= desde que).",
-    resolucao: "Em (I), mesmo havendo retificação, a multa continuou devida (concessão). Em (II), a retificação prévia é requisito para afastar a multa (condição).",
-    regra: "'Conquanto' = embora (concessão); 'Contanto que' = desde que / caso (condição)."
+    gatilho: "Sessão = reunião/tempo; Seção = repartição/parte; Cessão = ato de ceder. Infringir = violar lei/regra; Infligir = aplicar pena/sofrimento/dano.",
+    resolucao: "Confundir 'infringir' (desrespeitar norma) com 'infligir' (impor penalidade/dano) ou trocar 'cessão' por 'sessão' é erro frequente em redação e revisão.",
+    regra: "Sessão (reunião) ≠ Seção (parte) ≠ Cessão (ceder). Infringir (lei) ≠ Infligir (pena/dano)."
   },
   {
-    id: "pt-coesao-2",
+    id: "port-06",
     materia: "Língua Portuguesa",
-    topico: "3. Coerência e coesão textual",
-    regraTipo: "Conectores: Causa vs. Explicação vs. Consequência",
-    caso: "Trecho: 'A mercadoria foi retida na alfândega, porquanto a fatura comercial apresentava subfaturamento evidente; de sorte que o despacho ficou suspenso até a valoração aduaneira.'",
-    pergunta: "As locuções 'porquanto' e 'de sorte que' indicam, respectivamente:",
+    topico: "2. Ortografia oficial",
+    regraTipo: "Emprego dos Quatro Porquês",
+    caso: "Analise: (I) 'Perguntamos por que o lançamento foi suspenso.' (II) 'A razão por que ele recorreu é clara.' (III) 'Não compareceu; por que?' (IV) 'Ninguém entendeu o porquê da omissão.'",
+    pergunta: "Todas as quatro ocorrências estão grafadas corretamente segundo a norma culta?",
     opcoes: [
-      "Causa/justificativa e consequência.",
-      "Consequência e oposição.",
-      "Finalidade e tempo.",
-      "Concessão e conformidade."
+      "Sim — (I) 'por qual razão'; (II) 'pelo qual'; (III) 'por quê' antes de ponto final/pausa; (IV) substantivo 'o porquê' precedido de artigo.",
+      "Não — em (III) deveria ser 'porque' junto sem acento.",
+      "Não — em (II) deveria ser 'porque' junto.",
+      "Não — em (IV) deveria ser 'por que' separado."
     ],
     correta: 0,
-    gatilho: "'Porquanto' equivale a 'visto que / porque' (motivo da retenção); 'de sorte que' equivale a 'de modo que' (efeito resultante).",
-    resolucao: "O subfaturamento foi a causa ('porquanto') da retenção, e a suspensão do despacho foi o resultado/consequência ('de sorte que').",
-    regra: "'Porquanto' = porque/visto que (causa/explicação); 'De sorte que / de modo que' = por consequência (resultado)."
+    gatilho: "Fim de frase ou antes de pontuação forte = 'por quê'; substantivo com artigo/pronome ('o/um/esse') = 'porquê'; 'por qual motivo' ou 'pelo qual' = 'por que'; explicação/causa = 'porque'.",
+    resolucao: "Todas as quatro formas atendem rigorosamente à função sintática e à posição na frase.",
+    regra: "Por que (motivo/pelo qual) | Por quê (fim/pausa) | Porque (causa/explicação) | Porquê (substantivo)."
   },
   {
-    id: "pt-coesao-3",
+    id: "port-07",
     materia: "Língua Portuguesa",
-    topico: "3. Coerência e coesão textual",
-    regraTipo: "Referenciação: Anáfora vs. Catáfora (Este/Esse)",
-    caso: "Trecho: 'A instrução normativa estabeleceu duas exigências inéditas: esta, a assinatura digital qualificada; aquela, o envio prévio do manifesto eletrônico.'",
-    pergunta: "Na retomada distributiva do trecho, a qual termo 'esta' e 'aquela' se referem respectivamente?",
+    topico: "2. Acentuação gráfica",
+    regraTipo: "Regras de Acentuação: Oxítonas, Paroxítonas, Proparoxítonas e Monossílabos Tônicos",
+    caso: "Analise as palavras: 'hífen', 'tórax', 'álbum', 'fácil', 'pólen', 'juízes', 'saída', 'traído'.",
+    pergunta: "Por que 'hífen', 'tórax', 'álbum', 'fácil' e 'pólen' são acentuados, e por que 'juízes', 'saída' e 'traído' levam acento no 'i'?",
     opcoes: [
-      "'esta' refere-se ao elemento mais próximo ('o envio prévio do manifesto eletrônico') e 'aquela' ao mais distante ('a assinatura digital qualificada').",
-      "'esta' refere-se ao mais distante e 'aquela' ao mais próximo.",
-      "Ambos retomam 'instrução normativa'.",
-      "Ambos anunciam informações que ainda não foram citadas."
+      "As cinco primeiras são paroxítonas terminadas em consoantes/terminações diversas de -a(s), -e(s), -o(s), -em/-ens (n, x, um, l, en); 'juízes', 'saída' e 'traído' têm 'i' tônico em hiato (sozinho ou seguido de 's' na sílaba, não seguido de 'nh' nem formando sílaba com consoante distinta).",
+      "Todas são proparoxítonas.",
+      "Paroxítonas terminadas em 'n' e 'l' não são acentuadas.",
+      "'Saída' recebe acento por ser oxítona."
     ],
     correta: 0,
-    gatilho: "Retomada de dois termos já citados usando 'este/esta' (último/mais perto) e 'aquele/aquela' (primeiro/mais longe).",
-    resolucao: "Na norma culta, ao retomar dois referentes anteriores, 'este' aponta para o último mencionado (mais próximo no texto) e 'aquele' para o primeiro mencionado (mais distante).",
-    regra: "Retomada dupla: 'este' = o último citado (perto); 'aquele' = o primeiro citado (longe)."
+    gatilho: "Paroxítonas acentuadas: terminações que NÃO são a, e, o, em/ens (ex.: -l, -n, -r, -x, -ps, -ã(s), -ão(s), -um/-uns, -i(s), -us, ditongo oral).",
+    resolucao: "Na separação silábica: ju-í-zes, sa-í-da, tra-í-do. Já em 'rainha' (ra-i-nha) o 'i' seguido de 'nh' não leva acento; em 'ruim' (ru-im) o 'i' final sem 's' também não leva acento.",
+    regra: "Paroxítonas: acentuam-se as que NÃO terminam em a(s), e(s), o(s), em/ens. Hiato: 'i' ou 'u' tônicos sozinhos ou com 's' (sem 'nh' colado)."
   },
   {
-    id: "pt-coesao-4",
+    id: "port-08",
     materia: "Língua Portuguesa",
-    topico: "3. Coerência e coesão textual",
-    regraTipo: "Elipse e Coesão Sequencial",
-    caso: "Trecho: 'Os auditores analisaram os livros fiscais da matriz; os analistas, [Ø] os relatórios contábeis das filiais.'",
-    pergunta: "Qual recurso coesivo ocorre no ponto marcado por [Ø] e justifica a vírgula após 'analistas'?",
+    topico: "2. Acentuação gráfica",
+    regraTipo: "Acordo Ortográfico: Ditongos Abertos, Hiatos 'oo'/'ee' e Acentos Diferenciais",
+    caso: "Verifique a grafia atual das formas: 'voo', 'creem', 'perdoo', 'heroico', 'plateia', 'pôde' (pretérito perfeito) vs. 'pode' (presente).",
+    pergunta: "Quais alterações/regras do Acordo Ortográfico explicam essas palavras?",
     opcoes: [
-      "Elipse (zeugma) do verbo 'analisaram', dispensando sua repetição e exigindo vírgula vicária.",
-      "Erro de concordância verbal por omissão obrigatória de sujeito.",
-      "Pleonasmo vicioso que compromete a clareza.",
-      "Catáfora pronominal sem referente."
+      "Perderam o acento circunflexo os hiatos 'oo' (voo, perdoo) e 'ee' (creem, leem, deem, veem) e os ditongos abertos 'ei/oi' em paroxítonas (heroico, plateia); mantém-se o acento diferencial em 'pôde' (passado) vs. 'pode' (presente) e em 'pôr' (verbo) vs. 'por' (preposição).",
+      "Mantiveram o acento em 'vôo', 'crêem' e 'platéia'.",
+      "Aboliu-se o acento diferencial de 'pôde' e 'pôr'.",
+      "'Heroico' continua acentuado por ser paroxítona terminada em ditongo."
     ],
     correta: 0,
-    gatilho: "Omissão de termo já expresso anteriormente ('analisaram'), marcada pela vírgula.",
-    resolucao: "A elipse de termo já mencionado (zeugma) evita repetição desnecessária e mantém a coesão; a vírgula indica exatamente a omissão do verbo.",
-    regra: "Zeugma (elipse de verbo já citado) = recurso válido de coesão; usa-se vírgula no lugar do verbo omitido."
+    gatilho: "Acentos diferenciais mantidos: PÔDE (passado) / PÔR (verbo) / TÊM / VÊM (e derivados no plural: mantêm, contêm, intervêm).",
+    resolucao: "Paroxítonas terminadas em ditongo crescente (ex.: história, série, vácuo) continuam acentuadas; as com ditongo aberto éi/ói (ideia, assembleia, heroico, jiboia) perderam o acento.",
+    regra: "Sem acento: hiatos 'oo'/'ee' (voo, creem) e ditongos abertos éi/ói em paroxítonas (heroico, ideia). Mantidos: pôde e pôr."
   },
   {
-    id: "pt-coesao-5",
+    id: "port-09",
     materia: "Língua Portuguesa",
-    topico: "3. Coerência e coesão textual",
-    regraTipo: "Conectores: Proporção e Conformidade",
-    caso: "Trecho: 'À proporção que os sistemas de inteligência artificial avançam, aumentam as exigências de governança de dados, consoante dispõe a portaria interna.'",
-    pergunta: "As expressões 'À proporção que' e 'consoante' estabelecem, respectivamente, relações de:",
+    topico: "2. Ortografia oficial (Emprego do Hífen)",
+    regraTipo: "Regras do Hífen com Prefixos e Falsos Prefixos",
+    caso: "Analise as formas: 'micro-ondas', 'sub-bibliotecário', 'super-homem', 'ante-sala', 'extraordinário', 'coautor'.",
+    pergunta: "Quais dessas formas estão corretas segundo as regras atuais do hífen?",
     opcoes: [
-      "Proporcionalidade (simultaneidade gradual) e conformidade.",
-      "Finalidade e oposição.",
-      "Causa e condição.",
-      "Concessão e alternância."
+      "Estão corretas: 'micro-ondas' (vogais iguais o/o), 'sub-bibliotecário' (prefixo 'sub' diante de palavra iniciada por 'b' ou 'r' leva hífen — ex.: sub-região), 'super-homem' (prefixo terminado em consoante diante de 'h'), 'extraordinário' e 'coautor' (prefixo 'co' junta-se sem hífen mesmo diante de vogal/h/r/s).",
+      "'Coautor' exige hífen por ter vogais 'o/a' juntas.",
+      "'Extraordinário' exige hífen por juntar 'a/o'.",
+      "'Micro-ondas' não tem hífen."
     ],
     correta: 0,
-    gatilho: "'À proporção que' (= à medida que) indica variação simultânea; 'consoante' (= conforme/segundo) indica acordo com uma norma.",
-    resolucao: "O avanço dos sistemas e o aumento das exigências crescem juntos (proporção), em alinhamento com a portaria (conformidade).",
-    regra: "'À medida que / à proporção que' = proporção (cuidado: 'na medida em que' = causa); 'Consoante / segundo' = conformidade."
-  },
-
-  // =========================================================================
-  // 4. SEMÂNTICA
-  // =========================================================================
-  {
-    id: "pt-sem-1",
-    materia: "Língua Portuguesa",
-    topico: "4. Semântica (parônimos, homônimos e polissemia)",
-    regraTipo: "Parônimos técnicos em textos oficiais",
-    caso: "Em despacho de saneamento: 'O chefe da divisão decidiu _______ o erro material da certidão anterior e _______ os demais termos do parecer.'",
-    pergunta: "Quais verbos preenchem correta e respectivamente as lacunas?",
-    opcoes: [
-      "retificar / ratificar",
-      "ratificar / retificar",
-      "descriminar / discriminar",
-      "delatar / dilatar"
-    ],
-    correta: 0,
-    gatilho: "Corrigir erro = rEtificar (de reto); confirmar o que já estava certo = rAtificar (de validar/ato).",
-    resolucao: "Erro material se corrige ('retificar'); os demais termos válidos se confirmam ('ratificar').",
-    regra: "rEtificar = corrigir (tornar reto); rAtificar = confirmar/validar."
+    gatilho: "'Co-' e 're-' em geral aglutinam-se sem hífen (coobrigação, coeditor, reaver); 'sub-' leva hífen antes de 'b' e 'r' (sub-bibliotecário, sub-raça); 'mal-' leva hífen antes de vogal, 'h' ou 'l' (mal-estar, mal-humorado).",
+    resolucao: "Com 'mal-' e 'bem-': 'mal-' usa hífen antes de vogal/h/l; 'bem-' em geral usa hífen (bem-aventurado, bem-estar, bem-vindo), exceto em derivados/casos consagrados como 'benfeitor', 'benefício'.",
+    regra: "Prefixos: vogais iguais = hífen; 'co-' junta sem hífen; 'sub-' tem hífen antes de 'b' e 'r'."
   },
   {
-    id: "pt-sem-2",
+    id: "port-10",
     materia: "Língua Portuguesa",
-    topico: "4. Semântica (parônimos, homônimos e polissemia)",
-    regraTipo: "Parônimos: Eminente/Iminente e Descrição/Discrição",
-    caso: "Trecho: 'Diante do risco _______ de prescrição do crédito tributário, o servidor atuou com máxima _______ para concluir o despacho.'",
-    pergunta: "As palavras que completam adequadamente o sentido do período são:",
+    topico: "3. Mecanismos de coesão textual",
+    regraTipo: "Coesão Referencial: Pronomes Demonstrativos, Relativos e Elipse",
+    caso: "Leia: 'A nova portaria regulamentou o parcelamento e disciplinou a compensação. Esta trouxe prazos mais curtos; aquela, regras de apuração. Ambas visam à segurança jurídica.'",
+    pergunta: "Quais termos são retomados por 'Esta', 'aquela' e 'Ambas', respectivamente?",
     opcoes: [
-      "iminente / discrição",
-      "eminente / descrição",
-      "iminente / descrição",
-      "eminente / discrição"
+      "'Esta' = 'a compensação' (mais próxima); 'aquela' = 'o parcelamento' (mais distante); 'Ambas' = o parcelamento e a compensação.",
+      "'Esta' = 'o parcelamento'; 'aquela' = 'a compensação'.",
+      "'Ambas' refere-se apenas à nova portaria.",
+      "'Esta' tem valor catafórico apontando para o futuro."
     ],
     correta: 0,
-    gatilho: "Prestes a acontecer = iminente; reserva/sigilo funcional = discrição.",
-    resolucao: "'Iminente' significa algo prestes a ocorrer (risco imediato); 'discrição' (com 'i') refere-se a comportamento reservado e sigiloso.",
-    regra: "Iminente = prestes a ocorrer (Eminente = ilustre/elevado); Discrição = reserva/cautela (Descrição = ato de descrever)."
+    gatilho: "Na retomada de dois elementos anteriores: 'este/esta/estes/estas' = o último citado; 'aquele/aquela/aqueles/aquelas' = o primeiro citado.",
+    resolucao: "O pronome 'este/esta' também pode indicar tempo presente ou o que ainda será mencionado (catáfora).",
+    regra: "Coesão anafórica dupla: este(a) = mais próximo; aquele(a) = mais distante."
   },
   {
-    id: "pt-sem-3",
+    id: "port-11",
     materia: "Língua Portuguesa",
-    topico: "4. Semântica (parônimos, homônimos e polissemia)",
-    regraTipo: "Polissemia e Sentido Contextual",
-    caso: "Compare: (I) 'O contribuinte liquidou o débito antes da inscrição em dívida ativa.' (II) 'A empresa encerrou suas atividades e liquidou o estoque remanescente.'",
-    pergunta: "Sobre o verbo 'liquidar' nas duas ocorrências, verifica-se que:",
+    topico: "3. Mecanismos de coesão textual",
+    regraTipo: "Coesão Sequencial: Conectivos de Oposição, Concessão, Causa e Conclusão",
+    caso: "Compare: (I) 'O contribuinte foi notificado, MAS não apresentou defesa.' (II) 'AINDA QUE o contribuinte tenha sido notificado, não apresentou defesa.'",
+    pergunta: "Qual é a diferença semântica e sintática entre 'mas' e 'ainda que'?",
     opcoes: [
-      "É polissêmico: em (I) significa quitar/pagar integralmente; em (II), vender totalmente para encerramento.",
-      "Em ambas significa apenas tornar líquido um composto químico.",
-      "Em (I) indica parcelamento sem pagamento.",
-      "O uso em (I) é coloquial e proibido na redação oficial."
+      "'Mas' é conjunção coordenativa adversativa (indica oposição/quebra de expectativa de fato ocorrido); 'ainda que' é locução conjuntiva subordinativa adverbial concessiva (indica fato admitido/concedido que não impede o resultado da oração principal, frequentemente com subjuntivo).",
+      "Ambos têm exatamente a mesma classificação sintática (coordenativa adversativa).",
+      "'Ainda que' é conjunção conclusiva.",
+      "'Mas' introduz oração subordinada causal."
     ],
     correta: 0,
-    gatilho: "Mesma forma lexical assumindo sentidos específicos conforme o contexto jurídico-contábil.",
-    resolucao: "A polissemia permite que uma mesma palavra tenha múltiplas acepções relacionadas, definidas pelo contexto sintático e semântico.",
-    regra: "Polissemia = uma palavra com vários sentidos possíveis determinados pelo contexto."
-  },
-
-  // =========================================================================
-  // 5. MORFOLOGIA (CLASSES, FORMAÇÃO E VERBOS)
-  // =========================================================================
-  {
-    id: "pt-morf-1",
-    materia: "Língua Portuguesa",
-    topico: "5. Morfologia (classes, formação e verbos)",
-    regraTipo: "Valor morfossintático: Advérbio vs. Adjetivo ('meio' / 'bastante')",
-    caso: "Analise: 'Os relatórios estavam _______ confusos, mas havia _______ elementos probatórios para fundamentar a autuação.'",
-    pergunta: "A flexão correta conforme a classe gramatical em cada lacuna é:",
-    opcoes: [
-      "meio / bastantes",
-      "meios / bastante",
-      "meia / bastantes",
-      "meios / bastantes"
-    ],
-    correta: 0,
-    gatilho: "1ª lacuna modifica o adjetivo 'confusos' (= um pouco -> advérbio invariável); 2ª lacuna modifica o substantivo 'elementos' (= muitos -> adjetivo/pronome flexionável).",
-    resolucao: "Quando equivale a 'um pouco', 'meio' é advérbio e fica invariável ('meio confusos'). Quando equivale a 'muitos/suficientes' e acompanha substantivo plural, 'bastante' flexiona ('bastantes elementos').",
-    regra: "'Meio' (= um pouco) = invariável; 'Bastante' antes de substantivo plural (= muitos) = 'bastantes'."
+    gatilho: "Concessivas ('embora, conquanto, ainda que, mesmo que, apesar de que') admitem obstáculo sem anular a oração principal; adversativas ('mas, porém, todavia, contudo, entretanto, no entanto') opõem ideias.",
+    resolucao: "Trocar 'mas' por 'portanto/logo' altera radicalmente a coesão sequencial (de oposição para conclusão).",
+    regra: "Mas/porém/todavia = adversativa (coordenação); Embora/ainda que/conquanto = concessiva (subordinação)."
   },
   {
-    id: "pt-morf-2",
+    id: "port-12",
     materia: "Língua Portuguesa",
-    topico: "5. Morfologia (classes, formação e verbos)",
-    regraTipo: "Emprego de Tempos e Modos Verbais",
-    caso: "Trecho de normativo: 'Se o importador _______ os documentos exigidos dentro do prazo, a mercadoria será desembaraçada sem penalidade.'",
-    pergunta: "Qual forma verbal completa corretamente a oração condicional?",
+    topico: "4. Emprego de classes de palavras",
+    regraTipo: "Emprego de Pronomes Relativos (Onde vs. Aonde vs. Em que / Cujo)",
+    caso: "Analise: (I) 'O órgão onde o processo tramita fica no centro.' (II) 'A repartição aonde o contribuinte se dirigiu encerrou o expediente.' (III) 'O relatório cujo parecer foi rejeitado retornou à equipe.'",
+    pergunta: "Qual é a regra de emprego de 'onde/aonde' e de 'cujo' nesses trechos?",
     opcoes: [
-      "apresentar (futuro do subjuntivo)",
-      "apresentasse (pretérito imperfeito do subjuntivo)",
-      "apresentaria (futuro do pretérito do indicativo)",
-      "apresentou (pretérito perfeito do indicativo)"
+      "'Onde' indica lugar fixo/permanência ('em que lugar'); 'aonde' indica movimento/destino ('a que lugar', com verbo que pede 'a'); 'cujo' é pronome relativo possessivo que concorda em gênero e número com o substantivo POSSEÍDO ('parecer' -> 'cujo'), nunca levanto artigo direto ('o cujo') e nunca se refere a pessoa como 'cujo fulano' na norma culta.",
+      "'Onde' pode ser usado livremente para tempo ('no momento onde') e ideias abstratas ('na situação onde') em qualquer banca rígida.",
+      "'Cujo' concorda com o antecedente ('relatório' -> 'cujo'), ignorando o substantivo seguinte.",
+      "'Cujo' admite artigo definido logo após ('cujo o parecer')."
     ],
     correta: 0,
-    gatilho: "Correlação verbal clássica: Futuro do Subjuntivo ('Se apresentar') + Futuro do Presente do Indicativo ('será desembaraçada').",
-    resolucao: "Quando a consequência está no futuro do presente ('será'), a condição hipotética futura exige o futuro do subjuntivo ('apresentar'). Já 'apresentasse' pediria 'seria'.",
-    regra: "Correlação verbal: 'Se + Futuro do Subjuntivo (fizer/apresentar)' -> 'Futuro do Presente (será)'; 'Se + Imperfeito Subjuntivo (fizesse)' -> 'Futuro do Pretérito (seria)'."
+    gatilho: "1) 'Onde' = lugar físico ('em que'); 'aonde' = movimento ('a que'). 2) 'Cujo' fica entre possuidor e possuído e concorda com o POSSUÍDO (cujo parecer, cuja análise, cujos dados, cujas provas). 3) Proibido 'cujo o/a'.",
+    resolucao: "Bancas rigorosas cobram que 'onde' se refira a espaço/lugar físico, e que 'cujo' nunca seja seguido de artigo.",
+    regra: "Onde = lugar ('em que'); Aonde = destino ('a que'); Cujo = concorda com o possuído, sem artigo após ele."
   },
   {
-    id: "pt-morf-3",
+    id: "port-13",
     materia: "Língua Portuguesa",
-    topico: "5. Morfologia (classes, formação e verbos)",
-    regraTipo: "Conjugação de Verbos Irregulares/Derivados (Ver, Vir, Ter, Por)",
-    caso: "Trecho: 'Quando a administração _______ os critérios de fiscalização e os contribuintes _______ a regularizar suas pendências, o contencioso diminuirá.'",
-    pergunta: "Assinale a opção que preenche corretamente as lacunas com os derivados de 'ver' e 'vir':",
+    topico: "4. Emprego de classes de palavras",
+    regraTipo: "Advérbios, Locuções Adverbiais e Palavras Denotativas (Apenas, Inclusive, Mesmo, Só)",
+    caso: "Leia: 'Mesmo os auditores mais experientes revisaram o cálculo antes da assinatura.'",
+    pergunta: "Qual é a classificação morfológica de 'Mesmo' nessa frase e a que palavra ele se associa semanticamente?",
     opcoes: [
-      "revir / vierem",
-      "rever / virem",
-      "revir / virem",
-      "rever / vierem"
+      "É palavra denotativa de inclusão (equivalente a 'inclusive' / 'até'), associada ao sintagma 'os auditores mais experientes'.",
+      "É pronome demonstrativo equivalente a 'próprio' com função adjetiva.",
+      "É conjunção subordinativa condicional.",
+      "É substantivo núcleo do sujeito."
     ],
     correta: 0,
-    gatilho: "Derivados seguem o primitivo no futuro do subjuntivo: 'ver' -> 'quando vir' (logo 'revir'); 'vir' -> 'quando vierem'.",
-    resolucao: "O futuro do subjuntivo de 'ver' é 'vir' (portanto, 'revir'); o de 'vir' é 'vier' (plural 'vierem').",
-    regra: "Futuro do subjuntivo: 'ver' -> vir/revir/previr; 'vir' -> vier/vierem/convierem."
+    gatilho: "Quando 'mesmo' significa 'até/inclusive' reforçando inclusão, atua como palavra denotativa de inclusão; quando significa 'idêntico', é pronome demonstrativo ('o mesmo valor').",
+    resolucao: "A gramática tradicional separa do rol das 10 classes tradicionais certas palavras com função específica (palavras denotativas de inclusão, exclusão, realce, retificação, situação).",
+    regra: "Mesmo = 'até/inclusive' -> denotativa de inclusão; Mesmo = 'idêntico' -> pronome demonstrativo."
   },
   {
-    id: "pt-morf-4",
+    id: "port-14",
     materia: "Língua Portuguesa",
-    topico: "5. Morfologia (classes, formação e verbos)",
-    regraTipo: "Processos de Formação de Palavras",
-    caso: "Em texto jurídico-tributário, aparecem os termos 'desonerar', 'subfaturamento' e 'inconstitucionalidade'.",
-    pergunta: "Sobre a estrutura morfológica dessas palavras, é correto afirmar que:",
+    topico: "4. Emprego de classes de palavras",
+    regraTipo: "Verbos: Formas Rizotônicas, Abundantes (Particípio Regular vs. Irregular) e Imperativo",
+    caso: "Complete: 'Os documentos haviam sido ______ (imprimir / entregar / aceitar) pela equipe, mas o despacho foi ______ (imprimir / entregar / aceitar) pelo chefe.'",
+    pergunta: "Qual é a regra de emprego dos particípios regulares e irregulares dos verbos abundantes?",
     opcoes: [
-      "Formam-se por derivação (acréscimo de prefixos e/ou sufixos a um radical).",
-      "Todas são formadas por composição por justaposição de dois radicais distintos.",
-      "São exemplos de hibridismo entre grego e tupi.",
-      "Resultam de derivação regressiva a partir de substantivos."
+      "Em regra na norma culta: particípio REGULAR (-ado/-ido) com auxiliares TER e HAVER ('havia impresso/imprimido' — bancas costumam exigir particípio regular com ter/haver: 'havia imprimido/entregue' -> atenção: entregar tem particípio irregular 'entregue' e regular 'entregado'; aceitar tem 'aceito/aceitado'; imprimir tem 'impresso/imprimido') e particípio IRREGULAR/CURTO com auxiliares SER e ESTAR ('foi impresso', 'foi entregue', 'foi aceito').",
+      "Usa-se sempre particípio irregular com 'ter' e 'haver' e regular com 'ser' e 'estar'.",
+      "Verbos abundantes não possuem dois particípios.",
+      "Com 'ser' e 'estar' usa-se exclusivamente o particípio terminado em -ado."
     ],
     correta: 0,
-    gatilho: "Prefixos ('des-', 'sub-', 'in-') e sufixos ('-ar', '-mento', '-idade') acoplados a um único radical base.",
-    resolucao: "Na derivação, parte-se de um radical primitivo acrescentando afixos (prefixos/sufixos), sem unir dois radicais independentes.",
-    regra: "1 radical + prefixo/sufixo = Derivação; 2 ou mais radicais = Composição (justaposição ou aglutinação)."
-  },
-
-  // =========================================================================
-  // 6. SINTAXE (CONCORDÂNCIA, REGÊNCIA, COLOCAÇÃO PRONOMINAL E PERÍODO)
-  // =========================================================================
-  {
-    id: "pt-sint-1",
-    materia: "Língua Portuguesa",
-    topico: "6.4 Concordância verbal e nominal",
-    regraTipo: "Verbo 'Haver' impessoal e locuções verbais",
-    caso: "Em parecer jurídico: 'Não _______ provas suficientes nos autos, embora _______ ocorrido diversas diligências complementares.'",
-    pergunta: "Quais formas completam corretamente as lacunas?",
-    opcoes: [
-      "havia / tivessem",
-      "haviam / tivessem",
-      "havia / tivesse",
-      "haviam / tivesse"
-    ],
-    correta: 0,
-    gatilho: "1ª lacuna: 'haver' no sentido de 'existir' é impessoal (fica no singular). 2ª lacuna: 'ocorrer' é verbo pessoal e concorda com o sujeito 'diversas diligências'.",
-    resolucao: "'Haver' (= existir) não tem sujeito -> 'Não havia provas'. Já 'ocorrer' não é impessoal; seu sujeito é 'diversas diligências complementares' -> 'tivessem ocorrido'.",
-    regra: "'Haver' (= existir) = sempre singular (e contamina auxiliar: 'deve haver'); 'Existir' e 'Ocorrer' = concordam normalmente com o sujeito."
+    gatilho: "Regra tradicional de prova: TER/HAVER -> particípio REGULAR (ex.: tinha imprimido, havia aceitado, tinha pegado); SER/ESTAR -> particípio IRREGULAR/CURTO (ex.: foi impresso, foi aceito, foi pego).",
+    resolucao: "Alguns verbos têm apenas particípio irregular (ex.: escrever -> escrito; fazer -> feito; abrir -> aberto; pôr -> posto; ver -> visto; vir -> vindo).",
+    regra: "Ter/Haver -> particípio regular (tinha imprimido/aceitado); Ser/Estar -> particípio curto/irregular (foi impresso/aceito)."
   },
   {
-    id: "pt-sint-2",
+    id: "port-15",
     materia: "Língua Portuguesa",
-    topico: "6.4 Concordância verbal e nominal",
-    regraTipo: "Partícula 'SE': Apassivadora vs. Indeterminação do Sujeito",
-    caso: "Compare: (I) 'Analisaram-se todas as declarações retificadoras.' (II) 'Necessita-se de novos auditores especializados em comércio exterior.'",
-    pergunta: "Por que em (I) o verbo está no plural e em (II) permanece no singular?",
+    topico: "4. Emprego de classes de palavras",
+    regraTipo: "Colocação Pronominal com Locuções Verbais",
+    caso: "Analise as colocações do pronome oblíquo 'se' / 'me': (I) 'Não haviam se comunicado ainda.' (II) 'Os relatórios foram entregues-me ontem.'",
+    pergunta: "Qual é a regra de colocação pronominal nas locuções verbais (auxiliar + principal)?",
     opcoes: [
-      "Em (I) 'se' é pronome apassivador (VTD + sujeito paciente plural); em (II) 'se' é índice de indeterminação do sujeito (VTI + preposição 'de'), exigindo 3ª pessoa do singular.",
-      "Em (I) o sujeito é indeterminado e em (II) há voz passiva sintética.",
-      "Em ambos os casos o plural seria facultativo.",
-      "Em (II) o verbo deveria estar no plural para concordar com 'novos auditores'."
+      "Em (I), há palavra atrativa ('Não'), permitindo próclise ao auxiliar ('Não se haviam comunicado') ou ênclise ao auxiliar ('Não haviam-se comunicado') ou próclise ao particípio ('Não haviam se comunicado' — atenção: na norma culta rigorosa, não se inicia frase nem se coloca pronome após particípio: 'haviam comunicado-se' é incorreto!). Em (II), há erro grave porque 'entregues-me' inicia oração com próclise/ênclise indevida ('Entregaram-me os relatórios' ou 'Os relatórios me foram entregues').",
+      "É gramaticalmente correto iniciar oração com pronome oblíquo ('Me entregaram os relatórios').",
+      "É correto colocar pronome oblíquo após particípio ('Tinham entregue-me').",
+      "Palavras atrativas nunca permitem próclise em locuções verbais."
     ],
     correta: 0,
-    gatilho: "VTD + 'se' = voz passiva sintética (o termo sem preposição é sujeito e manda no verbo). VTI/VI/VL + 'se' = sujeito indeterminado (verbo travado no singular).",
-    resolucao: "Em (I), 'todas as declarações' são analisadas (sujeito paciente plural -> 'Analisaram-se'). Em (II), quem necessita necessita DE algo (VTI) -> verbo obrigatoriamente no singular ('Necessita-se').",
-    regra: "VTD + SE = concorda com o sujeito (plural se plural); VTI/VI + SE = sempre no singular."
+    gatilho: "Duas proibições absolutas da colocação pronominal: (1) NUNCA iniciar frase/oração com pronome oblíquo; (2) NUNCA pospor pronome oblíquo a PARTICÍPIO ('tinha-o feito' ou 'tinha feito-o' são errados; diz-se 'tinha-o feito' / 'havia-o feito' ou 'tinha feito').",
+    resolucao: "Com infinitivo ou gerúndio sem atrativo, pode-se usar ênclise ao auxiliar ('Vou informar-lhe') ou ênclise ao principal ('Vou informar-lhe' / 'Vou informando-o').",
+    regra: "Proibido: iniciar frase com pronome oblíquo ou pôr pronome depois de PARTICÍPIO."
   },
   {
-    id: "pt-sint-3",
+    id: "port-16",
     materia: "Língua Portuguesa",
-    topico: "6.4 Concordância verbal e nominal",
-    regraTipo: "Concordância Nominal: Anexo, Incluso, Obrigado, Quite",
-    caso: "Em ofício: 'Seguem _______ ao processo as planilhas de apuração, e a empresa declarou estar _______ com suas obrigações acessórias.'",
-    pergunta: "As formas que atendem à norma-padrão são:",
+    topico: "5. Sintaxe da oração e do período",
+    regraTipo: "Termos Essenciais e Integrantes: Sujeito, Objeto Direto, Objeto Indireto e Complemento Nominal",
+    caso: "Compare: (I) 'A fiscalização tem necessidade de dados precisos.' (II) 'A fiscalização necessita de dados precisos.'",
+    pergunta: "Qual é a função sintática de 'de dados precisos' em (I) e em (II), respectivamente?",
     opcoes: [
-      "anexas / quite",
-      "anexo / quites",
-      "anexas / quites",
-      "anexo / quite"
+      "Em (I), 'de dados precisos' liga-se ao substantivo abstrato 'necessidade' (com sentido passivo/alvo da necessidade) -> Complemento Nominal; em (II), liga-se ao verbo transitivo indireto 'necessita' -> Objeto Indireto.",
+      "Em ambas é Objeto Indireto.",
+      "Em ambas é Complemento Nominal.",
+      "Em (I) é Adjunto Adverbial e em (II) é Sujeito."
     ],
     correta: 0,
-    gatilho: "'Anexo' é adjetivo e concorda com 'as planilhas' (feminino plural -> 'anexas'); 'quite' concorda com 'a empresa' (singular -> 'quite').",
-    resolucao: "Diferente da locução invariável 'em anexo', o adjetivo 'anexo' flexiona em gênero e número ('anexas'). 'Quite' concorda com o referente singular ('a empresa').",
-    regra: "'Anexo/incluso/obrigado/quite' = concordam com o substantivo/pronome a que se referem ('em anexo' é invariável)."
+    gatilho: "Complemento nominal completa nome (substantivo abstrato, adjetivo ou advérbio) e sempre vem regido de preposição; objeto indireto completa VERBO transitivo indireto.",
+    resolucao: "Diferença entre complemento nominal e adjunto adnominal ligados a substantivo abstrato: o complemento nominal tem valor passivo/alvo ('respeito à lei' = a lei é respeitada), enquanto o adjunto adnominal tem valor ativo/agente ('respeito do auditor' = o auditor respeita).",
+    regra: "Liga-se a verbo (VTI) = Objeto Indireto; Liga-se a nome (com sentido passivo/alvo) = Complemento Nominal."
   },
   {
-    id: "pt-sint-4",
+    id: "port-17",
     materia: "Língua Portuguesa",
-    topico: "6.5 Transitividade verbal e regência",
-    regraTipo: "Verbos que mudam de sentido com a regência (Assistir, Visar, Aspirar, Implicar)",
-    caso: "Analise as frases: (I) 'O servidor assistiu à audiência pública.' (II) 'A medida visa ao combate à sonegação.' (III) 'A omissão implica penalidade pecuniária.'",
-    pergunta: "Quanto à regência verbal na norma culta, está correto afirmar que:",
+    topico: "5. Sintaxe da oração e do período",
+    regraTipo: "Orações Subordinadas Substantivas (Subjetiva, Objetiva Direta/Indireta, Completiva Nominal, Predicativa, Apositiva)",
+    caso: "Analise as orações destacadas: (I) 'Convém que todos revisem os prazos.' (II) 'O auditor exigiu que o prazo fosse cumprido.' (III) 'A dúvida era apenas esta: se haveria prorrogação.'",
+    pergunta: "Como se classificam as orações subordinadas substantivas em (I), (II) e (III), respectivamente?",
     opcoes: [
-      "Todas estão corretas: 'assistir' (presenciar) e 'visar' (objetivar) são transitivos indiretos (pedem 'a'); 'implicar' (acarretar) é transitivo direto (sem preposição 'em').",
-      "Em (III) deveria ser 'implica em penalidade'.",
-      "Em (I) não pode haver crase porque 'assistir' é transitivo direto.",
-      "Em (II) 'visar' no sentido de objetivar rejeita preposição."
+      "(I) Subjetiva (exerce função de sujeito de 'Convém' — 'Isso convém'); (II) Objetiva Direta (complemento de 'exigiu' — 'exigiu isso'); (III) Apositiva (funciona como aposto explicativo de 'esta', geralmente após dois-pontos).",
+      "(I) Objetiva Direta; (II) Subjetiva; (III) Completiva Nominal.",
+      "(I) Predicativa; (II) Apositiva; (III) Subjetiva.",
+      "Todas são orações subordinadas adjetivas."
     ],
     correta: 0,
-    gatilho: "'Implicar' no sentido de acarretar/gerar consequência é VTD (não usa 'em'); 'assistir' (= ver/presenciar) e 'visar' (= ter por objetivo) exigem preposição 'a'.",
-    resolucao: "As três construções seguem rigorosamente a regência culta exigida pelas bancas fiscais.",
-    regra: "Assistir (= ver) -> pede 'a'; Visar (= objetivar) -> pede 'a'; Implicar (= acarretar) -> sem 'em' (VTD)."
+    gatilho: "Verbos como 'convir, importar, cumprir, constar, parecer' na 3ª pessoa sem sujeito explícito costumam introduzir oração substantiva SUBJETIVA.",
+    resolucao: "Se a oração substantiva vier após verbo de ligação ('A verdade é que...'), ela é predicativa; se completar nome com preposição ('Tenho certeza de que...'), é completiva nominal.",
+    regra: "Subjetiva (sujeito) | Objetiva Direta/Indireta (complemento verbal) | Completiva Nominal (nome + prep.) | Predicativa (após VL) | Apositiva (aposto)."
   },
   {
-    id: "pt-sint-5",
+    id: "port-18",
     materia: "Língua Portuguesa",
-    topico: "6.6 Colocação dos pronomes átonos",
-    regraTipo: "Próclise Obrigatória (Palavras Atrativas)",
-    caso: "Trecho: 'Os documentos que _______ entregaram ontem não _______ referem ao exercício fiscalizado.'",
-    pergunta: "Considerando as palavras atrativas, a colocação pronominal correta é:",
+    topico: "5. Sintaxe da oração e do período",
+    regraTipo: "Orações Subordinadas Adverbiais: Causal, Consecutiva, Concessiva, Condicional, Conformativa, Proporcional e Final",
+    caso: "Compare: (I) 'Como o prazo venceu ontem, o recurso não foi conhecido.' (II) 'O atraso foi tamanho que o recurso não foi conhecido.' (III) 'Conforme determina a lei, o processo será arquivado.'",
+    pergunta: "Qual é a classificação das orações adverbiais em (I), (II) e (III), respectivamente?",
     opcoes: [
-      "nos / se",
-      "entregaram-nos / referem-se",
-      "nos / referem-se",
-      "entregaram-nos / se"
+      "(I) Causal ('como' no início de frase indicando causa/motivo); (II) Consecutiva (correlativa 'tamanho/tão/tal... que', indicando consequência); (III) Conformativa ('conforme', 'segundo', 'consoante', indicando conformidade a uma regra/padrão).",
+      "(I) Consecutiva; (II) Causal; (III) Proporcional.",
+      "(I) Condicional; (II) Final; (III) Concessiva.",
+      "(I) Concessiva; (II) Condicional; (III) Causal."
     ],
     correta: 0,
-    gatilho: "Pronome relativo ('que') e advérbio de negação ('não') são fatores obrigatórios de próclise.",
-    resolucao: "Tanto o pronome relativo 'que' ('que nos entregaram') quanto a palavra negativa 'não' ('não se referem') atraem o pronome oblíquo átono para antes do verbo.",
-    regra: "Atratores de próclise: Negativa ('não/nunca'), Relativo ('que/qual'), Indefinido ('tudo/ninguém'), Conjunção subordinativa ('quando/embora/se'), Advérbio sem vírgula."
+    gatilho: "'Como' anteposto geralmente é CAUSAL ('já que/porque'); 'tamanho/tão/tal... que' é CONSECUTIVA; 'conforme/segundo/consoante' é CONFORMATIVA.",
+    resolucao: "Cuidado com 'como' comparativo ('Agiu como um profissional' -> comparação) vs. 'como' causal ('Como chovia, não saímos' -> causa).",
+    regra: "Como (início = causa) | Tamanho/tão... que (consequência) | Conforme/segundo (conformidade)."
   },
   {
-    id: "pt-sint-6",
+    id: "port-19",
     materia: "Língua Portuguesa",
-    topico: "6.6 Colocação dos pronomes átonos",
-    regraTipo: "Ênclise vs. Mesóclise (Início de período e Futuro)",
-    caso: "Compare: (I) '_______ ao contribuinte o prazo de trinta dias para impugnação.' (II) '_______ as medidas cabíveis caso persista a inadimplência.'",
-    pergunta: "Assinale a alternativa que preenche (I) e (II) conforme a norma-padrão (sem palavra atrativa antes do verbo):",
+    topico: "5. Sintaxe da oração e do período",
+    regraTipo: "Orações Coordenadas Sindéticas e Assindéticas",
+    caso: "Leia: 'A equipe reuniu os dados, organizou as planilhas, e concluiu a auditoria no prazo.'",
+    pergunta: "Qual é a classificação das orações coordenadas presentes no período?",
     opcoes: [
-      "Concedeu-se / Adotar-se-ão",
-      "Se concedeu / Se adotarão",
-      "Concedeu-se / Adotarão-se",
-      "Se concedeu / Adotar-se-ão"
+      "As duas primeiras são coordenadas assindéticas (sem conectivo, separadas por vírgula) e a terceira é coordenada sindética aditiva (introduzida por 'e' com valor de soma).",
+      "Todas são coordenadas sindéticas explicativas.",
+      "A terceira oração é coordenada sindética adversativa.",
+      "São orações subordinadas adverbiais temporais."
     ],
     correta: 0,
-    gatilho: "Não se inicia período com pronome oblíquo átono; com verbo no futuro do presente/pretérito sem atrator, usa-se mesóclise (nunca ênclise).",
-    resolucao: "Em (I), o início de oração proíbe próclise -> ênclise ('Concedeu-se'). Em (II), verbo no futuro no início do período sem palavra atrativa -> mesóclise ('Adotar-se-ão').",
-    regra: "Início de período: sem pronome átono antes do verbo! Verbo no presente/passado -> ênclise; Verbo no futuro (sem atrator) -> mesóclise."
+    gatilho: "Orações coordenadas são independentes sintaticamente entre si: sem conectivo = assindética; com conectivo = sindética (aditiva, adversativa, alternativa, conclusiva, explicativa).",
+    resolucao: "A conjunção 'e' é tipicamente aditiva, mas pode assumir valor adversativo ('Estudou muito, e não passou' = mas não passou).",
+    regra: "Coordenadas: Assindética (sem conectivo) | Sindética (aditiva, adversativa, alternativa, conclusiva, explicativa)."
   },
   {
-    id: "pt-sint-7",
+    id: "port-20",
     materia: "Língua Portuguesa",
-    topico: "6.3 Relações de coordenação e subordinação",
-    regraTipo: "Oração Subordinada Substantiva vs. Adjetiva ('QUE' conjunção integrante vs. pronome relativo)",
-    caso: "Compare: (I) 'É fundamental que o auditor verifique a autenticidade da nota.' (II) 'O auditor examinou a nota que apresentava rasuras.'",
-    pergunta: "Qual é a função morfossintática da palavra 'que' em (I) e em (II), respectivamente?",
+    topico: "5. Sintaxe da oração e do período",
+    regraTipo: "Vozes Verbais: Ativa, Passiva Analítica, Passiva Sintética e Reflexiva",
+    caso: "Analise: (I) 'Examinaram-se os autos.' (II) 'O auditor feriu-se durante a diligência.'",
+    pergunta: "Qual voz verbal ocorre em (I) e em (II), respectivamente?",
     opcoes: [
-      "Conjunção integrante (introduz oração substantiva subjetiva) e pronome relativo (introduz oração adjetiva restritiva).",
-      "Pronome relativo em ambos os períodos.",
-      "Conjunção integrante em ambos os períodos.",
-      "Conjunção causal e conjunção consecutiva."
+      "(I) Voz passiva sintética ('os autos' são o sujeito paciente que sofre a ação de serem examinados); (II) Voz reflexiva ('O auditor' pratica e sofre a ação de ferir-se).",
+      "(I) Voz ativa com sujeito indeterminado; (II) Voz passiva analítica.",
+      "(I) Voz reflexiva; (II) Voz passiva sintética.",
+      "Ambas estão na voz passiva analítica."
     ],
     correta: 0,
-    gatilho: "Em (I), troca-se toda a oração por 'ISSO' ('É fundamental ISSO'); em (II), troca-se 'que' por 'A QUAL' ('a nota a qual apresentava').",
-    resolucao: "Quando 'que' introduz oração substituível por 'isso', é conjunção integrante (oração substantiva). Quando retoma um substantivo anterior e admite 'o qual/a qual', é pronome relativo (oração adjetiva).",
-    regra: "'Que' = ISSO -> Conjunção integrante (Oração Substantiva); 'Que' = O QUAL -> Pronome relativo (Oração Adjetiva)."
-  },
-  {
-    id: "pt-sint-8",
-    materia: "Língua Portuguesa",
-    topico: "6.2 Termos da oração (Sujeito e Complementos)",
-    regraTipo: "Sujeito Oracional e Verbo no Singular",
-    caso: "Trecho: 'Ainda _______ analisar os recursos administrativos protocolados no último trimestre.'",
-    pergunta: "Qual forma verbal completa corretamente o período?",
-    opcoes: [
-      "falta (3ª pessoa do singular)",
-      "faltam (3ª pessoa do plural)",
-      "faltarão (3ª pessoa do plural)",
-      "faltavam (3ª pessoa do plural)"
-    ],
-    correta: 0,
-    gatilho: "O sujeito do verbo 'faltar' não é 'os recursos', mas toda a oração reduzida 'analisar os recursos administrativos' (= ISSO ainda falta).",
-    resolucao: "Quando o sujeito é uma oração (sujeito oracional), o verbo da oração principal fica obrigatoriamente na 3ª pessoa do singular.",
-    regra: "Sujeito = uma oração inteira (substituível por 'ISSO') -> verbo principal sempre no singular."
-  },
-
-  // =========================================================================
-  // 7. ORTOGRAFIA E ACENTUAÇÃO GRÁFICA
-  // =========================================================================
-  {
-    id: "pt-ort-1",
-    materia: "Língua Portuguesa",
-    topico: "7.1 Ortografia oficial",
-    regraTipo: "Emprego dos Porquês e Onde/Aonde",
-    caso: "Complete: 'Não sabemos o _______ de o sistema ter falhado, nem _______ foram encaminhados os arquivos digitais.'",
-    pergunta: "As formas corretas para as lacunas são:",
-    opcoes: [
-      "porquê / aonde",
-      "porque / onde",
-      "por quê / onde",
-      "por que / aonde"
-    ],
-    correta: 0,
-    gatilho: "1ª lacuna vem precedida de artigo definido ('o') -> substantivo ('porquê'). 2ª lacuna acompanha verbo de movimento ('encaminhar a algum lugar') -> 'aonde'.",
-    resolucao: "Substantivado pelo artigo 'o', usa-se 'porquê' (junto e com acento). O verbo 'encaminhar' exige preposição 'a' (quem encaminha, encaminha algo a algum lugar), formando 'aonde'.",
-    regra: "'O porquê' = substantivo; 'Aonde' = verbo que pede preposição 'a' (movimento/destino); 'Onde' = lugar fixo/em que."
-  },
-  {
-    id: "pt-ort-2",
-    materia: "Língua Portuguesa",
-    topico: "7.1 Ortografia oficial",
-    regraTipo: "Senão vs. Se não / Mal vs. Mau",
-    caso: "Trecho: 'O contribuinte deve retificar a guia imediatamente, _______ sofrerá autuação; _______ contrário, terá o CNPJ suspenso.'",
-    pergunta: "As palavras que completam correta e respectivamente as lacunas são:",
-    opcoes: [
-      "senão / caso",
-      "se não / senão",
-      "senão / mal",
-      "se não / mau"
-    ],
-    correta: 0,
-    gatilho: "'Senão' (junto) equivale a 'caso contrário / do contrário'; já 'se não' (separado) equivale a 'caso não' em oração condicional.",
-    resolucao: "Na 1ª lacuna, o sentido é 'do contrário sofrerá autuação' -> 'senão'. Na 2ª, 'caso contrário' completa a expressão de alternativa.",
-    regra: "'Senão' (junto) = do contrário / exceto / defeito; 'Se não' (separado) = caso não (condição)."
-  },
-  {
-    id: "pt-ort-3",
-    materia: "Língua Portuguesa",
-    topico: "7.2 Acentuação gráfica",
-    regraTipo: "Regras de acentuação e Acordo Ortográfico",
-    caso: "Em um texto técnico, destacam-se as palavras: 'rubrica', 'gratuito', 'itens', 'heroico' e 'saúde'.",
-    pergunta: "Por que apenas 'saúde' recebe acento gráfico entre as palavras listadas?",
-    opcoes: [
-      "Porque 'saúde' tem 'u' tônico formando hiato sozinho na sílaba; 'rubrica' e 'gratuito' são paroxítonas terminadas em 'a/o', 'itens' é paroxítona em 'ens' e 'heroico' perdeu o acento do ditongo aberto 'oi' em paroxítona.",
-      "Porque 'rubrica' e 'gratuito' são proparoxítonas que perderam o acento.",
-      "Porque 'itens' deveria ser acentuada como 'hífen'.",
-      "Porque ditongos abertos nunca são acentuados em nenhuma posição."
-    ],
-    correta: 0,
-    gatilho: "Pegadinhas clássicas de pronúncia e Acordo Ortográfico: ru-BRI-ca (paroxítona), gra-TUI-to (ditongo 'ui'), he-ROI-co (paroxítona sem acento), sa-Ú-de (hiato).",
-    resolucao: "Paroxítonas terminadas em A, E, O, EM/ENS não são acentuadas ('rubrica', 'gratuito', 'itens'). Ditongos abertos EI/OI perderam acento nas paroxítonas ('heroico'). Já 'saúde' acentua-se pela regra do hiato ('u' tônico isolado).",
-    regra: "Paroxítonas em A, E, O, EM/ENS e ditongos EI/OI abertos em paroxítonas = SEM acento; Hiato I/U tônico sozinho na sílaba = COM acento."
-  },
-
-  // =========================================================================
-  // 8. EMPREGO DO SINAL INDICATIVO DE CRASE (TODAS AS HIPÓTESES)
-  // =========================================================================
-  {
-    id: "pt-crase-obrig-1",
-    materia: "Língua Portuguesa",
-    topico: "8. Emprego do sinal indicativo de crase",
-    regraTipo: "Crase Obrigatória (locução adverbial/prepositiva/conjuntiva feminina)",
-    caso: "Na lavratura de um termo de constatação, o auditor registrou: 'A diligência ocorreu às pressas, à medida que surgiam indícios de omissão de receitas.'",
-    pergunta: "O emprego do acento grave em 'às pressas' e 'à medida que' está correto?",
-    opcoes: [
-      "Sim, ambas são locuções femininas (adverbial e conjuntiva) que exigem crase.",
-      "Não, pois locuções conjuntivas nunca levam crase.",
-      "Não, pois 'pressas' está no plural e proíbe crase.",
-      "Apenas 'às pressas' leva crase; 'à medida que' é facultativa."
-    ],
-    correta: 0,
-    gatilho: "Locuções adverbiais, prepositivas e conjuntivas de núcleo feminino levam sinal indicativo de crase.",
-    resolucao: "'Às pressas' (locução adverbial de modo) e 'à medida que' (locução conjuntiva proporcional) têm base feminina determinada e recebem acento grave.",
-    regra: "Locução feminina ('às pressas', 'à medida que', 'à vista', 'à procura de') = crase obrigatória."
-  },
-  {
-    id: "pt-crase-obrig-2",
-    materia: "Língua Portuguesa",
-    topico: "8. Emprego do sinal indicativo de crase",
-    regraTipo: "Crase Obrigatória (horas exatas e 'à moda de' implícita)",
-    caso: "Trecho: 'A sessão de julgamento iniciará às 14h, e o relatório foi redigido à Machado de Assis, com ironia sutil.'",
-    pergunta: "Sobre os dois empregos de crase no trecho, afirma-se corretamente que:",
-    opcoes: [
-      "Ambos são obrigatórios: o primeiro indica hora exata determinada; o segundo subentende a locução 'à moda de' diante de nome masculino.",
-      "O segundo está errado porque 'Machado de Assis' é nome masculino.",
-      "O primeiro está errado porque antes de numeral nunca há crase.",
-      "Ambos são facultativos."
-    ],
-    correta: 0,
-    gatilho: "Hora exata especificada ('às 14h') e elipse da expressão 'à moda de / à maneira de' ('à Machado de Assis').",
-    resolucao: "Indicação de hora exata leva crase ('às 14h'). Diante de nome masculino, só ocorre crase quando está subentendida a expressão feminina 'à moda de'.",
-    regra: "Hora exata = crase obrigatória; 'À moda de' implícita = crase obrigatória mesmo diante de palavra masculina."
-  },
-  {
-    id: "pt-crase-proib-1",
-    materia: "Língua Portuguesa",
-    topico: "8. Emprego do sinal indicativo de crase",
-    regraTipo: "Crase Proibida (antes de verbo no infinitivo e palavras masculinas)",
-    caso: "Em despacho administrativo, consta: 'A repartição passou a analisar os pedidos encaminhados a prazo.'",
-    pergunta: "Por que não ocorre crase nem em 'a analisar' nem em 'a prazo'?",
-    opcoes: [
-      "Porque não existe artigo definido feminino nem antes de verbo no infinitivo ('analisar') nem antes de substantivo masculino ('prazo').",
-      "Porque o verbo 'passar' não exige preposição.",
-      "Porque 'a prazo' é locução adverbial feminina.",
-      "A crase é apenas facultativa nos dois casos."
-    ],
-    correta: 0,
-    gatilho: "'Analisar' é verbo no infinitivo; 'prazo' é palavra masculina.",
-    resolucao: "Para haver crase é indispensável a fusão de preposição 'a' + artigo/pronome feminino. Verbos e palavras masculinas (salvo 'à moda de') repelem o artigo feminino.",
-    regra: "Antes de verbo no infinitivo e antes de palavra masculina = crase proibida."
-  },
-  {
-    id: "pt-crase-proib-2",
-    materia: "Língua Portuguesa",
-    topico: "8. Emprego do sinal indicativo de crase",
-    regraTipo: "Crase Proibida (palavras repetidas, pronomes indefinidos e 'a' singular antes de plural)",
-    caso: "Trecho: 'Os fiscais conferiram os documentos dia a dia, sem conceder privilégio a nenhuma empresa nem responder a solicitações intempestivas.'",
-    pergunta: "Qual regra justifica a ausência de crase nas três ocorrências destacadas ('dia a dia', 'a nenhuma', 'a solicitações')?",
-    opcoes: [
-      "Respectivamente: palavras repetidas, pronome indefinido ('nenhuma') e 'a' no singular antes de palavra no plural.",
-      "Em todas as três o verbo é transitivo direto.",
-      "A crase seria obrigatória em 'a solicitações'.",
-      "A crase é facultativa antes de pronome indefinido."
-    ],
-    correta: 0,
-    gatilho: "Três proibições clássicas reunidas: repetição ('dia a dia'), pronome indefinido ('nenhuma') e 'a' singular + substantivo plural ('solicitações').",
-    resolucao: "Em 'dia a dia' há só preposição; 'nenhuma' repele artigo; em 'a solicitações', a ausência do 's' prova que há apenas preposição 'a', sem artigo 'as'.",
-    regra: "Palavras repetidas, pronome indefinido e 'a' singular diante de plural = crase proibida."
-  },
-  {
-    id: "pt-crase-fac-1",
-    materia: "Língua Portuguesa",
-    topico: "8. Emprego do sinal indicativo de crase",
-    regraTipo: "Crase Facultativa (possessivo feminino singular, prenome feminino e após 'até')",
-    caso: "Analise: (I) 'Entreguei o parecer à minha chefia.' (II) 'Enviamos o ofício à Mariana.' (III) 'A fiscalização seguiu até à sede da empresa.'",
-    pergunta: "Em quais das três frases o sinal indicativo de crase é facultativo na norma culta?",
-    opcoes: [
-      "Em todas as três (I, II e III).",
-      "Apenas em I.",
-      "Apenas em II e III.",
-      "Em nenhuma; todas são proibidas."
-    ],
-    correta: 0,
-    gatilho: "As três hipóteses clássicas de crase facultativa: possessivo feminino singular ('minha'), nome próprio feminino de pessoa ('Mariana') e preposição 'até' + substantivo feminino.",
-    resolucao: "Diante de possessivo feminino singular, prenome feminino e após 'até' (antes de substantivo feminino), o artigo é opcional, tornando a crase facultativa.",
-    regra: "Crase facultativa = (1) possessivo feminino singular, (2) prenome feminino, (3) após preposição 'até'."
-  },
-  {
-    id: "pt-crase-esp-1",
-    materia: "Língua Portuguesa",
-    topico: "8. Emprego do sinal indicativo de crase",
-    regraTipo: "Casos Especiais: Nomes de lugares, 'Casa' e 'Terra'",
-    caso: "Complete: 'O auditor retornou de Brasília e viajou _______ Bahia; depois voltou _______ casa paterna e desembarcou _______ terra firme.'",
-    pergunta: "As lacunas devem ser preenchidas respectivamente com:",
-    opcoes: [
-      "à / à / a",
-      "a / a / à",
-      "à / a / à",
-      "a / à / a"
-    ],
-    correta: 0,
-    gatilho: "Bahia admite artigo ('volto DA Bahia' -> 'à Bahia'); 'casa' está especificada ('paterna' -> 'à casa'); 'terra' está no sentido oposto a bordo/mar sem artigo ('a terra firme').",
-    resolucao: "Usa-se o macete 'vou a, volto da -> crase há' ('volto da Bahia' -> 'à Bahia'). 'Casa' determinada leva artigo ('à casa paterna'). 'Terra' em oposição a mar/ar sem determinante não leva artigo ('a terra firme').",
-    regra: "Lugares: volto DA = crase há ('à Bahia'), volto DE = sem crase ('a Brasília'); 'Casa/Terra' sem especificador = sem crase; com especificador = com crase."
-  },
-
-  // =========================================================================
-  // 9. PONTUAÇÃO E EFEITOS DE SENTIDO
-  // =========================================================================
-  {
-    id: "pt-pont-1",
-    materia: "Língua Portuguesa",
-    topico: "9. Pontuação e efeitos de sentido",
-    regraTipo: "Oração Adjetiva Restritiva vs. Explicativa",
-    caso: "Compare: (I) 'As declarações que apresentaram inconsistências foram retidas.' (II) 'As declarações, que apresentaram inconsistências, foram retidas.'",
-    pergunta: "Qual alteração semântica ocorre ao inserir as vírgulas na frase (II)?",
-    opcoes: [
-      "Em (I) apenas parte das declarações (as inconsistentes) foi retida; em (II) afirma-se que todas as declarações apresentaram inconsistências e todas foram retidas.",
-      "Em (II) nega-se que as declarações tenham sido retidas.",
-      "Não há nenhuma diferença de sentido; as vírgulas são meramente estilísticas.",
-      "Em (I) a pontuação está gramaticalmente incorreta."
-    ],
-    correta: 0,
-    gatilho: "Orações adjetivas sem vírgula restringem o conjunto; isoladas por vírgulas, generalizam a propriedade a todo o antecedente.",
-    resolucao: "A remoção ou inclusão de vírgulas em orações adjetivas altera o alcance lógico da afirmação (subconjunto vs. totalidade).",
-    regra: "Adjetiva sem vírgula = restritiva (só alguns); com vírgula = explicativa (todos)."
-  },
-  {
-    id: "pt-pont-2",
-    materia: "Língua Portuguesa",
-    topico: "9. Pontuação e efeitos de sentido",
-    regraTipo: "Proibição de vírgula entre termos essenciais e integrantes",
-    caso: "Analise a frase: 'Os auditores fiscais da Receita Federal do Brasil, concluíram ontem a revisão dos processos prioritários.'",
-    pergunta: "Por que a vírgula empregada no período está incorreta?",
-    opcoes: [
-      "Porque separa diretamente o sujeito ('Os auditores fiscais da Receita Federal do Brasil') do seu verbo ('concluíram'), mesmo sendo um sujeito extenso.",
-      "Porque 'ontem' deveria estar entre vírgulas obrigatoriamente.",
-      "Porque o verbo 'concluíram' está no plural.",
-      "Porque falta ponto e vírgula após 'Brasil'."
-    ],
-    correta: 0,
-    gatilho: "Armadilha clássica: sujeito longo seguido de vírgula única antes do verbo.",
-    resolucao: "Por mais extenso que seja o sujeito, nunca se usa uma única vírgula separando-o do predicado (só caberiam duas vírgulas se houvesse um termo intercalado entre eles).",
-    regra: "Nunca separe Sujeito e Verbo, nem Verbo e Complemento, com uma única vírgula."
-  },
-
-  // =========================================================================
-  // 10. REESCRITA DE FRASES, PARÁGRAFOS E PARALELISMO
-  // =========================================================================
-  {
-    id: "pt-reesc-1",
-    materia: "Língua Portuguesa",
-    topico: "10. Reescrita de frases e paralelismo",
-    regraTipo: "Paralelismo sintático e semântico",
-    caso: "Trecho com falha de paralelismo: 'O plano estratégico visa não só à redução da litigiosidade, mas também aprimorar o atendimento digital ao cidadão.'",
-    pergunta: "Como reescrever o trecho corrigindo a quebra de paralelismo sintático?",
-    opcoes: [
-      "'O plano estratégico visa não só à redução da litigiosidade, mas também ao aprimoramento do atendimento digital ao cidadão.'",
-      "'O plano estratégico visa não só à redução da litigiosidade, mas também de aprimorar o atendimento.'",
-      "'O plano estratégico visa não só reduzir a litigiosidade, mas também ao aprimoramento.'",
-      "A frase original já apresenta perfeito paralelismo entre substantivo e infinitivo."
-    ],
-    correta: 0,
-    gatilho: "Estrutura correlativa 'não só... mas também' exige simetria gramatical (substantivo + substantivo ou infinitivo + infinitivo).",
-    resolucao: "Se o primeiro termo usa 'à redução' (preposição 'a' + substantivo), o segundo termo correlato deve manter a mesma estrutura ('ao aprimoramento').",
-    regra: "Paralelismo = estruturas coordenadas devem ter a mesma forma gramatical ('à redução... ao aprimoramento' ou 'reduzir... aprimorar')."
-  },
-  {
-    id: "pt-reesc-2",
-    materia: "Língua Portuguesa",
-    topico: "10. Reescrita de frases e paralelismo",
-    regraTipo: "Preservação de sentido na reescrita com inversão sintática",
-    caso: "Original: 'Malgrado os esforços da equipe técnica, o sistema apresentou instabilidade durante o pico de entregas.' Reescrita: 'O sistema apresentou instabilidade durante o pico de entregas, embora a equipe técnica tenha se esforçado.'",
-    pergunta: "A reescrita mantém a correção gramatical e o sentido original?",
-    opcoes: [
-      "Sim, pois 'malgrado' e 'embora' expressam a mesma relação concessiva, e a inversão da ordem das orações não altera o sentido.",
-      "Não, pois 'malgrado' indica causa e 'embora' indica consequência.",
-      "Não, pois 'malgrado' significa 'por culpa de'.",
-      "Não, porque o verbo 'tenha se esforçado' deveria estar no indicativo."
-    ],
-    correta: 0,
-    gatilho: "'Malgrado' é preposição/conjunção concessiva (= apesar de / embora).",
-    resolucao: "A substituição de 'Malgrado os esforços' por 'embora... tenha se esforçado' preserva integralmente a ideia de concessão e a norma-padrão.",
-    regra: "'Malgrado' = apesar de / embora (concessão, nunca causa)."
-  },
-
-  // =========================================================================
-  // 11. VARIAÇÃO LINGUÍSTICA E ADEQUAÇÃO À NORMA-PADRÃO
-  // =========================================================================
-  {
-    id: "pt-var-1",
-    materia: "Língua Portuguesa",
-    topico: "11. Variação linguística e norma-padrão",
-    regraTipo: "Adequação ao registro formal/oficial",
-    caso: "Em minuta de despacho oficial, um estagiário escreveu: 'A gente verificou que a empresa não mandou os papéis dentro do prazo estipulado pela Receita.'",
-    pergunta: "Considerando a adequação situacional e o registro formal exigido na administração pública, qual reescrita é a mais adequada?",
-    opcoes: [
-      "'Verificou-se que o contribuinte não encaminhou a documentação comprobatória no prazo estipulado pela Receita Federal.'",
-      "'Nós vimos que o pessoal da empresa não mandou os papéis na data certa.'",
-      "'A gente constatou que os papéis não vieram no prazo.'",
-      "A redação original já atende plenamente ao padrão culto dos atos oficiais."
-    ],
-    correta: 0,
-    gatilho: "Expressões coloquiais ('a gente', 'mandou', 'papéis') inadequadas ao gênero oficial/administrativo.",
-    resolucao: "A variação diafásica (registro/situação comunicativa) exige impessoalidade, precisão vocabular ('documentação comprobatória', 'encaminhou') e norma-padrão em documentos oficiais.",
-    regra: "Adequação linguística = ajustar o grau de formalidade ao gênero e ao interlocutor (atos oficiais exigem impessoalidade e precisão lexical)."
+    gatilho: "Em 'Examinaram-se os autos', o verbo 'examinar' é VTD e há sujeito explícito ('os autos') -> voz passiva sintética (= 'Os autos foram examinados').",
+    resolucao: "Quando o sujeito pratica e sofre simultaneamente a ação (ou há reciprocidade entre sujeitos plurais: 'cumprimentaram-se'), caracteriza-se a voz reflexiva (ou recíproca).",
+    regra: "VTD + 'se' com sujeito paciente = Passiva sintética; Sujeito agente e paciente ao mesmo tempo = Reflexiva."
   }
 ];
+,{
+    id: "port-21",
+    materia: "Língua Portuguesa",
+    topico: "6. Sinais de pontuação",
+    regraTipo: "Vírgula em Orações Coordenadas e na Zeugma (Omissão de Verbo)",
+    caso: "Leia: (I) 'O auditor examinou os livros fiscais, e o analista organizou os anexos.' (II) 'A Receita exigiu os recibos; o contribuinte, a prorrogação do prazo.'",
+    pergunta: "Qual regra de pontuação justifica a vírgula antes do 'e' em (I) e a vírgula após 'o contribuinte' em (II)?",
+    opcoes: [
+      "Em (I), a vírgula antes do 'e' é facultativa/recomendada porque as orações coordenadas possuem SUJEITOS DIFERENTES ('O auditor' e 'o analista'); em (II), a vírgula marca a elipse/zeugma do verbo 'exigiu' anteriormente expresso.",
+      "Em (I), a vírgula antes do 'e' é proibida em qualquer hipótese.",
+      "Em (II), a vírgula separa o sujeito do verbo subentendido por erro gramatical.",
+      "Em (I), 'e' tem valor conclusivo."
+    ],
+    correta: 0,
+    gatilho: "1) 'E' com sujeitos diferentes ou valor adversativo ('mas') admite/recomenda vírgula; 2) Vírgula vicária (zeugma) marca a supressão de verbo já citado ('eu estudo tributário; ele, contabilidade').",
+    resolucao: "O ponto e vírgula em (II) também serve para separar orações coordenadas em que uma delas já contém vírgula interna.",
+    regra: "Vírgula antes de 'e' = sujeitos distintos ou valor de 'mas'; Vírgula vicária = marca verbo oculto (zeugma)."
+  },
+  {
+    id: "port-22",
+    materia: "Língua Portuguesa",
+    topico: "6. Sinais de pontuação",
+    regraTipo: "Dois-Pontos, Ponto e Vírgula e Travessão",
+    caso: "Analise: 'Os requisitos da petição são três: tempestividade, legitimidade e fundamentação.' e 'O lançamento tributário — ato administrativo vinculado — exige motivação legal.'",
+    pergunta: "Qual é a função sintática do segmento após os dois-pontos e do segmento entre travessões?",
+    opcoes: [
+      "Após os dois-pontos = aposto enumerativo (explica e enumera o termo 'três'); entre travessões = aposto explicativo intercalado (equivalente ao uso de par de vírgulas ou parênteses).",
+      "Após os dois-pontos = objeto direto; entre travessões = sujeito simples.",
+      "Os travessões podem ser substituídos por apenas uma vírgula no início.",
+      "Ponto e vírgula equivale sempre a ponto final, exigindo letra maiúscula na sequência."
+    ],
+    correta: 0,
+    gatilho: "Dois-pontos introduzem aposto enumerativo/explicativo, citação direta ou esclarecimento; travessões duplos isolam aposto explicativo ou comentário intercalado.",
+    resolucao: "Após ponto e vírgula usa-se letra minúscula (salvo nome próprio), pois o período ainda não foi encerrado.",
+    regra: "Dois-pontos = anuncia enumeração/explicação/citação; Travessões duplos = isolam intercalação/aposto explicativo."
+  },
+  {
+    id: "port-23",
+    materia: "Língua Portuguesa",
+    topico: "7. Concordância verbal e nominal",
+    regraTipo: "Concordância Verbal: Sujeito Partitivo, Percentual, Fracionário e 'Que' / 'Quem'",
+    caso: "Analise: (I) 'A maioria dos contribuintes entregou (ou entregaram) a declaração no prazo.' (II) 'Fui eu que assinei (ou assinou) o termo.' (III) 'Fui eu quem assinou (ou assinei) o termo.'",
+    pergunta: "Quais possibilidades de concordância verbal são aceitas pela norma culta nesses três casos?",
+    opcoes: [
+      "Todas as variantes indicadas são aceitas: expressão partitiva + plural ('a maioria dos...') admite singular (núcleo 'maioria') ou plural (especificador 'contribuintes'); com 'que', o verbo concorda com o antecedente ('eu assinei'); com 'quem', fica na 3ª pessoa do singular ('quem assinou') ou concorda com o antecedente ('quem assinei').",
+      "Com 'a maioria dos...', o verbo fica obrigatoriamente no plural.",
+      "Com 'quem', o verbo só pode ir para a 1ª pessoa ('quem assinei').",
+      "Com percentuais ('25% dos auditores'), o verbo fica sempre no singular."
+    ],
+    correta: 0,
+    gatilho: "Partitivo ('a maioria de', 'grande parte de') + plural = singular ou plural. Percentual: sem determinante, concorda com o número ou com o especificador ('1% aprovou', '25% aprovaram'); com artigo antes do percentual, concorda com o artigo ('Os 25% da equipe aprovaram').",
+    resolucao: "Com 'que' (pronome relativo), o verbo concorda com o antecedente ('Fomos nós que fizemos'); com 'quem', prefere-se a 3ª do singular ('Fomos nós quem fez'), aceitando-se também a concordância com o antecedente.",
+    regra: "Partitivo + plural = singular ou plural; 'Que' = concorda com antecedente; 'Quem' = 3ª sing. (ou antecedente)."
+  },
+  {
+    id: "port-24",
+    materia: "Língua Portuguesa",
+    topico: "7. Concordância verbal e nominal",
+    regraTipo: "Concordância Verbal com Verbos 'Ser', 'Parecer' e Sujeito Oracional",
+    caso: "Analise: (I) 'Hoje são dez de novembro.' (II) 'Falta ainda entregar três relatórios.' (III) 'Os pareceres parecem estar corretos (ou parece estarem corretos).'",
+    pergunta: "Por que em (I) o verbo 'ser' está no plural, em (II) 'falta' está no singular e em (III) há dupla possibilidade?",
+    opcoes: [
+      "Em (I), na indicação de data/hora, o verbo 'ser' concorda com o predicativo numérico ('dez' -> 'são'; se houver a palavra 'dia', concorda com 'dia': 'Hoje é dia dez'); em (II), o sujeito de 'falta' é uma oração ('entregar três relatórios' = sujeito oracional -> verbo obrigatoriamente na 3ª pessoa do singular); em (III), com 'parecer + infinitivo', flexiona-se o auxiliar ('parecem estar') ou o infinitivo ('parece estarem').",
+      "Em (II), 'falta' deveria ir para o plural ('faltam entregar três relatórios').",
+      "Em (I), o correto seria 'Hoje é dez de novembro' sem a palavra 'dia'.",
+      "Em (III), ambos os verbos devem ir para o plural simultaneamente ('parecem estarem')."
+    ],
+    correta: 0,
+    gatilho: "Sujeito oracional (verbo seguido de oração com 'que' ou infinitivo) deixa o verbo principal SEMPRE na 3ª pessoa do singular ('Falta analisar os dados', 'Convém revisar os cálculos').",
+    resolucao: "Na expressão 'parecer + infinitivo', nunca se flexionam os dois verbos ao mesmo tempo ('parecem estarem' é erro).",
+    regra: "Sujeito oracional = verbo na 3ª sing. sempre; Data: 'Hoje são 10' ou 'Hoje é dia 10'."
+  },
+  {
+    id: "port-25",
+    materia: "Língua Portuguesa",
+    topico: "7. Concordância verbal e nominal",
+    regraTipo: "Concordância Nominal: Adjetivo Anteposto/Posposto, 'Meio', 'Quite', 'Leso' e 'Possível'",
+    caso: "Complete: 'Os contribuintes estão ______ com o Fisco; a porta ficou ______ aberta; adotaram-se as medidas o mais eficazes ______; foi crime de ______-pátria.'",
+    pergunta: "Qual sequência completa corretamente as quatro lacunas?",
+    opcoes: [
+      "quites / meio / possíveis / lesa",
+      "quite / meia / possível / leso",
+      "quites / meia / possíveis / lesa",
+      "quite / meio / possível / lesa"
+    ],
+    correta: 0,
+    gatilho: "'Quite' é adjetivo (flexiona com 'Os contribuintes' -> 'quites'); 'Meio' = 'um pouco' é advérbio invariável ('meio aberta'; só flexiona quando é numeral 'meia hora'); 'o mais... possíveis' concorda com o artigo plural ('as medidas o mais eficazes possíveis'); 'leso' concorda com o substantivo ('lesa-pátria', 'leso-patrimônio').",
+    resolucao: "Contrastes clássicos: 'O mais eficaz possível' (singular) vs. 'Os mais eficazes possíveis' (plural).",
+    regra: "Quite = flexiona; Meio ('um pouco') = invariável; 'O mais... possível' vs. 'Os mais... possíveis'."
+  },
+  {
+    id: "port-26",
+    materia: "Língua Portuguesa",
+    topico: "8. Regência verbal e nominal",
+    regraTipo: "Verbos Transitivos Indiretos e Pronomes Relativos com Preposição",
+    caso: "Reescreva unindo as duas orações: 'O parecer técnico é robusto. O auditor referiu-se ao parecer técnico. / A lei foi revogada. O contribuinte obedecia à lei.'",
+    pergunta: "Qual é a forma culta correta de unir essas orações usando pronome relativo?",
+    opcoes: [
+      "'O parecer técnico a que o auditor se referiu é robusto' e 'A lei a que (ou à qual) o contribuinte obedecia foi revogada.'",
+      "'O parecer técnico que o auditor se referiu é robusto' e 'A lei que o contribuinte obedecia foi revogada.'",
+      "'O parecer técnico onde o auditor se referiu' e 'A lei onde o contribuinte obedecia.'",
+      "'O parecer técnico ao qual o auditor referiu-se' (com ênclise após pronome relativo)."
+    ],
+    correta: 0,
+    gatilho: "Quem se refere, refere-se A algo -> 'A que se referiu' / 'AO QUAL se referiu'. Quem obedece/desobedece, obedece A algo (VTI) -> 'A que obedecia' / 'À QUAL obedecia'.",
+    resolucao: "Lembre-se de que o pronome relativo ('que', 'qual') puxa a preposição exigida pelo verbo da oração subordinada e impõe próclise ('se referiu').",
+    regra: "Obedecer / Desobedecer = VTI ('a'); Referir-se = VTI ('a') -> preposição migra para antes do pronome relativo."
+  },
+  {
+    id: "port-27",
+    materia: "Língua Portuguesa",
+    topico: "8. Regência verbal e nominal",
+    regraTipo: "Regência de 'Aspirar', 'Assistir', 'Pagar/Perdoar', 'Lembrar/Esquecer' e Regência Nominal",
+    caso: "Analise: (I) 'O servidor aspira ao cargo de Analista.' (II) 'O contribuinte pagou o imposto e pagou ao fornecedor.' (III) 'O auditor lembrou o prazo / lembrou-se do prazo.'",
+    pergunta: "Todas as construções estão corretas na norma culta?",
+    opcoes: [
+      "Sim — 'aspirar' (almejar/desejar) é VTI com 'a' (não admite 'lhe', exige 'a ele'); 'pagar/perdoar' têm objeto direto para COISA ('pagou o imposto') e objeto indireto para PESSOA ('pagou ao fornecedor'); 'lembrar/esquecer' sem pronome são VTD ('lembrou o prazo') e pronominais são VTI com 'de' ('lembrou-se do prazo').",
+      "Não — 'lembrou-se o prazo' e 'lembrou do prazo' são as formas padrão.",
+      "Não — 'pagou ao imposto' exige preposição para coisa.",
+      "Não — 'aspirar ao cargo' pode ser substituído por 'aspira-lhe'."
+    ],
+    correta: 0,
+    gatilho: "Pagar/Perdoar: coisa = OD; pessoa = OI ('pagar o tributo ao Fisco'). Esquecer/Lembrar: sem pronome = sem preposição ('esqueci o livro'); com pronome = com 'de' ('esqueci-me do livro').",
+    resolucao: "Verbos 'aspirar' (almejar), 'visar' (objetivar) e 'assistir' (presenciar) não aceitam o pronome 'lhe' como complemento, exigindo 'a ele(s)/a ela(s)'.",
+    regra: "Pagar/Perdoar = coisa (OD) / pessoa (OI); Esquecer/Lembrar = sem pronome (VTD) / com pronome (VTI + 'de')."
+  },
+  {
+    id: "port-28",
+    materia: "Língua Portuguesa",
+    topico: "8. Regência verbal e nominal",
+    regraTipo: "Regência Nominal (Substantivos, Adjetivos e Advérbios)",
+    caso: "Verifique a regência nominal em: 'O ato é passível ______ anulação, compatível ______ a lei, acessível ______ todos e residente ______ Brasília.'",
+    pergunta: "Qual sequência de preposições atende à norma padrão?",
+    opcoes: [
+      "de / com / a / em (residente EM Brasília — verbos/nomes de permanência como 'residir, morar, situado, sito, residente' regem preposição EM, não 'a').",
+      "a / de / para / a",
+      "de / a / com / a",
+      "para / com / de / na"
+    ],
+    correta: 0,
+    gatilho: "Passível DE; Compatível COM (ou A); Acessível A; Residente/Domiciliado/Situado EM.",
+    resolucao: "Trocar 'residente na Rua X' por 'residente à Rua X' é erro clássico de regência nominal.",
+    regra: "Passível DE | Compatível COM | Acessível A | Residente/Situado EM."
+  },
+  {
+    id: "port-29",
+    materia: "Língua Portuguesa",
+    topico: "9. Emprego do sinal indicativo de crase",
+    regraTipo: "Crase diante de 'Casa', 'Terra' e Pronomes Demonstrativos ('Aquele', 'A qual', 'A de')",
+    caso: "Analise: (I) 'Voltou a casa cedo / Voltou à casa dos pais.' (II) 'Os marinheiros desceram a terra / Viajaram à terra natal.' (III) 'Esta norma é idêntica à que foi revogada e refere-se àquela portaria.'",
+    pergunta: "Por que 'casa' e 'terra' não têm crase no primeiro exemplo de (I) e (II), mas têm no segundo, e por que há crase em (III)?",
+    opcoes: [
+      "'Casa' (lar próprio) e 'terra' (chão firme, oposto a bordo) sem especificador não admitem artigo (logo, sem crase); quando especificados ('casa dos pais', 'terra natal'), admitem artigo e recebem crase. Em (III), 'à que' = 'àquela que' (preposição 'a' de 'idêntica a' + pronome demonstrativo 'a' = 'aquela') e 'àquela' = preposição 'a' + pronome 'aquela'.",
+      "'Casa' e 'terra' nunca levam crase mesmo especificadas.",
+      "Não ocorre crase antes de 'aquele/aquela/aquilo'.",
+      "Em 'à que foi revogada', 'a' é artigo definido feminino antes de 'que'."
+    ],
+    correta: 0,
+    gatilho: "1) Casa/Terra: sem especificador = sem crase; com especificador = com crase. 2) Aquele(s)/Aquela(s)/Aquilo: troque por 'a este(s)/a esta(s)/a isto' — se couber 'a', há crase ('refiro-me a esta' -> 'refiro-me àquela').",
+    resolucao: "Em 'idêntica à que foi revogada', o 'a' antes de 'que' é pronome demonstrativo (= 'aquela'), fundido com a preposição 'a' exigida por 'idêntica'.",
+    regra: "Casa/Terra especificada = crase; 'Aquele(a)/Aquilo' com preposição 'a' = 'àquele(a)/àquilo'; 'A + que' (= aquela que) com prep. 'a' = 'à que'."
+  },
+  {
+    id: "port-30",
+    materia: "Língua Portuguesa",
+    topico: "9. Emprego do sinal indicativo de crase",
+    regraTipo: "Crase em Locuções Femininas, Horas Exatas e Paralelismo Sintático",
+    caso: "Analise: (I) 'A sessão ocorrerá das 14h às 16h.' (II) 'A sessão ocorrerá de 14h a 16h.' (III) 'O pagamento foi feito à vista, enquanto a entrega ocorreu a prazo.'",
+    pergunta: "Por que (I) tem crase, (II) não tem crase e (III) tem crase apenas em 'à vista'?",
+    opcoes: [
+      "Pelo paralelismo sintático: 'das... às' combina artigo em ambos os polos (de + as -> das / a + as -> às), enquanto 'de... a' omite o artigo nos dois polos; em (III), 'à vista' é locução adverbial feminina (crase obrigatória), enquanto 'a prazo' tem núcleo masculino ('prazo', sem crase).",
+      "Em (II), o correto seria 'de 14h às 16h'.",
+      "Em (III), 'a prazo' deveria ter crase por analogia a 'à vista'.",
+      "Horas exatas nunca levam acento grave."
+    ],
+    correta: 0,
+    gatilho: "Paralelismo: 'de... a' (sem crase) vs. 'da... à' / 'das... às' (com crase). Locuções adverbiais/prepositivas/conjuntivas de núcleo feminino levam crase ('à vista, às vezes, à medida que, à proporção que, à noite, à toa').",
+    resolucao: "Atenção às locuções conjuntivas proporcionais: 'à medida que' e 'à proporção que' têm crase; já 'na medida em que' (causal) não tem crase!",
+    regra: "Paralelismo: de... a | da... à. Locuções femininas = crase ('à vista, à medida que'); 'a prazo' (masculino) = sem crase."
+  },
+  {
+    id: "port-31",
+    materia: "Língua Portuguesa",
+    topico: "10. Reescritura de frases e substituição de palavras ou trechos",
+    regraTipo: "Manutenção de Correção Gramatical e Sentido Original (Equivalência Semântica)",
+    caso: "Frase original: 'Conquanto a arrecadação tenha crescido no trimestre, o déficit primário persistiu.'",
+    pergunta: "Qual reescritura preserva integralmente o sentido original e a correção gramatical?",
+    opcoes: [
+      "Ainda que a arrecadação tenha crescido no trimestre, o déficit primário persistiu (ou: A arrecadação cresceu no trimestre, contudo o déficit primário persistiu).",
+      "Porquanto a arrecadação cresceu no trimestre, o déficit primário persistiu.",
+      "À medida que a arrecadação cresceu no trimestre, o déficit primário persistiu.",
+      "Contanto que a arrecadação cresça no trimestre, o déficit primário persistirá."
+    ],
+    correta: 0,
+    gatilho: "CONQUANTO = concessão ('embora / ainda que'); PORQUANTO = causa ('porque / visto que'); CONTANTO QUE = condição ('desde que').",
+    resolucao: "A troca entre 'conquanto' (concessiva), 'porquanto' (causal) e 'contanto que' (condicional) é uma das pegadinhas clássicas de reescritura.",
+    regra: "Conquanto = embora (concessão); Porquanto = porque (causa); Contanto que = desde que (condição)."
+  },
+  {
+    id: "port-32",
+    materia: "Língua Portuguesa",
+    topico: "10. Reescritura de frases e substituição de palavras ou trechos",
+    regraTipo: "Variação Linguística e Adequação de Registro (Formal vs. Informal)",
+    caso: "Trecho de minuta técnica: 'A gente viu que os contribuintes não mandaram os papéis no prazo certo e aí o sistema bloqueou o CNPJ deles.'",
+    pergunta: "Qual reescritura adequa o trecho ao registro formal culto exigido em documentos públicos sem alterar o conteúdo factual?",
+    opcoes: [
+      "Constatou-se que os contribuintes não apresentaram a documentação no prazo regulamentar, razão pela qual o sistema suspendeu a inscrição no CNPJ.",
+      "Vimos que a galera não entregou a papelada a tempo e o sistema travou o CNPJ.",
+      "Constatou-se de que os contribuintes não entregaram os documentos, onde o sistema bloqueou o CNPJ.",
+      "Foi constatado pelos auditores que houveram atrasos na entrega e o CNPJ foram bloqueados."
+    ],
+    correta: 0,
+    gatilho: "Registro formal evita coloquialismos ('a gente', 'aí', 'papéis'), queísmo/dequeísmo ('constatou-se de que'), uso improprio de 'onde' e erros de concordância ('houveram').",
+    resolucao: "A adequação vocabular e sintática mantém impessoalidade, precisão lexical e norma gramatical.",
+    regra: "Reescritura formal = impessoalidade + precisão lexical + correção sintática sem perda de sentido."
+  },
+  {
+    id: "port-33",
+    materia: "Língua Portuguesa",
+    topico: "1. Semântica e Figuras de Linguagem",
+    regraTipo: "Polissemia, Denotação vs. Conotação e Principais Figuras de Linguagem",
+    caso: "Identifique os recursos expressivos em: (I) 'O Fisco fechou o cerco contra os sonegadores.' (II) 'O contribuinte faltou com a verdade na declaração.' (III) 'Quanto mais clara a norma, menor o litígio.'",
+    pergunta: "Quais figuras/recursos aparecem em (I), (II) e (III), respectivamente?",
+    opcoes: [
+      "(I) Metáfora / sentido conotativo ('fechou o cerco' em sentido figurado de intensificar a fiscalização); (II) Eufemismo (suavização da expressão 'mentiu'); (III) Antítese / paralelismo semântico ('mais' × 'menor').",
+      "(I) Hipérbole; (II) Pleonasmo vicioso; (III) Prosopopeia.",
+      "(I) Metonímia; (II) Ironia; (III) Catacrese.",
+      "Todas as três frases estão em sentido estritamente literal/denotativo."
+    ],
+    correta: 0,
+    gatilho: "Eufemismo = suaviza expressão dura/desagradável ('faltar com a verdade' = mentir); Metáfora = comparação implícita/sentido figurado; Antítese = aproximação de ideias opostas.",
+    resolucao: "Metonímia ocorre na substituição por contiguidade (ex.: 'ler Machado de Assis' = obra pelo autor; 'o Planalto decidiu' = lugar pela instituição).",
+    regra: "Eufemismo = suaviza; Metáfora = sentido figurado; Metonímia = parte pelo todo/autor pela obra; Antítese = opostos."
+  },
+  {
+    id: "port-34",
+    materia: "Língua Portuguesa",
+    topico: "11. Redação Oficial (Manual de Redação da Presidência da República)",
+    regraTipo: "Atributos da Redação Oficial e Padrão Ofício (Estrutura e Identificação)",
+    caso: "De acordo com a 3ª edição do Manual de Redação da Presidência da República (MRPR), unificaram-se o ofício, o aviso e o memorando no chamado 'padrão ofício'.",
+    pergunta: "Quais são os atributos essenciais da redação oficial segundo o MRPR e como funciona a numeração/identificação do expediente?",
+    opcoes: [
+      "Atributos: clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização, e uso da norma padrão da língua portuguesa. Na identificação do expediente, indica-se o tipo (OFÍCIO), número, ano e siglas das unidades hierárquicas (do menor para o maior órgão/unidade, separados por barra: ex. OFÍCIO Nº 12/2026/DIVISÃO/DELEGACIA/RFB).",
+      "Os expedientes internos continuam chamando-se obrigatoriamente 'Memorando' e os entre Ministros 'Aviso' com formatos distintos.",
+      "A redação oficial admite linguagem coloquial e impressões pessoais do signatário.",
+      "O campo 'Assunto:' foi extinto do padrão ofício."
+    ],
+    correta: 0,
+    gatilho: "MRPR (3ª ed.): extinguiu a distinção formal entre aviso, ofício e memorando — todos seguem o PADRÃO OFÍCIO (tipo + nº + ano + siglas das unidades, da menor para a maior).",
+    resolucao: "Os 7 atributos da redação oficial no MRPR são: clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização, e norma padrão.",
+    regra: "MRPR: Aviso, Ofício e Memorando foram unificados no Padrão Ofício; unidades vão da menor para a maior."
+  },
+  {
+    id: "port-35",
+    materia: "Língua Portuguesa",
+    topico: "11. Redação Oficial (Manual de Redação da Presidência da República)",
+    regraTipo: "Emprego de 'Vossa' vs. 'Sua', 'Doutor' e Grafia de Datas e Horas Oficiais",
+    caso: "Em um ofício oficial, o redator menciona o Ministro de Estado em terceira pessoa no texto ('Informamos que ______ comparecerá à solenidade') e registra a data por extenso no cabeçalho de local e data.",
+    pergunta: "Qual pronome completa a referência indireta e como se grafa corretamente o local e data no padrão ofício?",
+    opcoes: [
+      "'Sua Excelência' (usa-se 'Vossa' ao falar COM a autoridade; usa-se 'Sua' ao falar SOBRE a autoridade) e 'Brasília, 1º de março de 2026.' (apenas o primeiro dia do mês leva ordinal '1º'; os demais usam cardinal '2 de março'; meses com inicial minúscula e ponto final após o ano).",
+      "'Vossa Excelência' e 'Brasília, 01 de Março de 2026'.",
+      "'Sua Senhoria' e 'Brasília, 2º de março de 2026'.",
+      "Deve-se colocar ponto final após o fecho ('Respeitosamente.')."
+    ],
+    correta: 0,
+    gatilho: "Falar COM = Vossa; Falar DE/SOBRE = Sua. Dia do mês: '1º de...' (ordinal só no dia 1) e '2 de...' (cardinal nos demais), mês em minúscula, ponto final no ano. Fecho leva VÍRGULA ('Respeitosamente,' / 'Atenciosamente,').",
+    resolucao: "O título 'Doutor' não é forma de tratamento, mas título acadêmico — emprega-se apenas em comunicações dirigidas a pessoas que tenham obtido o grau de doutor por defesa de tese.",
+    regra: "COM = Vossa / SOBRE = Sua; Data = '1º de maio de 2026.' (minúscula no mês, ponto final); Fecho = vírgula."
+  }
+,{
+    id: "port-36",
+    materia: "Língua Portuguesa",
+    topico: "1. Compreensão e interpretação de textos",
+    regraTipo: "Pressupostos e Subentendidos (Sentido Implícito na Língua)",
+    caso: "Frase: 'Mesmo após a alteração da norma, o contribuinte continuou recolhendo o tributo no vencimento original.'",
+    pergunta: "Qual informação implícita (pressuposto) é ativada pelo verbo 'continuou' e pela expressão 'Mesmo após'?",
+    opcoes: [
+      "Pressupõe-se que, antes da alteração da norma, o contribuinte já recolhia o tributo no vencimento original, e que a alteração normativa não o impediu de manter essa conduta.",
+      "Pressupõe-se que o contribuinte nunca havia recolhido o tributo antes.",
+      "Pressupõe-se que o vencimento original foi extinto pela nova norma.",
+      "Não há qualquer sentido implícito na frase."
+    ],
+    correta: 0,
+    gatilho: "Verbos de continuidade ('continuar', 'permanecer', 'manter') pressupõem estado ou prática anterior idêntica; advérbios/locuções como 'ainda', 'já', 'também' e 'mesmo' carregam pressupostos semânticos.",
+    resolucao: "Bancas de concurso exploram pressupostos marcados lexicalmente porque o texto sugere algo sem afirmá-lo diretamente como tese principal.",
+    regra: "Continuar/manter = pressupõe prática anterior; 'Mesmo após' = pressupõe ocorrência do fato posterior apesar do marco anterior."
+  },
+  {
+    id: "port-37",
+    materia: "Língua Portuguesa",
+    topico: "4. Emprego de classes de palavras",
+    regraTipo: "Emprego de 'Mal' vs. 'Mau', 'A fim' vs. 'Afim' e 'Senão' vs. 'Se não'",
+    caso: "Complete: 'O parecer foi ______ redigido, mas o auditor não tinha ______ interesse em protelar o caso; ______ houver prova idônea, o lançamento será revisto, ______ será mantido.'",
+    pergunta: "Qual sequência preenche corretamente as quatro lacunas?",
+    opcoes: [
+      "mal / mau / Se não / senão",
+      "mau / mal / senão / Se não",
+      "mal / mal / Se não / se não",
+      "mau / mau / senão / senão"
+    ],
+    correta: 0,
+    gatilho: "Mal (advérbio/substantivo) opõe-se a BEM; Mau (adjetivo) opõe-se a BOM ('mau interesse' -> 'bom interesse'). 'Se não' = condicional negativa ('caso não'); 'senão' (junto) = 'do contrário / a não ser / mas sim'.",
+    resolucao: "Lembre também: 'a fim de' (separado) = finalidade ('para'); 'afim' (junto) = semelhante/parentesco ('assuntos afins').",
+    regra: "Mal (oposto de bem) ≠ Mau (oposto de bom). Se não ('caso não') ≠ Senão ('do contrário / mas sim')."
+  },
+  {
+    id: "port-38",
+    materia: "Língua Portuguesa",
+    topico: "5. Sintaxe da oração e do período",
+    regraTipo: "Predicação Verbal e Predicativo do Sujeito vs. Predicativo do Objeto",
+    caso: "Analise: (I) 'Os fiscais chegaram exaustos após a operação.' (II) 'A comissão julgou procedente a impugnação.'",
+    pergunta: "Como se classificam 'exaustos' em (I) e 'procedente' em (II)?",
+    opcoes: [
+      "(I) 'Exaustos' é predicativo do sujeito (atribui estado a 'Os fiscais' junto a verbo de movimento/estado — 'chegaram'); (II) 'procedente' é predicativo do objeto direto (atribui estado/qualidade ao objeto 'a impugnação' após 'julgou').",
+      "Ambos são adjuntos adverbiais de modo.",
+      "(I) é predicativo do objeto; (II) é adjunto adnominal integrado ao núcleo do sujeito.",
+      "Em (I), 'chegaram' é verbo de ligação típico."
+    ],
+    correta: 0,
+    gatilho: "Predicativo do sujeito qualifica o sujeito (ex.: 'Os fiscais chegaram exaustos'); predicativo do objeto qualifica o objeto (ex.: 'Consideraram a medida urgente').",
+    resolucao: "Verbos normalmente intransitivos ou transitivos podem funcionar como verbos predicativos acompanhados de predicativo quando expressam estado concomitante ao processo verbal.",
+    regra: "Predicativo do sujeito = qualifica o sujeito; Predicativo do objeto = qualifica o objeto."
+  },
+  {
+    id: "port-39",
+    materia: "Língua Portuguesa",
+    topico: "7. Concordância verbal e nominal",
+    regraTipo: "Concordância Nominal com 'Só', 'Menos', 'Alerta' e Expressões 'É proibido / É necessário'",
+    caso: "Analise: (I) 'Eles ficaram sós na sala.' vs. 'Eles só estudam à noite.' (II) 'É proibida bebida alcoólica no recinto.' vs. 'É proibido entrada de estranhos.'",
+    pergunta: "Qual é a diferença gramatical entre 'sós' e 'só' em (I), e entre 'proibida' e 'proibido' em (II)?",
+    opcoes: [
+      "Em (I), 'sós' = 'sozinhos' (adjetivo, concorda com 'Eles'), enquanto 'só' = 'somente/apenas' (advérbio, invariável). Em (II), 'É proibida bebida...' tem substantivo feminino precedido de determinante implícito/definido (ou regência que admite concordância com o núcleo feminino quando determinado), enquanto 'É proibido entrada...' sem determinante mantém o masculino neutro invariável (regra clássica: sem artigo/pronome/numeral -> masculino invariável 'é proibido/necessário/bom').",
+      "Em (I), 'sós' é advérbio e 'só' é adjetivo.",
+      "Em (II), 'É proibido' nunca varia em gênero ou número mesmo com artigo definido ('É proibida a entrada').",
+      "'Menos' varia para 'menas' diante de substantivos femininos."
+    ],
+    correta: 0,
+    gatilho: "Regra clássica de 'é proibido / é bom / é necessário': SEM determinante diante do substantivo -> fica no masculino singular ('é proibido entrada'); COM determinante ('a/uma/essa') -> concorda ('é proibida a entrada').",
+    resolucao: "A palavra 'menos' é sempre advérbio e nunca varia ('menos receitas', 'menos pessoas').",
+    regra: "'É bom/proibido/necessário': sem determinante = masculino singular; com determinante = concorda."
+  },
+  {
+    id: "port-40",
+    materia: "Língua Portuguesa",
+    topico: "10. Reescritura de frases e substituição de palavras ou trechos",
+    regraTipo: "Estrutura Argumentativa e Conectivos de Conclusão e Explicação",
+    caso: "Trecho: 'O contribuinte recolheu o tributo dentro do prazo legal; portanto, não incidiu multa moratória.'",
+    pergunta: "Qual conectivo pode substituir 'portanto' mantendo a relação lógico-semântica de conclusão, e qual conectivo alteraria essa relação?",
+    opcoes: [
+      "Mantêm a conclusão: 'logo', 'por conseguinte', 'assim', 'destarte', 'por isso'. Alteram a relação: 'porquanto' ou 'pois' (quando anteposto ao verbo, indica explicação/causa, não conclusão) ou 'todavia' (oposição).",
+      "'Todavia' e 'contudo' mantêm a conclusão.",
+      "'Embora' e 'conquanto' mantêm a conclusão.",
+      "Nenhum conectivo pode substituir 'portanto' sem erro sintático."
+    ],
+    correta: 0,
+    gatilho: "Conclusivos: logo, portanto, por conseguinte, assim, destarte, então, pois (quando posposto ao verbo, ex.: 'não incidiu, pois, multa').",
+    resolucao: "A posição de 'pois' importa muito em provas: posposto ao verbo é conclusivo; anteposto ao verbo é explicativo/causal.",
+    regra: "Conclusivos: logo, portanto, por conseguinte, assim, destarte. 'Pois' posposto = conclusivo; anteposto = explicativo/causal."
+  }
