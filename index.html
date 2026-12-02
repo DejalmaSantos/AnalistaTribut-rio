@@ -300,6 +300,7 @@
   <script src="materias/administracao-publica.js"></script>
   <script src="materias/financas-publicas.js"></script>
   <script src="materias/fluencia-dados.js"></script>
+  <script src="materias/contabilidade.js"></script>
 
   <script>
     const STORAGE_KEY = "rfb_casos_praticos_v1";
@@ -316,6 +317,7 @@
       if (Array.isArray(window.CASOS_ADMINISTRACAO_PUBLICA)) fontes.push(...window.CASOS_ADMINISTRACAO_PUBLICA);
       if (Array.isArray(window.CASOS_FINANCAS_PUBLICAS)) fontes.push(...window.CASOS_FINANCAS_PUBLICAS);
       if (Array.isArray(window.CASOS_FLUENCIA_DADOS)) fontes.push(...window.CASOS_FLUENCIA_DADOS);
+      if (Array.isArray(window.CASOS_CONTABILIDADE)) fontes.push(...window.CASOS_CONTABILIDADE);
       if (Array.isArray(window.CASOS_TRIBUTARIO)) fontes.push(...window.CASOS_TRIBUTARIO);
       if (Array.isArray(window.CASOS_CONTABILIDADE)) fontes.push(...window.CASOS_CONTABILIDADE);
       return fontes;
