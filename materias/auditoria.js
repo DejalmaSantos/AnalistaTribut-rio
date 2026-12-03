@@ -449,4 +449,166 @@ window.CASOS_AUDITORIA = [
     resolucao: "Além da magnitude (valor), o auditor avalia a natureza qualitativa das distorções (ex.: fraude, descumprimento legal ou reversão de prejuízo em lucro podem ser materiais mesmo em valor pequeno).",
     regra: "Materialidade de execução < Materialidade global; toda distorção não trivial é acumulada e comunicada."
   }
+  ,{
+    id: "aud-26",
+    materia: "Auditoria",
+    topico: "2.2.6. Cotejamento de recebíveis com os registros contábeis de receitas",
+    regraTipo: "Testes de Corte (Cut-off) de Vendas, Reconhecimento de Receita (NBC TG 47) e Circularização de Clientes",
+    caso: "Nos últimos dias de dezembro/X1, uma empresa emite notas fiscais de venda de mercadorias que somente foram expedidas e entregues ao controle dos clientes em janeiro/X2 (sem cláusula de entrega futura/consignação que transferisse controle em X1), contabilizando a receita e o recebível ainda em X1.",
+    pergunta: "Qual distorção o cotejamento entre recebíveis, notas fiscais, documentos de expedição/entrega e registros contábeis de receitas detecta nesse caso, e qual afirmação da administração foi violada?",
+    opcoes: [
+      "Detecta falha de CORTE (cut-off) / antecipação indevida de receita (violação das afirmações de OCORRÊNCIA e CORTE / competência), pois pela NBC TG 47 a receita só deve ser reconhecida quando a obrigação de desempenho é satisfeita pela transferência do controle do bem/serviço ao cliente — superavaliando receitas, lucros e duplicatas a receber de X1.",
+      "Detecta subavaliação das receitas e dos recebíveis do exercício de X1.",
+      "Pela NBC TG 47, a simples emissão da nota fiscal antes da entrega e sem transferência de controle autoriza reconhecer a receita no exercício anterior.",
+      "O teste de corte (cut-off) aplica-se exclusivamente à contagem física de dinheiro em espécie no caixa."
+    ],
+    correta: 0,
+    gatilho: "Cut-off de receitas: testa notas fiscais e comprovantes de entrega perto do fim do ano (dezembro/janeiro) para validar competência e transferência de controle (NBC TG 47).",
+    resolucao: "Em sentido inverso, mercadorias já entregues aos clientes em dezembro/X1 cujo faturamento e baixa de estoque só foram registrados em janeiro/X2 configuram omissão/postergação de receita em X1.",
+    regra: "Cotejamento recebíveis × expedição × receitas testa corte (cut-off), ocorrência e integridade das vendas."
+  },
+  {
+    id: "aud-27",
+    materia: "Auditoria",
+    topico: "2.2.7. Superavaliação na formação dos custos de estoque",
+    regraTipo: "Glosa de Custos Indevidos no Estoque/CMV (Despesas Administrativas, Despesas de Vendas, Desperdícios Anormais e Tributos Recuperáveis)",
+    caso: "Ao auditar a ficha de formação de custos dos estoques de uma indústria, o auditor verifica que foram incorporados ao custo dos produtos em elaboração e acabados: (1) despesas gerais da diretoria administrativa e comissões de vendedores; (2) perdas anormais extraordinárias de matéria-prima por incêndio/vazamento; e (3) ICMS/PIS/COFINS recuperáveis.",
+    pergunta: "Quais são os efeitos contábeis e fiscais da inclusão indevida desses itens na formação dos custos de estoque?",
+    opcoes: [
+      "Todos os três itens são vedados pela NBC TG 16 no custo dos estoques (devendo ser reconhecidos diretamente como despesa do período ou, no caso dos tributos recuperáveis, registrados como crédito fiscal a recuperar no ativo): (a) enquanto os produtos permanecem em estoque final, há SUPERAVALIAÇÃO DO ESTOQUE FINAL (inflando o ativo circulante e distorcendo o CMV); (b) quando os produtos são vendidos, o inclusionamento de tributos recuperáveis no custo ou de custos fictícios superavalia o CMV e reduz indevidamente o lucro tributável.",
+      "Despesas com vendas e comissões de vendedores devem integrar obrigatoriamente o custo de produção dos estoques.",
+      "Perdas anormais extraordinárias de materiais são capitalizadas no estoque final para serem diluídas nos anos seguintes.",
+      "Tributos recuperáveis na aquisição de matéria-prima integram o custo unitário do estoque."
+    ],
+    correta: 0,
+    gatilho: "Não entram no estoque (NBC TG 16): desperdício anormal, armazenagem pós-produção (salvo exceção), despesas administrativas, despesas de vendas e tributos recuperáveis.",
+    resolucao: "O auditor confronta o mapa de rateio de custos com o razão contábil de despesas e os documentos fiscais de entrada para segregar custos de produção válidos de despesas do período e créditos tributários.",
+    regra: "Despesas administrativas/vendas, perdas anormais e tributos recuperáveis não integram o custo dos estoques."
+  },
+  {
+    id: "aud-28",
+    materia: "Auditoria",
+    topico: "2.3.1.2. Classificação e mensuração de propriedades para investimento",
+    regraTipo: "Segregação entre Propriedade para Investimento (NBC TG 28), Imobilizado (NBC TG 27) e Estoque (NBC TG 16) e Mudança de Uso",
+    caso: "Uma empresa possui três imóveis: (1) prédio administrativo onde funciona sua matriz; (2) terrenos mantidos a longo prazo para valorização de capital sem destinação operacional; (3) unidades residenciais construídas especificamente para venda imediata no curso ordinário dos negócios.",
+    pergunta: "Como cada um desses imóveis deve ser classificado no balanço e quando ocorre transferência para ou de Propriedade para Investimento?",
+    opcoes: [
+      "(1) Prédio da matriz (uso próprio na produção/fornecimento/administração) = Ativo Imobilizado (NBC TG 27); (2) Terrenos para valorização de capital a longo prazo (ou imóveis para aluguel) = Propriedade para Investimento no subgrupo Investimentos (NBC TG 28); (3) Unidades construídas para venda no curso ordinário = Estoques no Ativo Circulante (NBC TG 16). A transferência para ou de Propriedade para Investimento só ocorre quando houver efetiva MUDANÇA DE USO comprovada (ex.: início de ocupação pelo proprietário ou início de desenvolvimento com objetivo de venda).",
+      "Imóveis construídos por incorporadora para venda imediata no curso normal dos negócios classificam-se como Propriedade para Investimento.",
+      "A simples intenção subjetiva da diretoria, sem mudança real de uso, basta para transferir um imóvel entre Imobilizado e Propriedade para Investimento.",
+      "Terrenos mantidos para valorização de capital a longo prazo classificam-se no Ativo Intangível."
+    ],
+    correta: 0,
+    gatilho: "Uso próprio = Imobilizado; Aluguel/valorização = Propriedade para Investimento (subgrupo Investimentos); Venda no curso normal = Estoque. Transferência exige efetiva mudança de uso.",
+    resolucao: "Em imóveis de uso misto (parte ocupada pela entidade e parte alugada), se puderem ser vendidos ou arrendados separadamente, contabilizam-se separadamente; caso contrário, só é Propriedade para Investimento se a parcela de uso próprio for insignificante.",
+    regra: "Uso próprio (Imobilizado) | Aluguel/valorização (Prop. Investimento) | Venda habitual (Estoque)."
+  },
+  {
+    id: "aud-29",
+    materia: "Auditoria",
+    topico: "2.3.2.3. Superestimação ou subestimação de depreciação e 2.3.2.4. Superestimação ou subestimação de perdas por desvalorização (Impairment)",
+    regraTipo: "Auditoria de Estimativas Contábeis (NBC TA 540): Vida Útil, Valor Residual, Premissas de Fluxo de Caixa e Taxa de Desconto no Impairment",
+    caso: "Na auditoria do imobilizado, o auditor observa que a administração reduziu abruptamente a vida útil estimada de máquinas sem fundamento técnico (aumentando a despesa de depreciação) ou utilizou premissas irreais de fluxo de caixa e taxa de desconto inadequada no teste de recuperabilidade (impairment).",
+    pergunta: "Quais procedimentos de auditoria (NBC TA 540) são aplicáveis para detectar superestimação ou subestimação de depreciação e de perdas por impairment?",
+    opcoes: [
+      "Revisar criticamente o método, as premissas e os dados usados pela administração nas estimativas contábeis (vida útil econômica, valor residual, taxa de desconto compatível com os riscos do ativo e projeções de fluxo de caixa); realizar recálculo independente da depreciação (conferindo data de início de disponibilidade para uso, baixas e bens totalmente depreciados); inspecionar fisicamente sinais de obsolescência, dano físico ou ociosidade; e comparar premissas internas com evidências externas de mercado e histórico real da entidade.",
+      "Aceitar automaticamente as taxas fiscais de depreciação sem verificar a vida útil econômica real nem revisar o valor residual.",
+      "Permitir que bens já 100% depreciados continuem gerando despesa mensal de depreciação.",
+      "Validar o cálculo do valor em uso mesmo quando os fluxos de caixa futuros não foram trazidos a valor presente."
+    ],
+    correta: 0,
+    gatilho: "Auditoria de depreciação e impairment (NBC TA 540): revisar premissas (vida útil, valor residual, taxa de desconto), recalcular, inspecionar estado físico/obsolescência e checar bens 100% depreciados.",
+    resolucao: "Lembre que, uma vez que a depreciação acumulada atinja o valor depreciável (Custo - Valor Residual), o bem para de ser depreciado mesmo que continue em operação.",
+    regra: "Audite premissas de vida útil, residual e taxa de desconto; recalcule e inspecione estado físico/obsolescência."
+  },
+  {
+    id: "aud-30",
+    materia: "Auditoria",
+    topico: "2.4.1. Falta de registro contábil dos passivos de curto prazo e 2.4.2. Passivos fictícios",
+    regraTipo: "Procedimentos Específicos para Passivos Omitidos vs. Passivos Fictícios",
+    caso: "Um auditor planeja testes distintos para duas contas do passivo: em Fornecedores, suspeita que faturas recebidas perto do encerramento não foram contabilizadas (subavaliação); em Empréstimos de Terceiros, suspeita da existência de contrato simulado sem ingresso real de recursos (superavaliação / passivo fictício).",
+    pergunta: "Quais procedimentos de auditoria são específicos para detectar (1) falta de registro de passivos de curto prazo e (2) passivos fictícios?",
+    opcoes: [
+      "(1) Para falta de registro de passivos (subavaliação/integridade): examinar PAGAMENTOS SUBSEQUENTES realizados após a data do balanço (verificando se referem-se a obrigações já existentes até 31/12), inspecionar notas fiscais/faturas recebidas e não contabilizadas perto do corte, circularizar fornecedores habituais (inclusive com saldo zero) e revisar atas/contratos/processos jurídicos. (2) Para passivos fictícios (superavaliação/existência): partir do RAZÃO DE PASSIVOS para documentação contratual original, comprovação do ingresso financeiro efetivo dos recursos na conta bancária da empresa (TED/DOC/extrato), capacidade financeira do suposto credor e confirmação externa independente.",
+      "Para detectar passivos omitidos, basta conferir a soma matemática do razão de fornecedores já contabilizados.",
+      "Passivos fictícios aumentam o índice de liquidez corrente e superavaliam o patrimônio líquido.",
+      "Circularizar fornecedores com saldo zero no balanço é procedimento inútil e proibido pela norma de auditoria."
+    ],
+    correta: 0,
+    gatilho: "Omissão de passivos -> Pagamentos subsequentes + NF/faturas não lançadas + circularizar fornecedores (inclusive saldo zero). Passivo fictício -> Razão -> Contrato + comprovante bancário de ingresso efetivo do dinheiro.",
+    resolucao: "Circularizar fornecedores habituais com saldo contábil zero é uma técnica clássica justamente para descobrir passivos omitidos!",
+    regra: "Omissão de passivo = pagamentos subsequentes e circularização (inclusive saldo zero); Passivo fictício = exigir prova do ingresso financeiro."
+  },
+  {
+    id: "aud-31",
+    materia: "Auditoria",
+    topico: "2.5.3. Contabilização indevida de subvenções governamentais em reserva de incentivos fiscais",
+    regraTipo: "Auditoria de Subvenções Governamentais (NBC TG 07 e Art. 195-A da Lei 6.404/76): Trânsito pelo Resultado, Cumprimento de Condições e Restrição de Distribuição",
+    caso: "Ao auditar a Reserva de Incentivos Fiscais no Patrimônio Líquido, o auditor detecta que a empresa: (1) creditou o benefício diretamente no PL sem transitar pelo resultado; (2) constituiu a reserva mesmo tendo encerrado o exercício com prejuízo líquido; ou (3) utilizou o saldo da reserva de incentivos fiscais para distribuir dividendos aos acionistas.",
+    pergunta: "Qual é a irregularidade contábil e fiscal em cada uma dessas três situações?",
+    opcoes: [
+      "(1) Pela NBC TG 07, a subvenção governamental não pode ser creditada diretamente no PL — deve ser reconhecida no RESULTADO (confrontada com as despesas/custos que pretende compensar) e somente depois destinada do lucro líquido para a Reserva de Incentivos Fiscais (Art. 195-A da Lei 6.404/76); (2) Como é reserva de lucros, não pode ser constituída quando não houver lucro líquido suficiente após absorção de prejuízos; (3) O saldo da Reserva de Incentivos Fiscais não pode ser distribuído como dividendo (só pode ser utilizado para absorver prejuízos após exauridas as demais reservas de lucros, exceto a legal, ou incorporado ao capital social, sob pena de tributação).",
+      "Subvenções governamentais devem ser contabilizadas diretamente na Reserva de Incentivos Fiscais sem jamais transitar pela DRE.",
+      "A Reserva de Incentivos Fiscais pode ser constituída mesmo quando a empresa apura prejuízo líquido no exercício.",
+      "Os valores registrados na Reserva de Incentivos Fiscais podem ser distribuídos livremente em dinheiro aos sócios sem qualquer restrição."
+    ],
+    correta: 0,
+    gatilho: "Subvenção (NBC TG 07 + Art. 195-A): 1) Transita pela DRE; 2) Exige lucro líquido para destinar à Reserva de Incentivos Fiscais; 3) Não pode ser distribuída como dividendo (só absorve prejuízo ou aumenta capital).",
+    resolucao: "Lembre também que a subvenção só deve ser reconhecida quando houver razoável segurança de que a entidade cumprirá todas as condições estabelecidas e receberá a subvenção.",
+    regra: "Subvenção passa pela DRE -> Reserva de Incentivos Fiscais (só com lucro e vedada distribuição como dividendo)."
+  },
+  {
+    id: "aud-32",
+    materia: "Auditoria",
+    topico: "2.7.1. Distribuição de lucros ou dividendos in natura por valor superior ao de mercado e 2.7.2. Em contrapartida à liquidação de obrigações",
+    regraTipo: "Auditoria de Transações com Partes Relacionadas (NBC TA 550) e Detecção de Distribuição Disfarçada de Lucros (DDL)",
+    caso: "Uma empresa entrega imóvel ou equipamento ao sócio a título de pagamento de dividendos atribuindo-lhe valor contábil muito inferior ao seu valor justo de mercado (ou recebe bem do sócio para quitar mútuo/obrigação superavaliando o bem entregue pelo sócio), ou liquida dívidas pessoais do sócio usando recursos da sociedade.",
+    pergunta: "Como o auditor identifica e avalia essas operações sob a NBC TA 550 (Partes Relacionadas) e a legislação fiscal (DDL)?",
+    opcoes: [
+      "O auditor inspeciona contratos, escrituras, atas societárias, laudos de avaliação independente e movimentações das contas correntes de sócios/partes relacionadas (NBC TA 550): na entrega de bem in natura ao sócio por valor contábil inferior ao de mercado (beneficiando o sócio com a mais-valia não tributada na PJ) ou na aceitação de bem do sócio superavaliado para liquidar obrigações, há transferência disfarçada de patrimônio/lucros fora das condições comutativas de mercado, exigindo apuração da diferença entre o valor de mercado e o valor atribuído na operação para ajuste contábil/fiscal.",
+      "Na entrega de bens da empresa aos sócios como dividendo in natura, a diferença entre o valor de mercado e o valor contábil histórico não possui qualquer relevância contábil ou fiscal.",
+      "A quitação de despesas e dívidas particulares dos sócios pela pessoa jurídica classifica-se regularmente como custo operacional dedutível.",
+      "Transações com partes relacionadas dispensam divulgação em notas explicativas e revisão de valores de mercado."
+    ],
+    correta: 0,
+    gatilho: "Auditoria DDL / Partes Relacionadas (NBC TA 550): confrontar valor atribuído na operação com valor de mercado/laudo; verificar se há lucro apurado real e se houve quitação indevida de dívida pessoal do sócio.",
+    resolucao: "Lembre que, pelo Art. 10 da Lei 9.249/95, os lucros ou dividendos pagos ou entregues por meio de bens e direitos devem ser avaliados pelo valor contábil ou de mercado, observadas as condições legais específicas e a vedação à dissimulação/DDL.",
+    regra: "Compare operação com sócio ao valor de mercado e verifique lastro em lucros reais e contas de partes relacionadas."
+  },
+  {
+    id: "aud-33",
+    materia: "Auditoria",
+    topico: "2.8. Auditoria em operações de importação",
+    regraTipo: "Conferência Documental Aduaneira/Cambial (DI/DUIMP, Commercial Invoice, B/L, Contrato de Câmbio), Valoração Aduaneira e Custo de Importação",
+    caso: "Ao auditar importações de mercadorias para revenda, o auditor verifica: (1) se frete internacional, seguro internacional e Imposto de Importação (II — não recuperável) foram incluídos no estoque; (2) se IPI, ICMS e PIS/COFINS-Importação recuperáveis foram excluídos do estoque; (3) se a variação cambial do fornecedor estrangeiro ocorrida entre o desembaraço aduaneiro e o pagamento do câmbio foi lançada no resultado financeiro.",
+    pergunta: "Esse tratamento contábil adotado pela empresa auditada está correto conforme a NBC TG 16 e a NBC TG 02?",
+    opcoes: [
+      "SIM — está inteiramente correto: integram o custo do estoque importado o valor aduaneiro (mercadoria + frete e seguro internacionais até o porto/aeroporto de destino), os tributos NÃO recuperáveis (como o Imposto de Importação — II) e despesas aduaneiras até o local/condição atual; são excluídos do custo do estoque os tributos recuperáveis (IPI, ICMS, PIS/COFINS-Importação quando creditáveis); e a variação cambial ocorrida APÓS o reconhecimento inicial/desembaraço sobre a obrigação em moeda estrangeira é reconhecida no RESULTADO FINANCEIRO (receita ou despesa financeira), sem alterar o custo histórico do estoque.",
+      "NÃO — o Imposto de Importação (II) deve ser excluído do custo do estoque, enquanto o ICMS recuperável deve ser somado ao estoque.",
+      "NÃO — toda variação cambial ocorrida até a quitação final do contrato de câmbio meses depois deve retroagir para alterar o custo unitário do estoque.",
+      "NÃO — frete e seguro internacionais são despesas administrativas gerais que nunca integram o custo das mercadorias importadas."
+    ],
+    correta: 0,
+    gatilho: "Custo Importação: Valor aduaneiro (mercadoria + frete/seguro internacionais) + Imposto de Importação (não recuperável) + despesas desembaraço. Exclui tributos recuperáveis. Variação cambial pós-desembaraço = Resultado Financeiro!",
+    resolucao: "O auditor deve ainda confrontar o valor pago no contrato de câmbio com o valor declarado na DI/DUIMP e na fatura comercial para detectar subfaturamento, superfaturamento ou interposição fraudulenta.",
+    regra: "Importação: II entra no estoque; tributos recuperáveis ficam fora; variação cambial posterior vai ao Resultado Financeiro."
+  },
+  {
+    id: "aud-34",
+    materia: "Auditoria",
+    topico: "3. Sigilo das operações de instituições financeiras (LC nº 105/2001)",
+    regraTipo: "Hipóteses de Quebra de Sigilo Bancário (Art. 1º, § 4º), Dever de Comunicação de Operações Suspeitas (COAF / Lavagem de Dinheiro) e Responsabilidade Penal por Quebra Ilegal",
+    caso: "Analise a LC nº 105/2001 quanto: (1) ao dever das instituições financeiras de conservar sigilo em suas operações ativas e passivas e serviços prestados; (2) à comunicação de indícios de ilícitos penais/lavagem de dinheiro às autoridades competentes; (3) à penalidade pela quebra de sigilo fora das hipóteses autorizadas na lei.",
+    pergunta: "Segundo a LC nº 105/2001, a comunicação feita pelas instituições financeiras às autoridades competentes da prática de ilícitos penais ou administrativos (incluindo fornecimento de informações sobre operações que envolvam recursos provenientes de qualquer prática criminosa) constitui violação do dever de sigilo?",
+    opcoes: [
+      "NÃO — pelo Art. 1º, § 3º, inciso IV da LC nº 105/2001, NÃO constitui violação do dever de sigilo a comunicação, às autoridades competentes, da prática de ilícitos penais ou administrativos, abrangendo o fornecimento de informações sobre operações que envolvam recursos provenientes de qualquer prática criminosa. Já a quebra de sigilo fora das hipóteses autorizadas nesta Lei Complementar constitui CRIME e sujeita os responsáveis à pena de reclusão, de 1 a 4 anos, e multa (Art. 10 da LC 105/2001), sem prejuízo de outras sanções cabíveis.",
+      "SIM — qualquer comunicação de operação suspeita de lavagem de dinheiro ao COAF ou às autoridades competentes viola o sigilo bancário previsto na LC nº 105/2001.",
+      "A quebra de sigilo bancário fora das hipóteses legais da LC nº 105/2001 configura mera infração administrativa disciplinar sem tipificação penal.",
+      "As administradoras de cartões de crédito, empresas de factoring e bolsas de valores não estão sujeitas às regras de sigilo da LC nº 105/2001."
+    ],
+    correta: 0,
+    gatilho: "LC 105/2001: comunicar operação criminosa/ilícita (Art. 1º, § 3º, IV) = NÃO viola sigilo. Quebrar sigilo fora das hipóteses da LC 105/2001 = CRIME (reclusão de 1 a 4 anos + multa, Art. 10). Abrange bancos, cartões de crédito, factoring, bolsas, seguradoras etc.",
+    resolucao: "Lembre também que, pelo Art. 1º, § 4º da LC 105/2001, a quebra de sigilo poderá ser decretada pelo Poder Judiciário quando necessária para apuração de ocorrência de qualquer ilícito, em qualquer fase do inquérito ou do processo judicial.",
+    regra: "LC 105/2001: comunicação de ilícito não viola sigilo; quebra ilegal é crime (1 a 4 anos de reclusão + multa)."
+  }
 ];
