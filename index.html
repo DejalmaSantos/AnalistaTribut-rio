@@ -305,6 +305,7 @@
   <script src="materias/tributario.js"></script>
   <script src="materias/previdenciario.js"></script>
   <script src="materias/legislacao-tributaria.js"></script>
+  <script src="materias/comercio-internacional.js"></script>
 
   <script>
     const STORAGE_KEY = "rfb_casos_praticos_v1";
@@ -326,6 +327,7 @@
       if (Array.isArray(window.CASOS_DIREITO_TRIBUTARIO)) fontes.push(...window.CASOS_DIREITO_TRIBUTARIO);
       if (Array.isArray(window.CASOS_DIREITO_PREVIDENCIARIO)) fontes.push(...window.CASOS_DIREITO_PREVIDENCIARIO);
       if (Array.isArray(window.CASOS_LEGISLACAO_TRIBUTARIA)) fontes.push(...window.CASOS_LEGISLACAO_TRIBUTARIA);
+      if (Array.isArray(window.CASOS_COMERCIO_INTERNACIONAL)) fontes.push(...window.CASOS_COMERCIO_INTERNACIONAL);
       return fontes;
     }
 
