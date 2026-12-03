@@ -449,4 +449,202 @@ window.CASOS_CONTABILIDADE = [
     resolucao: "Lembre que créditos da sociedade com diretores, acionistas ou empresas coligadas/controladas que NÃO constituírem negócios usuais na exploração do objeto da companhia vão para o Ativo Realizável a Longo Prazo, independentemente do prazo de vencimento (Art. 179, II da Lei 6.404/76).",
     regra: "Ciclo > 12m define Circulante. ANC = R-I-I-I (RLP, Investimentos, Imobilizado, Intangível); negócios não usuais com partes relacionadas = RLP."
   }
+  ,{
+    id: "cont-26",
+    materia: "Contabilidade Geral e Avançada",
+    topico: "1.4. Ativos: conceitos, estrutura, classificações, contas, processos de avaliação, registros contábeis e evidenciações",
+    regraTipo: "Disponibilidades (Equivalentes de Caixa), Contas a Receber e PECLD (Perdas Estimadas com Créditos de Liquidação Duvidosa)",
+    caso: "No encerramento do exercício, uma companhia possui saldo bruto de Duplicatas a Receber de R$ 500.000, saldo anterior não utilizado de PECLD de R$ 8.000 e estima nova perda esperada de R$ 22.000 para o próximo exercício; além disso, detém aplicação financeira de resgate imediato em 30 dias com risco insignificante de mudança de valor.",
+    pergunta: "Como se classificam equivalentes de caixa na DFC/BP e qual o valor da despesa líquida de PECLD a ser reconhecida no resultado pelo método da complementação vs. reversão/constituição?",
+    opcoes: [
+      "Equivalentes de caixa são aplicações financeiras de curto prazo (em regra vencimento ≤ 3 meses da data de aquisição), de alta liquidez, prontamente conversíveis em montante conhecido de caixa e sujeitas a insignificante risco de mudança de valor. Quanto à PECLD (conta retificadora do Ativo Circulante): se havia saldo credor anterior não baixado de R$ 8.000 e o novo saldo estimado é R$ 22.000, o impacto líquido no resultado do período é uma despesa de R$ 14.000 (seja complementando R$ 14.000 diretamente, seja revertendo R$ 8.000 a crédito de resultado e constituindo R$ 22.000 a débito de despesa).",
+      "A PECLD é classificada no Passivo Circulante como provisão trabalhista/cível nos termos da NBC TG 25.",
+      "Ações ordinárias de alta volatilidade negociadas em bolsa classificam-se como equivalentes de caixa.",
+      "Na complementação da PECLD, o saldo final no balanço será R$ 30.000 (R$ 22.000 + R$ 8.000)."
+    ],
+    correta: 0,
+    gatilho: "Equivalente de caixa = vencimento ≤ 3 meses da contratação + liquidez imediata + risco insignificante. PECLD = retificadora do Ativo (ajuste líquido = saldo novo - saldo anterior remanescente).",
+    resolucao: "Quando um crédito incobrável é definitivamente baixado contra a PECLD (D - PECLD / C - Duplicatas a Receber), trata-se de fato permutativo dentro do próprio Ativo Circulante (reduz conta retificadora e reduz ativo bruto), sem afetar o resultado naquele momento.",
+    regra: "PECLD é conta retificadora do Ativo; baixa contra PECLD é fato permutativo; equivalente de caixa ≤ 3 meses da aquisição."
+  },
+  {
+    id: "cont-27",
+    materia: "Contabilidade Geral e Avançada",
+    topico: "1.5. Passivos: conceitos, estrutura, classificações, contas, processos de avaliação, registros contábeis e evidenciações",
+    regraTipo: "Passivo Exigível vs. Provisões vs. Passivos Contingentes, Ordem de Exigibilidade e Reclassificação de Longo para Curto Prazo",
+    caso: "Em 31/12/X1, uma empresa possui: (1) empréstimo bancário de R$ 360.000 pagável em 36 parcelas mensais iguais de R$ 10.000 a partir de janeiro/X2; (2) férias proporcionais + 1/3 já adquiridas pelos empregados (obrigação presente líquida e certa quanto à existência, ainda que sujeita a cálculo); (3) ação judicial com saída provável e valor incerto.",
+    pergunta: "Como se classificam no Balanço Patrimonial de 31/12/X1 os itens (1), (2) e (3)?",
+    opcoes: [
+      "(1) Empréstimo bancário: R$ 120.000 (12 parcelas de X2) no Passivo Circulante e R$ 240.000 (24 parcelas de X3 e X4) no Passivo Não Circulante; (2) Férias + 1/3 a pagar: obrigação presente de existência certa (apropriada mensalmente pela competência) = Passivo Circulante ('Salários e Encargos a Pagar', não provisão da NBC TG 25); (3) Ação judicial com saída provável e prazo/valor incertos = Provisão (NBC TG 25) no Passivo Circulante ou Não Circulante conforme previsão de desembolso.",
+      "Todo o empréstimo de R$ 360.000 permanece integralmente no Passivo Não Circulante até o pagamento da última parcela em X4.",
+      "Férias e 13º salário a pagar são passivos contingentes apenas divulgados em notas explicativas.",
+      "No Balanço Patrimonial brasileiro, os passivos são dispostos em ordem decrescente de prazo de vencimento (do mais longo para o mais curto)."
+    ],
+    correta: 0,
+    gatilho: "Passivo Circulante = vencimento até o término do exercício seguinte (ou ciclo operacional > 12m). Parcelas dos próximos 12 meses = PC; restantes = PNC. Férias/13º = obrigação certa (PC), não provisão contingente.",
+    resolucao: "Pela Lei 6.404/76, no Ativo as contas são dispostas em ordem decrescente de grau de liquidez; no Passivo, em ordem decrescente de grau de exigibilidade (do curto prazo para o longo prazo).",
+    regra: "Segregue parcelas ≤ 12m (PC) e > 12m (PNC); férias/13º são passivos certos (PC); ordem do Passivo = exigibilidade."
+  },
+  {
+    id: "cont-28",
+    materia: "Contabilidade Geral e Avançada",
+    topico: "8. Tratamento das Participações Societárias e 9. Combinação de negócios (NBC TG 18, ITG 09, NBC TG 15 e NBC TG 36)",
+    regraTipo: "Desdobramento do Custo de Aquisição no Balanço Individual (Valor Patrimonial, Mais-Valia de Ativos Líquidos e Goodwill) e Amortização da Mais-Valia",
+    caso: "A Empresa Alfa adquire 100% da Empresa Beta por R$ 1.500.000. Na data da aquisição, o PL contábil de Beta é R$ 1.000.000 e o valor justo de um terreno e de uma máquina depreciável (vida útil remanescente de 5 anos) supera seus valores contábeis em R$ 200.000 (terreno) e R$ 100.000 (máquina).",
+    pergunta: "Como se decompõe o preço pago de R$ 1.500.000 no balanço individual de Alfa (ITG 09) e qual o impacto anual nos resultados futuros da mais-valia da máquina vs. terreno e goodwill?",
+    opcoes: [
+      "Decomposição (100%): (1) Valor Patrimonial Contábil = R$ 1.000.000; (2) Mais-valia de ativos líquidos (VJ - Contábil) = R$ 300.000 (sendo R$ 200.000 terreno + R$ 100.000 máquina); (3) Ágio por expectativa de rentabilidade futura (Goodwill) = R$ 1.500.000 - R$ 1.300.000 = R$ 200.000. Nos exercícios seguintes: a mais-valia da máquina depreciável (R$ 100.000) é REALIZADA/AMORTIZADA em 5 anos (R$ 20.000/ano contra o resultado de equivalência patrimonial); a mais-valia do terreno (R$ 200.000) só é baixada quando o terreno for vendido/baixado; e o goodwill (R$ 200.000) NÃO é amortizado, sujeitando-se apenas ao teste anual de impairment.",
+      "Tanto a mais-valia da máquina quanto a do terreno e o goodwill são amortizados linearmente em 5 anos no resultado de Alfa.",
+      "O goodwill apurado no caso é de R$ 500.000 (R$ 1.500.000 - R$ 1.000.000), ignorando-se o valor justo dos ativos líquidos.",
+      "No balanço consolidado, o goodwill permanece dentro do subgrupo Investimentos."
+    ],
+    correta: 0,
+    gatilho: "Preço pago = PL Contábil + Mais-valia (VJ - Contábil) + Goodwill. Mais-valia de bem depreciável realiza-se conforme depreciação do bem; terreno realiza-se na venda; Goodwill = só impairment.",
+    resolucao: "Esse desdobramento em três componentes (PL contábil + Mais-valia + Goodwill) é exatamente o núcleo da ITG 09 (R2) e da NBC TG 15 (R4).",
+    regra: "Preço = PL Contábil + Mais-valia + Goodwill. Mais-valia depreciável realiza-se no prazo do bem; Goodwill não amortiza."
+  },
+  {
+    id: "cont-29",
+    materia: "Contabilidade Geral e Avançada",
+    topico: "11. Depreciação, amortização e exaustão (NBC TG 27)",
+    regraTipo: "Cálculo pelos Métodos Linear, Soma dos Dígitos dos Anos (Crescente e Decrescente) e Unidades Produzidas",
+    caso: "Um equipamento com valor depreciável de R$ 150.000 (custo R$ 165.000 e valor residual R$ 15.000) tem vida útil estimada de 5 anos.",
+    pergunta: "Qual é a despesa de depreciação no 1º ano e no 2º ano pelo método da Soma dos Dígitos dos Anos (quotas decrescentes)?",
+    opcoes: [
+      "Soma dos dígitos para 5 anos = 1 + 2 + 3 + 4 + 5 = 15. Pelo método das quotas DECRESCENTES: 1º ano = (5/15) × R$ 150.000 = R$ 50.000; 2º ano = (4/15) × R$ 150.000 = R$ 40.000 (seguidos de R$ 30.000 no 3º, R$ 20.000 no 4º e R$ 10.000 no 5º ano).",
+      "1º ano = R$ 10.000 e 2º ano = R$ 20.000, pois nas quotas decrescentes a fração inicial é 1/15.",
+      "1º ano = R$ 55.000 (5/15 × R$ 165.000), pois o valor residual não é deduzido nesse método.",
+      "1º ano = R$ 30.000 e 2º ano = R$ 30.000."
+    ],
+    correta: 0,
+    gatilho: "Soma dos dígitos = n(n+1)/2 (para n=5 -> 15). Decrescente = 5/15, 4/15, 3/15, 2/15, 1/15 sempre sobre o VALOR DEPRECIÁVEL (Custo - Residual).",
+    resolucao: "Lembre que o método de depreciação escolhido deve refletir o padrão em que se espera que os benefícios econômicos futuros do ativo sejam consumidos pela entidade (NBC TG 27, item 60).",
+    regra: "Soma dos dígitos = n(n+1)/2; aplique sempre sobre (Custo - Valor Residual)."
+  },
+  {
+    id: "cont-30",
+    materia: "Contabilidade Geral e Avançada",
+    topico: "18. Operações com mercadorias e apuração do custo (NBC TG 16)",
+    regraTipo: "Controle Permanente de Estoques (PEPS / FIFO vs. Média Ponderada Móvel), Devoluções e Abatimentos sobre Compras e Vendas",
+    caso: "Em ambiente de preços crescentes (inflação), uma empresa compara a avaliação de estoques pelo PEPS (Primeiro que Entra, Primeiro que Sai) versus Média Ponderada Móvel, além de registrar devoluções de vendas e abatimentos concedidos.",
+    pergunta: "Em cenário de preços continuamente crescentes, qual método (PEPS ou Média Ponderada Móvel) resulta em MAIOR Estoque Final, MENOR CMV e MAIOR Lucro Bruto, e como são classificadas devoluções de vendas e abatimentos na DRE?",
+    opcoes: [
+      "Com preços crescentes, o PEPS baixa primeiro as unidades mais antigas e mais baratas para o CMV e mantém no Estoque Final as compras mais recentes e mais caras — resultando em MAIOR Estoque Final, MENOR CMV e MAIOR Lucro Bruto (e maior lucro tributável) em comparação com a Média Ponderada Móvel. Devoluções de vendas (vendas canceladas) e abatimentos sobre vendas são DEDUÇÕES DA RECEITA BRUTA na DRE (enquanto devoluções de compras e abatimentos obtidos reduzem o valor das compras líquidas).",
+      "Com preços crescentes, o PEPS gera maior CMV e menor estoque final do que a Média Ponderada Móvel.",
+      "Abatimentos concedidos sobre vendas classificam-se como despesas financeiras após o lucro bruto.",
+      "A devolução de vendas não afeta a Receita Líquida nem o retorno das mercadorias ao estoque."
+    ],
+    correta: 0,
+    gatilho: "Preços subindo: PEPS -> CMV menor (sai o mais velho/barato) -> Estoque Final maior -> Lucro maior. Devoluções e abatimentos de vendas = dedução da Receita Bruta.",
+    resolucao: "Diferença prática entre desconto incondicional (comercial) e abatimento: o desconto comercial é concedido no ato da venda (na própria nota fiscal); o abatimento é concedido posteriormente (ex.: por defeito, avaria ou atraso) para evitar a devolução da mercadoria.",
+    regra: "Preços crescentes: PEPS -> menor CMV, maior Estoque Final, maior Lucro. Devoluções/abatimentos = dedução da Receita Bruta."
+  },
+  {
+    id: "cont-31",
+    materia: "Contabilidade Geral e Avançada",
+    topico: "22. Apuração do Resultado, Participações Estatutárias (Art. 190 da Lei 6.404/76) e Dividendos",
+    regraTipo: "Ordem Sucessiva de Cálculo das Participações Estatutárias (Debêntures, Empregados, Administradores, Partes Beneficiárias e Fundos) — Mnemônico D-E-A-P-F",
+    caso: "Uma companhia apura Lucro Antes do IR/CSLL (LAIR) de R$ 1.000.000, possui prejuízos acumulados contábeis de R$ 100.000, provisão para IR/CSLL de R$ 200.000 e estatuto prevendo participação de 10% para empregados e 10% para administradores.",
+    pergunta: "Qual é a ordem sucessiva obrigatória para calcular as participações estatutárias sobre o lucro (Art. 190 da Lei 6.404/76) e qual o valor das participações de empregados e administradores no exemplo?",
+    opcoes: [
+      "Deduzem-se primeiro os prejuízos acumulados (R$ 100.000) e a provisão para IR/CSLL (R$ 200.000), restando base inicial de R$ 700.000. A ordem sucessiva (sobre o saldo remanescente após cada dedução anterior) é D-E-A-P-F: (1) Debêntures; (2) Empregados = 10% × 700.000 = R$ 70.000 (sobram R$ 630.000); (3) Administradores = 10% × 630.000 = R$ 63.000 (sobram R$ 567.000); (4) Partes beneficiárias; (5) Contribuições para instituições/fundos de assistência ou previdência de empregados. O Lucro Líquido do exercício será R$ 567.000.",
+      "As participações de empregados e administradores são calculadas ambas sobre R$ 1.000.000 (antes de abater prejuízos acumulados e IR/CSLL).",
+      "As participações de empregados e administradores têm a mesma base de cálculo simultânea de R$ 700.000 (R$ 70.000 cada).",
+      "Na ordem do Art. 190, os administradores recebem antes dos empregados e antes dos debenturistas."
+    ],
+    correta: 0,
+    gatilho: "Base = LAIR - Prejuízos Acumulados - IR/CSLL. Ordem sucessiva (uma reduz a base da seguinte): D-E-A-P-F (Debêntures -> Empregados -> Administradores -> Partes Beneficiárias -> Fundos).",
+    resolucao: "Lembre também que, pelo Art. 152, § 1º da Lei 6.404/76, os administradores somente farão jus à participação nos lucros nos exercícios em que for atribuído aos acionistas o dividendo obrigatório.",
+    regra: "Abata prejuízo acumulado e IR/CSLL; calcule participações sucessivamente na ordem D-E-A-P-F."
+  },
+  {
+    id: "cont-32",
+    materia: "Contabilidade Geral e Avançada",
+    topico: "25.2. Demonstração do Resultado do Exercício (DRE) e 25.1. Balanço Patrimonial",
+    regraTipo: "Estrutura da DRE (Lei 6.404/76 e NBC TG 26): Receita Bruta -> Receita Líquida -> Lucro Bruto -> Resultado Antes das Receitas/Despesas Financeiras -> LAIR -> Lucro Líquido",
+    caso: "Ao estruturar a DRE conforme a Lei 6.404/76 e a NBC TG 26, o contador classifica: tributos incidentes sobre vendas (ICMS/IBS/CBS/ISS/PIS/COFINS), despesas com vendas, despesas administrativas, resultado de equivalência patrimonial (MEP), receitas/despesas financeiras e resultados de operações descontinuadas.",
+    pergunta: "Onde são classificados na DRE: (1) tributos incidentes sobre vendas; (2) resultado positivo ou negativo de equivalência patrimonial (MEP); e (3) resultado líquido de operações descontinuadas?",
+    opcoes: [
+      "(1) Tributos incidentes sobre vendas = deduções da Receita Bruta (para chegar à Receita Líquida de Vendas); (2) Resultado de equivalência patrimonial = item operacional integrante do Resultado Antes das Receitas e Despesas Financeiras (EBIT), não sendo receita/despesa financeira; (3) Operações descontinuadas (NBC TG 31) = apresentadas em valor líquido dos tributos em linha separada APÓS o resultado líquido das operações continuadas e antes do Lucro Líquido total do período.",
+      "O resultado de equivalência patrimonial classifica-se no grupo de Receitas/Despesas Financeiras.",
+      "Os tributos incidentes sobre vendas são deduzidos somente após a apuração do Lucro Bruto, junto com despesas administrativas.",
+      "As operações descontinuadas são somadas diretamente dentro da Receita Bruta de Vendas sem destaque na DRE."
+    ],
+    correta: 0,
+    gatilho: "DRE: Receita Bruta - (Devoluções, Abatimentos, Descontos Incondicionais, Tributos s/ Vendas) = Receita Líquida - CMV = Lucro Bruto +/- Despesas/Receitas Operacionais (inclui MEP) = Resultado antes do Financeiro +/- Financeiro = LAIR - IR/CSLL = Lucro Operações Continuadas +/- Operações Descontinuadas = Lucro Líquido.",
+    resolucao: "Pela NBC TG 26, a entidade apresenta a análise das despesas na DRE por natureza (depreciação, compras, benefícios a empregados etc.) ou por função (CMV, vendas, administrativas — exigindo divulgação da natureza em notas explicativas).",
+    regra: "Tributos s/ vendas deduzem Receita Bruta; MEP é operacional (antes do financeiro); Operações Descontinuadas vêm após continuadas."
+  },
+  {
+    id: "cont-33",
+    materia: "Contabilidade Geral e Avançada",
+    topico: "25.5. Demonstração do Fluxo de Caixa (DFC — NBC TG 03)",
+    regraTipo: "Cálculo do Fluxo de Caixa das Atividades Operacionais pelo Método Indireto (Ajustes no Lucro Líquido e Variações no Capital de Giro)",
+    caso: "Uma empresa apurou Lucro Líquido de R$ 200.000, contendo despesa de depreciação de R$ 30.000 e ganho na venda de imobilizado de R$ 10.000. No período, Duplicatas a Receber aumentou em R$ 25.000, Estoques diminuiu em R$ 15.000 e Fornecedores aumentou em R$ 20.000.",
+    pergunta: "Qual é o Fluxo de Caixa das Atividades Operacionais apurado pelo Método Indireto?",
+    opcoes: [
+      "Lucro Líquido (R$ 200.000) + Depreciação (R$ 30.000 — despesa sem saída de caixa) - Ganho na venda de imobilizado (R$ 10.000 — pertence ao fluxo de investimento) - Aumento de Clientes (R$ 25.000 — variação de ativo operacional com sinal invertido) + Redução de Estoques (R$ 15.000) + Aumento de Fornecedores (R$ 20.000 — variação de passivo operacional com mesmo sinal) = R$ 230.000.",
+      "R$ 210.000, pois o aumento de Clientes soma-se ao lucro líquido e o ganho na venda de imobilizado também se soma.",
+      "R$ 190.000, pois a depreciação deve ser subtraída do lucro líquido na apuração do fluxo operacional.",
+      "R$ 250.000, pois o ganho na venda de imobilizado permanece no fluxo operacional."
+    ],
+    correta: 0,
+    gatilho: "Método Indireto DFC: Lucro Líquido + Despesas sem caixa (depreciação/amortização/provisão) - Receitas sem caixa (MEP positivo) - Ganho venda imobilizado (+ Perda venda imobilizado) - ΔAtivo Operacional + ΔPassivo Operacional.",
+    resolucao: "Regra infalível do capital de giro no método indireto: aumento de Ativo Operacional = menos caixa (subtrai); aumento de Passivo Operacional = mais caixa (soma).",
+    regra: "DFC Indireto: soma depreciação, subtrai ganho de imobilizado; ΔAtivo Operacional inverte sinal, ΔPassivo Operacional mantém sinal."
+  },
+  {
+    id: "cont-34",
+    materia: "Contabilidade Geral e Avançada",
+    topico: "25.6. Demonstração do Valor Adicionado (DVA — NBC TG 09)",
+    regraTipo: "Cálculo do Valor Adicionado Gerado (Receitas - Insumos Adquiridos de Terceiros - Depreciação/Amortização/Exaustão + Valor Adicionado Recebido em Transferência)",
+    caso: "Uma empresa apresenta: Receita Bruta de Vendas (com tributos incluídos) = R$ 1.000.000; PECLD (constituição líquida) = R$ 20.000; Custo das Mercadorias Vendidas (já líquido de tributos recuperáveis, mas para a DVA considera-se o valor bruto dos insumos adquiridos de terceiros de R$ 440.000); Energia elétrica/serviços de terceiros = R$ 60.000; Depreciação = R$ 50.000; Resultado de Equivalência Patrimonial positivo = R$ 30.000 e Receitas Financeiras = R$ 10.000.",
+    pergunta: "Qual é o Valor Adicionado Total a Distribuir na DVA?",
+    opcoes: [
+      "Receitas (R$ 1.000.000 - R$ 20.000 de PECLD = R$ 980.000) - Insumos adquiridos de terceiros (R$ 440.000 + R$ 60.000 = R$ 500.000) = Valor Adicionado Bruto de R$ 480.000 - Retenções/Depreciação (R$ 50.000) = Valor Adicionado Líquido Produzido de R$ 430.000 + Valor Adicionado Recebido em Transferência (MEP R$ 30.000 + Receitas Financeiras R$ 10.000 = R$ 40.000) = Valor Adicionado Total a Distribuir de R$ 470.000.",
+      "R$ 430.000, pois o resultado de equivalência patrimonial e as receitas financeiras não integram o Valor Adicionado Total a Distribuir.",
+      "R$ 520.000, pois a depreciação e a PECLD são somadas positivamente para ampliar o valor adicionado.",
+      "R$ 980.000, pois insumos adquiridos de terceiros não são deduzidos na DVA."
+    ],
+    correta: 0,
+    gatilho: "DVA: Receitas (inclui tributos s/ venda, deduz PECLD) - Insumos de terceiros (inclui tributos recuperáveis nos insumos!) = VA Bruto - Depreciação/Amortização/Exaustão = VA Líquido + VA Recebido em Transferência (MEP, dividendos, receitas financeiras) = VA Total a Distribuir.",
+    resolucao: "Atenção à regra ouro da DVA: tanto nas Receitas quanto nos Insumos Adquiridos de Terceiros, os tributos incidentes (recuperáveis ou não) permanecem embutidos na linha correspondente (a diferença líquida aparecerá na distribuição ao governo!).",
+    regra: "DVA = (Receitas - PECLD - Insumos de terceiros - Depreciação) + (MEP + Dividendos + Receitas Financeiras)."
+  },
+  {
+    id: "cont-35",
+    materia: "Contabilidade Geral e Avançada",
+    topico: "27. Análise das Demonstrações: Prazos Médios, Ciclo Operacional, Ciclo Financeiro e Capital Circulante Líquido",
+    regraTipo: "PMRE (Estoques), PMRV (Recebimento), PMPF (Pagamento a Fornecedores), Ciclo Operacional e Ciclo Financeiro (Caixa)",
+    caso: "Uma empresa comercial apresenta: Prazo Médio de Renovação de Estoques (PMRE) = 45 dias; Prazo Médio de Recebimento de Vendas (PMRV) = 35 dias; Prazo Médio de Pagamento a Fornecedores (PMPF) = 50 dias.",
+    pergunta: "Quais são o Ciclo Operacional e o Ciclo Financeiro (Ciclo de Caixa) dessa empresa, e o que significa um Ciclo Financeiro negativo?",
+    opcoes: [
+      "Ciclo Operacional = PMRE + PMRV = 45 + 35 = 80 dias (tempo médio desde a compra da mercadoria até o recebimento da venda). Ciclo Financeiro (Ciclo de Caixa) = Ciclo Operacional - PMPF = 80 - 50 = 30 dias (período em que a empresa precisa financiar suas operações com recursos próprios ou onerosos). Se o PMPF fosse maior que o Ciclo Operacional (Ciclo Financeiro negativo), significaria situação favorável de tesouraria em que a empresa recebe dos clientes antes de pagar aos fornecedores, financiando o giro com recursos não onerosos de fornecedores.",
+      "Ciclo Operacional = 45 + 35 + 50 = 130 dias, e Ciclo Financeiro = 80 dias.",
+      "Um Ciclo Financeiro negativo indica insolvência imediata e incapacidade de pagar fornecedores.",
+      "Ciclo Operacional = PMRV - PMRE = -10 dias."
+    ],
+    correta: 0,
+    gatilho: "Ciclo Operacional = PMRE + PMRV. Ciclo Financeiro (Caixa) = PMRE + PMRV - PMPF (quanto menor/negativo, melhor para a liquidez).",
+    resolucao: "Lembre também da Análise Dinâmica (Modelo Fleuriet): Capital de Giro (CDG = Passivo Permanente - Ativo Permanente), Necessidade de Capital de Giro (NCG = Ativo Circulante Operacional - Passivo Circulante Operacional) e Saldo de Tesouraria (T = Ativo Circulante Financeiro - Passivo Circulante Financeiro = CDG - NCG).",
+    regra: "Ciclo Operacional = PMRE + PMRV; Ciclo Financeiro = Ciclo Operacional - PMPF."
+  },
+  {
+    id: "cont-36",
+    materia: "Contabilidade Geral e Avançada",
+    topico: "25. Demonstrações Contábeis e Notas Explicativas (NBC TG 26)",
+    regraTipo: "Conjunto Completo das Demonstrações Contábeis, Base de Continuidade Operacional, Regime de Competência e Compensação de Contas",
+    caso: "Na elaboração das demonstrações contábeis segundo a NBC TG 26 (CPC 26), a administração avalia a capacidade de continuidade operacional, o regime de competência e a vedação à compensação de ativos e passivos ou receitas e despesas.",
+    pergunta: "Qual é a regra da NBC TG 26 sobre compensação (netting) entre ativos e passivos ou entre receitas e despesas?",
+    opcoes: [
+      "A entidade NÃO deve compensar ativos e passivos ou receitas e despesas, a menos que a compensação seja exigida ou permitida por outro pronunciamento/norma contábil (a mensuração de ativos líquidos de provisões para perdas — como PECLD sobre clientes ou perda estimada sobre estoques — NÃO constitui compensação vedada). Ganhos e perdas decorrentes de um grupo de transações semelhantes (ex.: variações cambiais ou ganhos/perdas na venda de ativos não circulantes) são apresentados em base líquida, salvo se materiais (quando devem ser divulgados separadamente).",
+      "A entidade pode compensar livremente saldos de contas a pagar com contas a receber de clientes distintos para apresentar apenas o saldo líquido.",
+      "O Balanço Patrimonial é elaborado pelo regime de caixa, enquanto apenas a DRE segue o regime de competência.",
+      "A única demonstração contábil elaborada pelo regime de caixa é a Demonstração do Fluxo de Caixa (DFC)."
+    ],
+    correta: 0,
+    gatilho: "NBC TG 26: vedada compensação de ativos/passivos ou receitas/despesas sem norma que permita (conta retificadora como PECLD não é compensação proibida). Só a DFC usa regime de caixa!",
+    resolucao: "Quando houver incertezas significativas quanto à capacidade de a entidade manter-se em continuidade operacional, tais incertezas devem ser divulgadas em notas explicativas; se não houver continuidade, as demonstrações devem ser elaboradas em base de liquidação/realização com divulgação da base utilizada.",
+    regra: "Proibida compensação sem previsão normativa; conta retificadora não é compensação; só a DFC segue regime de caixa."
+  }
 ];
