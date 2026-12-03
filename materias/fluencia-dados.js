@@ -431,4 +431,220 @@ window.CASOS_FLUENCIA_DADOS = [
     resolucao: "A classificação prévia da informação (ex.: pública, restrita, sigilosa) orienta criptografia, retenção, trilha de auditoria e políticas de compartilhamento.",
     regra: "Identifique o risco exato (acesso, vazamento, alteração, perda ou uso inadequado) e aplique RBAC + classificação."
   }
+  ,{
+    id: "dados-25",
+    materia: "Fluência em Dados",
+    topico: "3.1. Visualização de dados: Microsoft Fabric",
+    regraTipo: "Workloads do Microsoft Fabric, OneLake, Lakehouse vs. Warehouse, Atalhos (Shortcuts) e Modo Direct Lake",
+    caso: "No Microsoft Fabric, uma equipe integra dados externos sem copiá-los fisicamente para o OneLake, modela tabelas Delta/Parquet e conecta relatórios do Power BI diretamente aos arquivos no OneLake sem importação duplicada nem consultas SQL lentas.",
+    pergunta: "Qual é a função dos Atalhos (Shortcuts) no OneLake e o que caracteriza o modo Direct Lake do Power BI no Microsoft Fabric?",
+    opcoes: [
+      "Atalhos (Shortcuts) criam referências virtuais unificadas no OneLake apontando para dados armazenados em outros locais (como ADLS Gen2, Amazon S3, Google Cloud Storage ou outros workspaces do Fabric) sem duplicar nem mover fisicamente os arquivos. O modo Direct Lake permite que modelos semânticos do Power BI leiam tabelas Delta/Parquet diretamente do OneLake com desempenho próximo ao modo Import, mas mantendo dados atualizados sem precisar executar agendamento tradicional de importação nem gerar consultas SQL pass-through como o DirectQuery clássico.",
+      "Atalhos no OneLake duplicam fisicamente todos os arquivos em múltiplos formatos proprietários antes de cada consulta.",
+      "Direct Lake exige exportar manualmente os dados do OneLake para arquivos CSV locais a cada atualização de painel.",
+      "No Microsoft Fabric, Data Warehouse e Lakehouse não compartilham o mesmo armazenamento subjacente OneLake."
+    ],
+    correta: 0,
+    gatilho: "Fabric: Shortcuts = referência sem cópia física no OneLake; Direct Lake = Power BI lê Delta/Parquet direto do OneLake com alta performance sem importação tradicional.",
+    resolucao: "Lembre também da distinção no Fabric: Lakehouse suporta dados estruturados e não estruturados (Spark + endpoint SQL de leitura), enquanto o Data Warehouse oferece suporte transacional T-SQL completo (DDL/DML) sobre tabelas Delta no OneLake.",
+    regra: "Shortcuts referenciam dados sem duplicar; Direct Lake lê Delta/Parquet direto do OneLake no Power BI."
+  },
+  {
+    id: "dados-26",
+    materia: "Fluência em Dados",
+    topico: "3.2. Bibliotecas de visualização de dados para Python, R e Javascript",
+    regraTipo: "Visualização Estática vs. Interativa e Escolha de Gráficos (Distribuição, Correlação, Série Temporal, Composição e Ranking)",
+    caso: "Um analista precisa: (1) explorar a distribuição e assimetria de valores com mediana e quartis; (2) visualizar correlação entre duas variáveis contínuas; (3) construir gráficos interativos para web/dashboards em Python, R ou JavaScript.",
+    pergunta: "Quais gráficos são mais adequados para distribuição (quartis/outliers) e relação entre duas variáveis contínuas, e como se diferenciam bibliotecas estáticas (Matplotlib/Seaborn/ggplot2) de interativas (Plotly/D3.js/Chart.js/ECharts)?",
+    opcoes: [
+      "Para distribuição e detecção de quartis/outliers: Boxplot (diagrama de caixa) e Histograma/KDE; para relação entre duas variáveis contínuas: Gráfico de Dispersão (Scatter Plot). Bibliotecas como Matplotlib, Seaborn (Python) e ggplot2 (R) geram principalmente visualizações estatísticas estáticas de alta precisão (baseadas em camadas/gramática dos gráficos no ggplot2), enquanto Plotly (Python/R/JS), D3.js, Chart.js e Apache ECharts produzem gráficos interativos em navegador web com zoom, tooltips e filtragem dinâmica.",
+      "Gráfico de pizza (setores) com 25 fatias é o formato mais indicado para comparar séries temporais contínuas de alta frequência.",
+      "Boxplot exibe apenas a média aritmética simples, não representando mediana, quartis nem valores discrepantes (outliers).",
+      "D3.js é uma biblioteca exclusivamente de backend em SQL para criação de índices relacionais."
+    ],
+    correta: 0,
+    gatilho: "Distribuição = Histograma/Boxplot (mediana, Q1, Q3, IQR, outliers). Correlação contínua = Scatter plot. Estáticas = Matplotlib/Seaborn/ggplot2; Interativas web = Plotly/D3.js/Chart.js/ECharts.",
+    resolucao: "Gráficos de pizza devem ser evitados quando há muitas categorias ou diferenças sutis, pois o olho humano compara comprimentos/posições (gráficos de barras) com muito mais precisão do que ângulos/áreas.",
+    regra: "Distribuição = Boxplot/Histograma; Correlação = Dispersão; Interatividade web = Plotly/D3.js/Chart.js/ECharts."
+  },
+  {
+    id: "dados-27",
+    materia: "Fluência em Dados",
+    topico: "4. Governança de Dados (4.2 Papéis, 4.3 Tipos) e 5. Qualidade de Dados (5.2 Dimensões)",
+    regraTipo: "Catálogo de Dados, Metadados (Técnicos, de Negócio e Operacionais), Linhagem de Dados (Data Lineage) e Perfilamento (Data Profiling)",
+    caso: "Uma organização implementa catálogo corporativo de dados para rastrear a origem, as transformações e o destino de cada indicador em relatórios críticos, além de executar varredura estatística inicial nas colunas para detectar nulos, padrões inválidos e distribuições anômalas.",
+    pergunta: "O que significam 'linhagem de dados' (data lineage) e 'perfilamento de dados' (data profiling), e quais são os 3 tipos clássicos de metadados?",
+    opcoes: [
+      "Linhagem de dados (data lineage) é o rastreamento completo do ciclo de vida do dado desde sua origem (fonte), passando por todas as transformações, movimentações e regras aplicadas, até seu consumo final (garantindo auditabilidade e análise de impacto). Perfilamento de dados (data profiling) é a análise exploratória sistemática das bases para avaliar estrutura, tipos, completude, unicidade, distribuições e anomalias. Os 3 tipos de metadados são: Técnicos (esquemas, tipos, tabelas, índices), de Negócio (glossário, definições, regras, donos) e Operacionais (logs de carga, tempo de execução, volumetria).",
+      "Linhagem de dados significa apagar o histórico de transformações para economizar espaço em disco.",
+      "Metadados de negócio referem-se apenas ao endereço físico IP dos servidores de rede.",
+      "Data profiling substitui integralmente a definição de políticas e papéis de governança de dados."
+    ],
+    correta: 0,
+    gatilho: "Data lineage = rastreia origem -> transformações -> destino. Data profiling = diagnostica qualidade/distribuição das bases. Metadados = Técnicos, Negócio e Operacionais.",
+    resolucao: "A linhagem de dados é indispensável para auditoria, depuração de erros em relatórios e atendimento a obrigações regulatórias.",
+    regra: "Lineage rastreia o caminho do dado; Profiling diagnostica qualidade; Metadados = técnicos, negócio e operacionais."
+  },
+  {
+    id: "dados-28",
+    materia: "Fluência em Dados",
+    topico: "6. Versionamento de códigos (6.1 Ferramentas, 6.2 Comandos)",
+    regraTipo: "Resolução de Conflitos, `git revert` vs. `git reset`, `.gitignore` e Fluxos de Trabalho Colaborativos",
+    caso: "Um desenvolvedor precisa desfazer um commit já compartilhado em branch remota colaborativa sem reescrever o histórico público, além de impedir que arquivos temporários, chaves de API e datasets pesados locais sejam rastreados pelo Git.",
+    pergunta: "Qual é a diferença entre `git revert` e `git reset --hard`, e qual a função do arquivo `.gitignore`?",
+    opcoes: [
+      "`git revert <commit>` cria um NOVO commit que desfaz de forma segura as alterações do commit anterior, preservando intacto o histórico já compartilhado com a equipe (prática recomendada em branches remotas/principais); `git reset --hard <commit>` move o ponteiro da branch para trás e descarta alterações no staging e na working tree, reescrevendo o histórico (arriscado se já publicado). O arquivo `.gitignore` especifica padrões de arquivos/pastas não rastreados (como `.env`, credenciais, caches e bases locais) que o Git deve ignorar.",
+      "`git revert` apaga permanentemente toda a história do repositório remoto e exclui todas as branches existentes.",
+      "Arquivos contendo senhas e chaves de API devem ser commitados normalmente na branch principal antes de serem incluídos no `.gitignore`.",
+      "`git reset --hard` cria um novo commit preservando todas as alterações locais não salvas."
+    ],
+    correta: 0,
+    gatilho: "Branch compartilhada -> use `git revert` (cria commit reverso sem reescrever histórico). `.gitignore` = ignora arquivos não rastreados (`.env`, temporários, grandes dados locais).",
+    resolucao: "Se um arquivo já estava rastreado no Git antes de ser adicionado ao `.gitignore`, é necessário removê-lo do índice com `git rm --cached <arquivo>`.",
+    regra: "`git revert` desfaz com novo commit (seguro em remoto); `.gitignore` evita rastrear segredos e temporários."
+  },
+  {
+    id: "dados-29",
+    materia: "Fluência em Dados",
+    topico: "7. Linguagens de programação (7.1 SQL, 7.2 Python, 7.3 R)",
+    regraTipo: "Subgrupos de Comandos SQL (DDL, DML, DQL, DCL, TCL), CTEs (`WITH`) e Manipulação de Dados em Python e R",
+    caso: "Um analista organiza uma consulta SQL complexa usando Expressões de Tabela Comum (`WITH ... AS`), controla transações com `COMMIT`/`ROLLBACK` e compara operações equivalentes de filtragem e agregação em Python (`pandas`) e R (`dplyr`).",
+    pergunta: "Como se classificam os comandos SQL nos 5 grupos (DDL, DML, DQL, DCL e TCL), e qual a equivalência entre `groupby().agg()` no `pandas` (Python) e `group_by() |> summarise()` no `dplyr` (R)?",
+    opcoes: [
+      "DDL (Data Definition Language — estrutura): `CREATE`, `ALTER`, `DROP`, `TRUNCATE`; DML (Data Manipulation Language — dados): `INSERT`, `UPDATE`, `DELETE`, `MERGE`; DQL (Data Query Language — consulta): `SELECT`; DCL (Data Control Language — permissões): `GRANT`, `REVOKE`; TCL (Transaction Control Language — transações): `COMMIT`, `ROLLBACK`, `SAVEPOINT`. Tanto `df.groupby('uf')['valor'].sum()` em Python (`pandas`) quanto `df |> group_by(uf) |> summarise(total = sum(valor))` em R (`dplyr`) agrupam observações por atributo e aplicam função de agregação.",
+      "`TRUNCATE` e `DROP` são comandos DCL de controle de permissões de usuários, enquanto `GRANT` é comando DDL.",
+      "`ROLLBACK` confirma permanentemente as alterações da transação no banco de dados.",
+      "Em R (`dplyr`), `filter()` seleciona colunas e `select()` filtra linhas."
+    ],
+    correta: 0,
+    gatilho: "DDL (CREATE/ALTER/DROP/TRUNCATE) | DML (INSERT/UPDATE/DELETE) | DQL (SELECT) | DCL (GRANT/REVOKE) | TCL (COMMIT/ROLLBACK/SAVEPOINT). Em R `dplyr`: `filter()` = linhas; `select()` = colunas.",
+    resolucao: "Lembre que `TRUNCATE` é DDL (remove todas as linhas rapidamente redefinindo estruturas/alocação sem log linha a linha do `DELETE`), enquanto `DELETE` é DML (admite `WHERE` e disparo de triggers por linha).",
+    regra: "DDL (estrutura), DML (dados), DQL (SELECT), DCL (GRANT/REVOKE), TCL (COMMIT/ROLLBACK)."
+  },
+  {
+    id: "dados-30",
+    materia: "Fluência em Dados",
+    topico: "8. Bancos de dados (8.3 Modelagem de dados: Relacional vs. Dimensional)",
+    regraTipo: "Modelagem Conceitual, Lógica e Física; Star Schema (Esquema Estrela) vs. Snowflake Schema (Floco de Neve)",
+    caso: "Na modelagem de um Data Warehouse, o arquiteto projeta uma tabela central contendo métricas quantitativas e chaves estrangeiras ligada diretamente a tabelas dimensão desnormalizadas (Star Schema) e compara com a opção de normalizar as dimensões em sub-dimensões (Snowflake Schema).",
+    pergunta: "Qual é a diferença estrutural e de desempenho entre Star Schema (Esquema Estrela) e Snowflake Schema (Floco de Neve)?",
+    opcoes: [
+      "No Star Schema (Esquema Estrela), a tabela Fato central conecta-se diretamente a tabelas Dimensão DESNORMALIZADAS (cada dimensão em uma única tabela plana), exigindo menos junções (`JOINs`), oferecendo consultas analíticas mais rápidas e maior simplicidade para BI, com alguma redundância controlada nas dimensões. No Snowflake Schema (Floco de Neve), as tabelas Dimensão são NORMALIZADAS em múltiplas tabelas hierárquicas relacionadas, reduzindo redundância de armazenamento nas dimensões, porém exigindo mais `JOINs` e maior complexidade nas consultas.",
+      "No Star Schema, todas as tabelas dimensão são rigorosamente normalizadas até a 5ª Forma Normal.",
+      "A tabela Fato armazena exclusivamente descrições textuais extensas sem chaves estrangeiras nem métricas numéricas.",
+      "Snowflake Schema elimina completamente o uso de tabelas Fato e Dimensão."
+    ],
+    correta: 0,
+    gatilho: "Star Schema = dimensões desnormalizadas (menos JOINs, consulta mais rápida). Snowflake Schema = dimensões normalizadas (menos redundância, mais JOINs).",
+    resolucao: "Os três níveis da modelagem de dados são: Conceitual (visão de alto nível independente de tecnologia, ex.: DER), Lógica (estruturas, chaves, normalização conforme paradigma) e Física (tipos de dados reais, índices, particionamento e storage no SGBD).",
+    regra: "Star Schema = dimensão desnormalizada (rápido/menos JOIN); Snowflake = dimensão normalizada (mais JOIN)."
+  },
+  {
+    id: "dados-31",
+    materia: "Fluência em Dados",
+    topico: "9. Big Data (9.3 Arquitetura de Big Data, 9.4 Modelos de entrega) e 10. Computação em nuvens",
+    regraTipo: "Arquitetura Lambda vs. Kappa, Processamento Batch vs. Streaming e Formatos Otimizados (Parquet/ORC vs. CSV/JSON)",
+    caso: "Um sistema de Big Data precisa processar grandes volumes históricos em lote (batch) e eventos contínuos em tempo real (streaming), avaliando as arquiteturas Lambda e Kappa e formatos de armazenamento colunar.",
+    pergunta: "Como se distinguem as arquiteturas Lambda e Kappa, e por que formatos colunares como Apache Parquet superam CSV/JSON em consultas analíticas?",
+    opcoes: [
+      "Arquitetura Lambda mantém duas camadas paralelas: uma camada Batch (processamento completo/exato de históricos) e uma camada Speed (baixa latência em tempo real), unificadas na camada Serving (exigindo manter dois códigos/pipelines). Arquitetura Kappa simplifica o desenho tratando tudo como fluxo contínuo (streaming) sobre um log imutável reprocessável (como Apache Kafka), com um único pipeline. Formatos colunares como Apache Parquet armazenam dados por coluna (em vez de por linha como CSV/JSON), permitindo leitura seletiva apenas das colunas consultadas (column pruning), compressão muito superior por homogeneidade de tipo e metadados min/max para pular blocos (predicate pushdown).",
+      "Arquitetura Kappa exige manter três pipelines batch completamente separados sem suporte a streaming.",
+      "Arquivos CSV são formatos binários colunares altamente comprimidos com suporte nativo a esquema rígido e predicate pushdown.",
+      "Na arquitetura Lambda, a camada Speed substitui totalmente o armazenamento histórico em lote."
+    ],
+    correta: 0,
+    gatilho: "Lambda = Batch + Speed (dois pipelines). Kappa = tudo Streaming (um pipeline). Parquet = colunar + comprimido + column pruning + predicate pushdown.",
+    resolucao: "Formatos abertos transacionais como Delta Lake, Apache Iceberg e Apache Hudi adicionam controle ACID, evolução de esquema e viagem no tempo (time travel) sobre arquivos Parquet em data lakes.",
+    regra: "Lambda (Batch + Speed) vs. Kappa (Streaming único); Parquet = formato colunar otimizado para analytics."
+  },
+  {
+    id: "dados-32",
+    materia: "Fluência em Dados",
+    topico: "12. Inteligência Artificial e 13. Inteligência artificial generativa (13.3 Viés algorítmico, 13.4 Engenharia de prompts e verificação)",
+    regraTipo: "Técnicas de Engenharia de Prompts (Zero-Shot, Few-Shot, Chain-of-Thought, Role/System, Delimitadores e Saída Estruturada) e Viés Algorítmico",
+    caso: "Para obter respostas mais precisas, auditáveis e estruturadas de um LLM em tarefas analíticas ou textuais, o usuário fornece exemplos de entrada/saída, instrui o raciocínio passo a passo, delimita claramente o texto de entrada e exige formato estruturado (como JSON com esquema definido).",
+    pergunta: "Como funcionam as técnicas Zero-Shot, Few-Shot e Chain-of-Thought (Cadeia de Pensamento) na engenharia de prompts, e por que delimitar dados externos ajuda na segurança?",
+    opcoes: [
+      "Zero-Shot solicita a tarefa diretamente sem exemplos prévios; Few-Shot fornece alguns exemplos demonstrativos de entrada e saída esperada para calibrar formato, estilo e critério; Chain-of-Thought (CoT) induz o modelo a decompor problemas complexos em etapas intermediárias explícitas antes da resposta final. Delimitar claramente instruções de dados externos (com marcas/tags distintas) melhora a precisão e ajuda a mitigar riscos de injeção de prompt (prompt injection) proveniente de textos não confiáveis.",
+      "Few-Shot significa treinar do zero todos os bilhões de pesos da rede neural do LLM a cada nova pergunta.",
+      "Chain-of-Thought proíbe o modelo de explicitar etapas intermediárias, exigindo apenas resposta monossilábica.",
+      "Delimitar o texto de entrada não tem qualquer impacto na clareza das instruções nem na prevenção de prompt injection."
+    ],
+    correta: 0,
+    gatilho: "Zero-shot (sem exemplos) | Few-shot (com exemplos) | Chain-of-Thought (passo a passo). Delimitadores separam instrução de dado externo (ajuda contra prompt injection).",
+    resolucao: "Mesmo com técnicas avançadas de prompt, saídas geradas por IA generativa devem passar por verificação factual e revisão humana antes de embasar decisões administrativas ou fiscais.",
+    regra: "Zero-shot (0 exemplos), Few-shot (poucos exemplos), CoT (passo a passo); delimite instruções e dados."
+  },
+  {
+    id: "dados-33",
+    materia: "Fluência em Dados",
+    topico: "14. Ética, riscos e governança da IA (14.1 a 14.5 Portaria RFB nº 647/2026)",
+    regraTipo: "Diretrizes da Política de IA da RFB (Portaria RFB nº 647/2026): Centralidade Humana, Transparência, Conformidade Legal/Sigilo Fiscal e Gestão de Riscos",
+    caso: "No âmbito da Secretaria Especial da Receita Federal do Brasil, a Política de Inteligência Artificial (Portaria RFB nº 647/2026) orienta o desenvolvimento, a contratação, a governança e o uso institucional de soluções de IA.",
+    pergunta: "Quais princípios e diretrizes estruturam o uso institucional de IA na RFB conforme a Portaria RFB nº 647/2026 e os padrões de governança pública de IA?",
+    opcoes: [
+      "A Política de IA da RFB (Portaria RFB nº 647/2026) estabelece diretrizes de governança, supervisão humana e centralidade na pessoa humana (IA como apoio ao servidor, mantendo a responsabilidade decisória do agente público), transparência e explicabilidade proporcionais ao risco, equidade e mitigação de vieses discriminatórios, segurança da informação, proteção de dados pessoais (LGPD) e estrita preservação do sigilo fiscal e demais sigilos legais, além de rastreabilidade, qualidade de dados e conformidade ética e normativa.",
+      "A Portaria RFB nº 647/2026 autoriza que sistemas de IA profiram decisões tributárias definitivas sem supervisão ou responsabilidade de Auditor-Fiscal.",
+      "A Política de IA da RFB permite compartilhar dados protegidos por sigilo fiscal em modelos públicos abertos na internet sem anonimização ou ambiente homologado.",
+      "A Portaria RFB nº 647/2026 dispensa avaliação de riscos, auditoria algorítmica e controle de qualidade das bases utilizadas."
+    ],
+    correta: 0,
+    gatilho: "Portaria RFB nº 647/2026: IA = apoio (responsabilidade decisória é do servidor) + centralidade humana + sigilo fiscal e LGPD + explicabilidade/transparência + mitigação de vieses + segurança/rastreabilidade.",
+    resolucao: "Sempre que uma questão abordar IA na Administração Tributária/RFB, lembre do tripé: (1) supervisão/decisão humana intransferível, (2) sigilo fiscal + LGPD, e (3) explicabilidade e não discriminação.",
+    regra: "Portaria RFB nº 647/2026: centralidade/decisão humana, sigilo fiscal + LGPD, transparência/explicabilidade e mitigação de vieses."
+  },
+  {
+    id: "dados-34",
+    materia: "Fluência em Dados",
+    topico: "15. Processamento de linguagem natural (PLN)",
+    regraTipo: "Representações Textuais (Bag of Words, TF-IDF vs. Embeddings Densos), Atenção (Self-Attention) e RAG (Retrieval-Augmented Generation)",
+    caso: "Um sistema de busca e síntese documental precisa localizar trechos normativos ou fiscais relevantes por similaridade semântica (mesmo quando não há coincidência exata de palavras-chave) e gerar respostas fundamentadas exclusivamente nos documentos recuperados.",
+    pergunta: "Qual é a diferença entre TF-IDF (representação esparsa por frequência de termos) e Embeddings densos, e como opera a arquitetura RAG?",
+    opcoes: [
+      "TF-IDF pondera a frequência de termos em um documento inversamente à sua frequência no corpus (capturando correspondência lexical/palavras-chave em vetores esparsos, mas sem compreender sinônimos ou contexto semântico); Embeddings densos representam palavras, frases ou documentos em espaços vetoriais contínuos de menor dimensão onde proximidade geométrica (ex.: similaridade de cosseno) reflete proximidade semântica. O RAG (Retrieval-Augmented Generation) converte a consulta em embedding, recupera os trechos mais relevantes de uma base documental indexada (banco vetorial/híbrido) e injeta esses trechos como contexto fundamentado para o LLM gerar a resposta com citações verificáveis.",
+      "TF-IDF compreende profundamente metáforas e sinônimos contextuais sem depender da ocorrência exata dos termos.",
+      "RAG consiste em treinar novamente todos os parâmetros do LLM a cada consulta do usuário sem consultar qualquer base documental externa.",
+      "Similaridade de cosseno próxima de zero entre dois embeddings indica significados idênticos."
+    ],
+    correta: 0,
+    gatilho: "TF-IDF = lexical/frequência (vetor esparso). Embeddings = semântica/contexto (vetor denso, similaridade de cosseno). RAG = busca trechos relevantes na base + injeta no contexto do LLM para reduzir alucinações.",
+    resolucao: "A combinação de busca lexical (BM25/TF-IDF) com busca vetorial densa (hybrid search) costuma oferecer alta precisão tanto para códigos/siglas exatos quanto para linguagem natural.",
+    regra: "TF-IDF = lexical; Embeddings = semântico; RAG = recupera documentos da base e fundamenta a geração do LLM."
+  },
+  {
+    id: "dados-35",
+    materia: "Fluência em Dados",
+    topico: "16. Segurança da informação (16.3 Privacidade e proteção de dados) e 17. Criptografia e proteção técnica básica",
+    regraTipo: "Anonimização vs. Pseudonimização (LGPD), Hashing Criptográfico vs. Criptografia (Simétrica e Assimétrica) e Certificado Digital",
+    caso: "Para compartilhar bases analíticas e proteger credenciais e comunicações, a equipe diferencia anonimização irreversível, pseudonimização, funções hash (como SHA-256), criptografia simétrica e criptografia assimétrica (chave pública e chave privada).",
+    pergunta: "Qual é a diferença entre anonimização e pseudonimização (Art. 5º e Art. 13 da LGPD), e entre função hash e criptografia?",
+    opcoes: [
+      "Anonimização utiliza meios técnicos razoáveis e disponíveis no momento do tratamento pelos quais um dado perde a possibilidade de associação, direta ou indireta, a um indivíduo (processo irreversível na prática — dado anonimizado não é considerado dado pessoal pela LGPD, salvo reversão); Pseudonimização substitui identificadores diretos por pseudônimo/código mantendo tabela/chave de associação separada sob controle (continua sendo dado pessoal sujeito à LGPD). Função Hash (ex.: SHA-256) é transformação matemática UNIDIRECIONAL (não reversível) de tamanho fixo usada para integridade e armazenamento seguro de senhas (com salt); Criptografia é BIDIRECIONAL (permite cifrar e decifrar com chave — simétrica usa a mesma chave; assimétrica usa par de chaves pública e privada).",
+      "Pseudonimização torna o dado completamente irreversível e retira-o totalmente do escopo da Lei Geral de Proteção de Dados (LGPD).",
+      "Função hash criptográfica permite reverter facilmente o resumo de 256 bits para recuperar o arquivo original inteiro.",
+      "Na criptografia assimétrica, a mesma chave secreta única é usada tanto para cifrar quanto para decifrar a mensagem."
+    ],
+    correta: 0,
+    gatilho: "Anonimização = irreversível (fora da LGPD). Pseudonimização = reversível com chave separada (continua dado pessoal na LGPD). Hash = mão única (integridade/senhas). Criptografia = reversível com chave (simétrica = 1 chave; assimétrica = pública + privada).",
+    resolucao: "Na assinatura digital (autenticidade, integridade e não repúdio), calcula-se o hash do documento e cifra-se esse hash com a CHAVE PRIVADA do remetente; qualquer pessoa valida com a CHAVE PÚBLICA do remetente.",
+    regra: "Anonimização (irreversível) vs. Pseudonimização (reversível, ainda dado pessoal); Hash (mão única) vs. Criptografia (reversível)."
+  },
+  {
+    id: "dados-36",
+    materia: "Fluência em Dados",
+    topico: "18. Riscos humanos e engenharia social (18.1 Manipulação) e 19. Segurança em dados usados por IA e automação (19.1 e 19.2)",
+    regraTipo: "Ataques Específicos em IA/Automação (Prompt Injection, Data Poisoning, Model Inversion/Extraction) e Higiene Operacional",
+    caso: "Um fluxo automatizado com LLM lê documentos externos (e-mails, anexos ou páginas web) que contêm instruções ocultas maliciosas tentando fazer o modelo ignorar suas regras e exfiltrar dados do contexto; em outro caso, um atacante injeta exemplos adulterados na base de treinamento.",
+    pergunta: "Como se denominam esses dois vetores de ataque em sistemas de IA e automação, e como mitigá-los?",
+    opcoes: [
+      "O primeiro é Injeção Indireta de Prompt (Indirect Prompt Injection — instruções maliciosas embutidas em dados externos lidos pela IA para sequestrar o fluxo ou exfiltrar informações), mitigado por isolamento de contexto, princípio do privilégio mínimo nas ferramentas/APIs conectadas ao agente e aprovação humana para ações sensíveis; o segundo é Envenenamento de Dados (Data Poisoning — adulteração maliciosa das amostras de treino/ajuste para corromper o comportamento do modelo), mitigado por curadoria, validação de origem/integridade e controle de acesso rigoroso às bases de treino, teste e validação.",
+      "Prompt injection indireto ocorre apenas quando há falha física no cabo de rede do servidor.",
+      "Data poisoning consiste em aplicar autenticação multifator (MFA) nas contas administrativas.",
+      "Agentes de IA automatizados devem receber permissão irrestrita de escrita e exclusão em todos os bancos de dados sem confirmação humana."
+    ],
+    correta: 0,
+    gatilho: "Indirect Prompt Injection = instrução maliciosa escondida em documento/dado externo lido pela IA (mitiga com privilégio mínimo + aprovação humana). Data Poisoning = contaminação intencional da base de treino (mitiga com controle de acesso e validação de origem).",
+    resolucao: "Combinando controles humanos (atenção a phishing/smishing/engenharia social) e controles técnicos (MFA, DLP, privilégio mínimo, ambientes homologados), fecha-se o ciclo completo de segurança em fluência de dados.",
+    regra: "Prompt Injection (instrução oculta em dado) -> privilégio mínimo + revisão humana; Data Poisoning -> controle de integridade das bases."
+  }
 ];
