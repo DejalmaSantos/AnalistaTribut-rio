@@ -302,6 +302,7 @@
   <script src="materias/fluencia-dados.js"></script>
   <script src="materias/contabilidade.js"></script>
   <script src="materias/auditoria.js"></script>
+  <script src="materias/tributario.js"></script>
 
   <script>
     const STORAGE_KEY = "rfb_casos_praticos_v1";
@@ -320,7 +321,7 @@
       if (Array.isArray(window.CASOS_FLUENCIA_DADOS)) fontes.push(...window.CASOS_FLUENCIA_DADOS);
       if (Array.isArray(window.CASOS_CONTABILIDADE)) fontes.push(...window.CASOS_CONTABILIDADE);
       if (Array.isArray(window.CASOS_AUDITORIA)) fontes.push(...window.CASOS_AUDITORIA);
-      if (Array.isArray(window.CASOS_TRIBUTARIO)) fontes.push(...window.CASOS_TRIBUTARIO);
+      if (Array.isArray(window.CASOS_DIREITO_TRIBUTARIO)) fontes.push(...window.CASOS_DIREITO_TRIBUTARIO);
       if (Array.isArray(window.CASOS_CONTABILIDADE)) fontes.push(...window.CASOS_CONTABILIDADE);
       return fontes;
     }
