@@ -250,8 +250,8 @@ window.CASOS_DIREITO_TRIBUTARIO = [
     gatilho: "SV 24: sem lançamento definitivo -> sem crime material do Art. 1º da Lei 8.137/90. Elisão = lícita (antes do fato gerador); Evasão/simulação = ilícita. Na falência, créditos trabalhistas (até 150 salários mínimos) e garantia real precedem o crédito tributário (Art. 186 CTN).",
     resolucao: "A Ação Cautelar Fiscal (Lei nº 8.397/1992) visa tornar indisponíveis os bens do devedor quando presente o risco de frustração da satisfação do crédito tributário (ex.: alienação de bens sem reserva suficiente ou esvaziamento patrimonial).",
     regra: "SV 24 exige lançamento definitivo para crime material (Art. 1º Lei 8.137/90); Elisão = lícita, Evasão = ilícita; Falência prioriza trabalhistas (até 150 SM) e garantia real."
-  }
-  ,{
+  },
+  {
     id: "trib-15",
     materia: "Direito Tributário",
     topico: "1. Competência tributária e 3. Tributos: classificação",
@@ -466,8 +466,8 @@ window.CASOS_DIREITO_TRIBUTARIO = [
     gatilho: "PAF (Decreto 70.235/72): prazos contínuos (dias corridos); exclui início e inclui vencimento; prorroga se cair em dia sem expediente. Elisão = lícita/real; Simulação/evasão = ilícita.",
     resolucao: "A Lei nº 8.137/1990 define crimes contra a ordem tributária (materiais no Art. 1º e formais/omissivos/apropriação no Art. 2º), enquanto a Lei nº 4.729/1965 trata do crime de sonegação fiscal em seu regime próprio.",
     regra: "Prazos no PAF são contínuos (dias corridos); elisão é lícita e real, simulação/evasão é ilícita."
-  }
-  ,{
+  },
+  {
     id: "trib-27",
     materia: "Direito Tributário",
     topico: "10. Sujeição ativa e passiva: Capacidade tributária, Solidariedade e Sujeito Passivo",
@@ -539,5 +539,4 @@ window.CASOS_DIREITO_TRIBUTARIO = [
     resolucao: "Lembre que, pelo Art. 198, § 1º, II do CTN, a representação fiscal para fins penais é exceção expressa ao dever de sigilo fiscal, após esgotadas as exigências para a respectiva formalização.",
     regra: "Recurso de ofício reexamina exoneração acima do limite; representação fiscal penal vai ao MP (com SV 24 nos crimes materiais)."
   }
-];
 ];
