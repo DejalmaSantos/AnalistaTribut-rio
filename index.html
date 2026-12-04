@@ -306,6 +306,7 @@
   <script src="materias/previdenciario.js"></script>
   <script src="materias/legislacao-tributaria.js"></script>
   <script src="materias/comercio-internacional.js"></script>
+  <script src="materias/legislacao-aduaneira.js"></script>
 
   <script>
     const STORAGE_KEY = "rfb_casos_praticos_v1";
@@ -328,6 +329,7 @@
       if (Array.isArray(window.CASOS_DIREITO_PREVIDENCIARIO)) fontes.push(...window.CASOS_DIREITO_PREVIDENCIARIO);
       if (Array.isArray(window.CASOS_LEGISLACAO_TRIBUTARIA)) fontes.push(...window.CASOS_LEGISLACAO_TRIBUTARIA);
       if (Array.isArray(window.CASOS_COMERCIO_INTERNACIONAL)) fontes.push(...window.CASOS_COMERCIO_INTERNACIONAL);
+      if (Array.isArray(window.CASOS_LEGISLACAO_ADUANEIRA)) fontes.push(...window.CASOS_LEGISLACAO_ADUANEIRA);
       return fontes;
     }
 
